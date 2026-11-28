@@ -546,6 +546,18 @@ Hooks that do not work:
 
 The test: if the hook would sit just as comfortably above a completely different post, it is not a hook. It is a title.
 
+### Launch and Distribution Posts
+
+When a post announces or promotes a piece of work, these copy patterns sit on top of the hook rules. They are editorial heuristics, not promises of reach.
+
+- **Open on the problem.** Lead with the pain the reader already has ("Your animation stutters on phones."), not the announcement ("New article!"). The work is the answer, so it comes second.
+- **One proof number.** Give each post one number the reader can check: a timing, a size, a count from the demo. Never invent it, round it up, or stack three of them.
+- **A real teaser.** A teaser shows an actual figure, clip, or before-and-after from the work. "Something big is coming" teases nothing.
+- **A person, not a brand.** Write it as the author explaining something they built or learned, from their own account. A brand voice announcing "our latest release" gives a stranger nothing to respond to.
+- **Follow-ups bring something new.** Over the following week, each follow-up adds what the launch post did not have: a result from the next day, a deeper discussion, a figure thread, the video, a newsletter blurb. Do not repost the same announcement.
+
+For kirupa.com work, also follow the [kirupa-seo-aeo](https://www.kirupa.com/skills/kirupa-seo-aeo/SKILL.md) skill, which covers release timing, the distribution kit, and search requirements.
+
 ### Length
 
 Limits are ceilings, not targets. The good version of almost every post is shorter than the limit.
@@ -1919,6 +1931,7 @@ Before delivering, verify:
 - short-form carries at most one emoji, at the end, and uses a spaced hyphen rather than an em dash for an aside
 - every post in a thread carries its character count, and every count is under the limit
 - the hook says something concrete rather than announcing the subject
+- launch and promotion posts open on the reader's problem and carry at most one verifiable proof number
 - external links sit in a follow-up post or first comment, not in the main post, unless the link is the whole point and the author was told
 - the concept is grounded in one stable teaching anchor
 - the article has a clear before-state and after-state

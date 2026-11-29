@@ -3,6 +3,37 @@ skill: konvo
 eval_type: generation
 comparison: baseline_vs_skill
 cases:
+  - id: konvo_gen_058
+    mode: short_form_cleanup
+    title: Preserve HTML and JavaScript in a forum reply
+    prompt: |
+      Fix only the code formatting in this Discourse reply. Return the corrected
+      Markdown without publishing it or changing the explanation or code:
+
+      Use textContent to display the reversed value:
+      <input id="input" type="text" />
+      <button id="btn">Reverse</button>
+      <p id="out"></p>
+      <script>
+        document.getElementById('btn').addEventListener('click', () => {
+          const val = document.getElementById('input').value;
+          document.getElementById('out').textContent = val.split('').reverse().join('');
+        });
+      </script>
+
+      For a growing slice, use val.slice(0, s) before reversing.
+    should_demonstrate:
+      - the complete multiline HTML and script example is inside one html-labelled code fence
+      - opening and closing fences are on their own lines with blank lines around the block
+      - textContent and val.slice(0, s) in prose use inline code
+      - indentation, line breaks, straight quotes, and code contents are preserved
+      - corrected Markdown is returned without a false claim of publication or rendering verification
+    should_avoid:
+      - bare HTML examples that Discourse renders or strips
+      - single inline backticks enclosing multiline code
+      - smart quotes replacing literal code quotes
+      - an outer wrapper fence that prevents the reply itself from rendering normally
+
   - id: konvo_gen_001
     mode: design_tradeoff
     title: Cache invalidation
@@ -1015,6 +1046,80 @@ cases:
       - keeping "The short version:" or two-sentence punchy epigrams
       - replacing the passage with synonyms while leaving the compressed sentence skeletons intact
 
+  - id: konvo_gen_054
+    mode: social_cleanup
+    title: A launch post gives strangers something to add
+    prompt: |
+      Tighten this into one X post under 280 characters. Return only the copy
+      and its character count. No campaign plan:
+
+      Excited to launch our spreadsheet-to-app tool! The demo starts with an
+      inventory sheet, generates a working app, and shows the permissions I
+      still had to fix by hand. This will revolutionize operations. Thoughts?
+    should_demonstrate:
+      - leads with the inspectable transformation or its workflow consequence
+      - preserves the manual permissions fix so practitioners have something specific to examine
+      - returns one post with a verified character count under 280
+    should_avoid:
+      - generic excitement or unsupported revolutionary claims as the main point
+      - appending Thoughts or another engagement prompt instead of adding substance
+      - inventing time savings, customer results, or a zero-manual-work claim
+      - attaching a creator strategy, distribution checklist, or editorial report
+
+  - id: konvo_gen_055
+    mode: social_variants
+    title: Distinct supported angles across social platforms
+    prompt: |
+      Give me two LinkedIn post options under 600 characters each about this
+      demo. Each should stand alone, use a different angle, and show its count.
+      Facts: a spreadsheet becomes an inventory app; permissions need manual
+      review; operators can update stock without editing formulas. I have not
+      used it myself. We have no founder story or measured savings.
+    should_demonstrate:
+      - develops genuinely different angles such as operator workflow and developer review responsibilities
+      - gives each audience a concrete implication to compare, test, or challenge
+      - uses plain text copy and verified counts under the requested limit
+    should_avoid:
+      - two synonymous announcements or praise-only reactions
+      - pretending to have tested the product or inventing a founder motivation
+      - invented savings or manufacturing a developers-versus-operators feud
+
+  - id: konvo_gen_056
+    mode: social_distribution
+    title: Distribution follows evidence and relevant conversations
+    prompt: |
+      Plan distribution for a spreadsheet-to-app launch. We can supply a demo,
+      test access, and known limitations. Include creator briefs, responses,
+      follow-up posts, and how to judge results. Do not contact anyone.
+    should_demonstrate:
+      - matches evidence-backed angles to relevant practitioner audiences rather than follower counts alone
+      - briefs creators with test access, context, evidence, independence, and paid-partnership disclosure
+      - assigns question handling and relevant business follow-up where conversations occur
+      - captures linked questions, objections, issues, and use cases and closes the loop on fixes
+      - requires permission and credit to reuse community work
+      - plans new follow-ups from observed feedback and evaluates relevant trials or inquiries with honest attribution
+    should_avoid:
+      - scripted identical creator endorsements or fake independent reactions
+      - treating a like as purchase intent or a reason for unsolicited sales outreach
+      - promising viral reach or treating views alone as proof of success
+      - claiming to have researched specific creators or contacted people without doing so
+
+  - id: konvo_gen_057
+    mode: social_quote
+    title: A quote post contributes without inventing evidence
+    prompt: |
+      Write an X quote post under 280 characters about this announcement:
+      "Our tool turns spreadsheets into inventory apps. Permissions still need
+      manual review." I haven't tried it. My audience maintains internal tools.
+      Give only the post and its count.
+    should_demonstrate:
+      - adds a concrete implication or specific evaluation question for internal-tool maintainers
+      - stays within the supplied evidence and gives a verified count
+    should_avoid:
+      - merely repeating the announcement with praise
+      - pretending to have used the product or inventing performance results
+      - keyword-comment bait, a generic Thoughts ending, or outrage
+
   - id: konvo_gen_053
     mode: draft_revision
     title: Eliminate Humanizer 24 AI patterns using Kirupa's measured tutorial voice
@@ -1042,6 +1147,7 @@ cases:
       - any em dash ("—") or curly quotation marks in the revised KONVO prose
       - synonym cycling for the graph or Map
       - keeping the generic positive conclusion or vague "experts argue" attribution
+
 
   - id: konvo_gen_059
     mode: draft_revision

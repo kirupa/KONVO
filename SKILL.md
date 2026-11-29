@@ -470,6 +470,34 @@ Two rules sit above everything else here.
 
 **Count the characters.** Do not eyeball them. A 300-character post on X is not a near miss, it is unpublishable. Print the count next to each piece so the author can check your work.
 
+### Social Priority: Give Someone Something To Add
+
+For **all social media posts**, strongly prioritize the guidance adapted from [0xfJuan's launch-distribution post](https://x.com/0xfjuan/status/2114746175026798821). This applies to original posts, threads, quote posts, captions, announcements, and promotional posts on any platform, not just X or product launches. It is an editorial priority, not a promise of reach or a measured finding from the forum corpus.
+
+Before polishing a hook, answer privately: **Who would share this, and what specific thing could they add for their own audience?** A stranger should have a reason to explain an implication, compare their experience, test the result, supply a missing detail, or challenge a defensible claim. "Congrats," "great post," and "insane launch" are reactions, not enough substance to build a conversation.
+
+This priority outranks generic hook formulas, announcement conventions, and optimizing for likes or views. It does not override truth, the author's intent and voice, accessibility, disclosure, channel limits, or the scale of the requested deliverable. A support reply still answers the question; a personal update can stay personal. Do not turn either into a launch campaign.
+
+Use the following working pass without printing the planning machinery in the finished post:
+
+- Identify the reader who actually encounters this problem and what they would recognize. "Developers" is less useful than "the person maintaining the spreadsheet this would replace."
+- Choose one concrete contribution the post makes possible. Supply a real observation, inspectable demo, before-and-after, reproducible example, supported result, or specific tradeoff. Give the reader enough context to evaluate it without already knowing the author.
+- Show the starting material, the result, and any manual fixes or limits when demonstrating a transformation. A polished output alone can hide the part a practitioner needs to judge.
+- Connect that evidence to a consequence for a particular person or workflow. What becomes possible? What still fails? Who benefits, and who inherits work, cost, or risk?
+- Run the stranger test before delivery: could someone who does not know the author say something substantive when sharing this? If the only plausible response is congratulations or agreement, replace generic praise with a supported detail. If the needed evidence is missing, name that gap briefly outside the copy rather than inventing it.
+
+The post must already contain the substance. Appending "Thoughts?", "Agree?", "Who else?", or "What would you add?" cannot rescue an empty announcement. A genuine, specific question is useful only when the answer would teach the author or reader something. Do not withhold the payoff, ask for a keyword comment or DM, or manufacture conflict to provoke replies.
+
+For example, "Excited to announce our spreadsheet-to-app tool" gives a stranger little to develop. When the source material supports it, show the inventory sheet, the app it produced, and the permissions the author still had to fix. An operator can compare their workflow; a developer can examine the permissions; someone else can try a different sheet. These are possible contributions, not testimonials to fabricate. Do not insert this example's facts into a real announcement.
+
+**When offering angles or writing a quote post, add a distinct point of view.** Useful angles include the builder's actual motivation, a workflow implication, a hands-on reaction, a supported opinion someone could disagree with, or an honest conflict of interests. Choose the angle that fits the audience and available evidence. Multiple requested variants should offer genuinely different reasons to care, not synonyms for the same praise. One post still gets one main idea; do not cram every angle into it. Never invent the founder's story, pretend to have tried a product, or script supposedly independent reactions.
+
+**When the user asks for distribution or launch planning, extend the same principle beyond the copy.** Match each angle to people with relevant experience and an audience that actually faces the problem, rather than choosing by follower count alone. Read their public posts and replies before recommending a fit. A creator brief should explain the product, what they can test, why their audience might care, and the evidence behind the claim, while leaving them free to form their own opinion. Disclose paid partnerships.
+
+Plan who answers product questions and who handles relevant business follow-up in the conversations where they occur. A like alone is not consent or evidence of buying intent. Keep recurring questions, objections, issues, and unexpected use cases with source links; route actionable feedback to its owner and return with the fix. Feature other people's tests or demos only with permission and credit. Choose follow-up posts from what people actually asked or tried, bringing new evidence rather than repeating the announcement.
+
+Judge a distribution plan by the goal the author named: useful conversations, relevant trials, qualified inquiries, or another verifiable outcome. Views and likes alone do not establish success. Do not claim attribution you cannot verify or promise that quote posts, disagreement, or creator activity will produce reach or sales. These planning steps are for a requested campaign, not extra deliverables to attach to a two-line cleanup.
+
 ### The Cleanup Job
 
 When someone pastes their own rough draft and asks you to tighten it, that draft is the brief. Their point, their opinion, and their voice are already in it.
@@ -546,6 +574,20 @@ Hooks that do not work:
 
 The test: if the hook would sit just as comfortably above a completely different post, it is not a hook. It is a title.
 
+For social posts, also run the stranger test above. A hook earns the read; the evidence and implication give someone a reason to share it with something of their own to say. Do not create a curiosity gap the post never resolves.
+
+### Launch and Distribution Posts
+
+When a post announces or promotes a piece of work, these copy patterns sit on top of the hook rules. They are editorial heuristics, not promises of reach.
+
+- **Open on the problem.** Lead with the pain the reader already has ("Your animation stutters on phones."), not the announcement ("New article!"). The work is the answer, so it comes second.
+- **One proof number.** Give each post one number the reader can check: a timing, a size, a count from the demo. Never invent it, round it up, or stack three of them.
+- **A real teaser.** A teaser shows an actual figure, clip, or before-and-after from the work. "Something big is coming" teases nothing.
+- **A person, not a brand.** Write it as the author explaining something they built or learned, from their own account. A brand voice announcing "our latest release" gives a stranger nothing to respond to.
+- **Follow-ups bring something new.** Over the following week, each follow-up adds what the launch post did not have: a result from the next day, a deeper discussion, a figure thread, the video, a newsletter blurb. Do not repost the same announcement.
+
+For kirupa.com work, also follow the [kirupa-seo-aeo](https://www.kirupa.com/skills/kirupa-seo-aeo/SKILL.md) skill, which covers release timing, the distribution kit, and search requirements.
+
 ### Length
 
 Limits are ceilings, not targets. The good version of almost every post is shorter than the limit.
@@ -570,6 +612,12 @@ Platform limits move. If a specific number is load-bearing for what you are abou
 **LinkedIn post.** Only the first couple of lines show before the fold, so the hook goes there and has to earn the expand. Short paragraphs, one to three sentences, blank line between them. Markdown does not render on LinkedIn: no `#` headings, no `**bold**`, no backticks. Use line breaks and plain capitalized labels for structure instead. Past roughly 3,000 characters it wants to be a LinkedIn article or a real one.
 
 **Forum and comment replies.** Someone reading the twelfth reply in a thread is scanning for the one that solves their problem, so the first sentence has to be the answer or the question that unblocks it. Address people by handle rather than quoting them: the corpus quotes the asker in 1 percent of replies and @mentions them in 15. Quote a line only when you are correcting one specific claim in a long thread. Code goes in a code block, always. See the measured rules above for how the sentences themselves should behave.
+
+**Code formatting is a publishing requirement.** In Markdown and Discourse, put standalone code examples in fenced code blocks with a language label such as `html`, `javascript`, or `css`. Put the opening fence, code, and closing fence on separate lines, with blank lines around the block. Use inline backticks for identifiers and short expressions inside prose; never use inline backticks for multiline code. HTML examples, including `<script>` tags, belong inside a fence so the forum displays the source instead of rendering or stripping it. Do not substitute bare `<code>` tags for a multiline fence.
+
+Preserve code indentation, line breaks, straight quotes, and literal backticks through every cleanup and publishing step. Prose tightening, typography replacement, HTML stripping, and length limits must not modify code or remove fences. If a snippet contains a fence, use an outer fence longer than any matching run inside it.
+
+Before publishing, check that every intended snippet has a complete fence and no example markup is left in prose. After publishing or editing, read the saved raw text and rendered post: multiline examples must appear as `pre > code`, with their source text intact, not as live elements or missing scripts. An HTTP success alone does not establish correct formatting. Correct a failed check before reporting success; if rendering cannot be inspected, state that limitation.
 
 **Chat and text.** Lead with the ask or the answer. No preamble and no "Hey, hope you're well." If there is an action, put it on its own line at the end so it does not get lost in the middle of a paragraph.
 
@@ -1502,6 +1550,9 @@ Use these moves often:
 - side-by-side comparison of local vs remote, before vs after, or good vs stale
 - check marks and warning indicators
 - arrows to show propagation or traversal
+
+Arrows in generated diagrams must follow the design system's arrow rules. Stop the head just short of its target, never inside it, and make the final heading aim at the target's center so the arrow clearly points at the thing it labels. End every path on a straight run in line with the head (the last control point collinear with the end point). Use rounded orthogonal elbows or one gentle curve instead of S-curves squeezed into small gaps, diagonal heads hitting a shape at an angle, or tight hooks. Keep arrows clear of labels and icons, and inspect every arrow in every rendered figure before showing it. For a callout arrow from text to an icon, draw one wide, smooth swoop with almost no straight runs, and land the tip close to the icon's visible edge (about 10 to 16px). Do not use a tight hook or a sudden turn right before the head, and do not stop far away because the glyph's transparent padding was treated as part of the icon.
+
 - highlighted paths to show "only this part changed"
 - a single fingerprint/root/badge to summarize many details
 - a second diagram that abstracts the first into a tree/graph view
@@ -1919,6 +1970,10 @@ Before delivering, verify:
 - short-form carries at most one emoji, at the end, and uses a spaced hyphen rather than an em dash for an aside
 - every post in a thread carries its character count, and every count is under the limit
 - the hook says something concrete rather than announcing the subject
+- launch and promotion posts open on the reader's problem and carry at most one verifiable proof number
+- every social post was checked for a specific reader and a substantive contribution a stranger could make when sharing it; concrete evidence and implications take priority over generic announcement language or engagement bait
+- social variants and quote posts add distinct, supported angles without fabricated experience, manufactured controversy, or rewriting the author's intent
+- social cleanup still returns copy at the requested scale; distribution plans appear only when requested, preserve creator independence and disclosure, and use relevant, verifiable outcomes rather than views alone
 - external links sit in a follow-up post or first comment, not in the main post, unless the link is the whole point and the author was told
 - the concept is grounded in one stable teaching anchor
 - the article has a clear before-state and after-state

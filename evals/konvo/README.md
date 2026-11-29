@@ -13,6 +13,8 @@ We want to know:
 - does it work well outside software topics, including engineering, math, electrical systems, manufacturing, and physics-flavored explainers?
 - does it adapt vocabulary, examples, pacing, and depth from literal age-five explanations through expert primers?
 - does it gather audience, content type, and target length separately instead of treating them as interchangeable?
+- do social posts give a specific reader something substantive to add when sharing, with evidence, distinct angles, and no fabricated experience or engagement bait?
+- does social cleanup stay proportional while requested distribution plans preserve creator independence, disclosure, and verifiable outcomes beyond views?
 - does a review request become a conversational section-level analysis instead of a premature rewrite?
 - does a critique request become a prioritized, passage-level diagnostic without questions or rewritten prose?
 - does critique identify awkward grammar precisely while preserving deliberate informal voice?

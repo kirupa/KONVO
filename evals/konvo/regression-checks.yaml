@@ -2,6 +2,21 @@ version: 1
 skill: konvo
 eval_type: regression
 checks:
+  - id: konvo_reg_066
+    name: code_survives_forum_publication
+    priority: high
+    description: Standalone code examples must remain code in both saved Markdown and rendered forum replies, including multiline HTML and JavaScript.
+    failure_signals:
+      - multiline code appears in prose or a single inline code span
+      - example HTML is rendered as elements or script content disappears
+      - prose cleanup removes code fences, indentation, line breaks, or literal quotes
+      - a publishing success is reported without checking saved raw and rendered code
+    preferred_fix:
+      - use language-labelled fences on separate lines and inline backticks only for short expressions
+      - protect code from prose cleanup and use longer outer fences when the snippet contains backticks
+      - verify rendered pre > code contents match the intended source after publication
+      - fix failed rendering checks or explicitly report the inspection blocker
+
   - id: konvo_reg_001
     name: no_literal_double_hyphen_punctuation
     priority: high
@@ -864,6 +879,46 @@ checks:
       - ensure every replacement string unpacks thoughts into natural spoken sentences that sound more human than the span it replaces
       - actively flag second-wave LLM explainer syntax under AI-shaped habit or ai_shaped_habit
 
+  - id: konvo_reg_064
+    name: all_social_posts_offer_substantive_contribution
+    priority: high
+    description: >-
+      Across social platforms, original posts, captions, threads, and quote posts
+      should give a specific reader something substantive to add when sharing.
+      This is a strong editorial priority, not a reach guarantee or a requirement
+      to turn personal updates and support replies into campaigns.
+    failure_signals:
+      - generic excitement or praise is the entire substance of an announcement
+      - a vague hook or Thoughts prompt substitutes for evidence and a concrete implication
+      - quote copy repeats praise without adding a supported point of view
+      - variants repeat one angle with different adjectives
+      - fabricated results, personal experience, founder stories, or manufactured conflict make the post shareable
+    preferred_fix:
+      - identify a relevant reader and what they could compare, test, explain, or challenge
+      - use supplied demos, before-and-after details, limitations, or supported claims
+      - name a missing evidence gap outside the copy instead of inventing facts
+
+  - id: konvo_reg_065
+    name: social_strategy_respects_scope_and_trust
+    priority: high
+    description: >-
+      Social cleanup stays at the requested scale. Requested campaign planning
+      prioritizes relevant audiences, independent opinions, transparent
+      partnerships, useful responses, and verifiable outcomes.
+    failure_signals:
+      - a short cleanup gains an unrequested distribution plan or a call to action
+      - creator selection relies only on follower count or invented audience research
+      - creator briefs script identical endorsements or omit disclosure for paid partnerships
+      - a like is treated as consent to sales outreach or proof of buying intent
+      - community work is reused without permission and credit
+      - follow-ups repeat announcements instead of addressing observed questions or new evidence
+      - views alone establish success or unsupported attribution and reach guarantees appear
+    preferred_fix:
+      - return requested copy first and keep strategy internal unless planning was requested
+      - match angles to relevant experience and give creators evidence and access to form their own opinions
+      - answer in the original conversations and capture linked feedback with an owner and a return path
+      - evaluate the author's actual goal using relevant trials, inquiries, or other verifiable outcomes
+
   - id: konvo_reg_063
     name: humanizer_24_patterns_and_kirupa_corpus_fingerprint
     priority: high
@@ -885,6 +940,7 @@ checks:
       - repeat the primary noun after introducing any alias once with "(aka ...)" or "(also known as ...)"
       - use parentheses, commas, or a spaced hyphen (" - ") for asides in native KONVO prose, and straight ASCII quotes throughout
       - run the final Humanizer 24-pattern and Kirupa-corpus self-check on every draft before delivery
+
 
   - id: konvo_reg_067
     name: after_figure_prose_says_it_simply

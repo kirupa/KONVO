@@ -302,12 +302,14 @@ checks:
     failure_signals:
       - bullets opening with a bolded label and a colon, such as Security: it matters
       - decorative emoji used as bullet markers or heading ornaments
-      - headings in Title Case, or colon-split titles such as The power of caching: why it works
+      - colon-split titles such as The Power of Caching: Why It Works
+      - sentence-case headings in a piece written for Kirupa or kirupa.com, where his measured pattern is Title Case
+      - Title Case headings when no author pattern exists and the channel does not use them
       - curly quotes or unrendered markdown in plain-text channels
       - a semicolon where a period would read better
     preferred_fix:
       - write each bullet as a sentence
-      - use sentence case for headings
+      - use Title Case headings for Kirupa and kirupa.com pieces, and sentence case only when no author pattern exists
       - keep emoji only where the author's own voice or the channel already uses them
 
   - id: konvo_reg_026
@@ -1052,3 +1054,24 @@ checks:
       - keep a hook paragraph and a problem-plus-promise paragraph, then "Onwards!"
       - move the describe-then-name passage and its diagram into the first body section
       - let the headings do the roadmap's job
+
+  - id: konvo_reg_073
+    name: kirupa_fingerprint_drift
+    priority: high
+    description: >-
+      Long-form pieces written for Kirupa or kirupa.com must match his measured
+      book-era fingerprint (see Kirupa's Long-Form Fingerprint (Measured) in
+      SKILL.md and evals/likeness/TUNING_REPORT.md) rather than drifting into
+      model habits he doesn't have or parroting the guide's own examples.
+    failure_signals:
+      - invented named characters for a data-structure or language topic, where no simulation or game calls for them
+      - staged failed approaches labeled Attempt 1, Attempt 2, Attempt 3
+      - fewer than about 6 image markers per 1,000 words in a visual walkthrough
+      - closing on a promise such as in a future tutorial
+      - guide example sentences copied verbatim, such as has a name, and it's called, Take a mental snapshot, or What's noteworthy is that
+    preferred_fix:
+      - walk the reader through the data itself with we and our instead of a cast of characters
+      - show the working approach step by step, mentioning a tempting wrong turn in a sentence if it matters
+      - add a diagram roughly every 100 words of walkthrough, each handed off by a colon-ended paragraph
+      - end on the compact recap or the last concrete point
+      - use the guide's examples as patterns and write fresh sentences in the same shape

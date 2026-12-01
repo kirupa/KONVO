@@ -1,0 +1,4 @@
+.venv/
+www_init/
+corpus_all.json
+__pycache__/

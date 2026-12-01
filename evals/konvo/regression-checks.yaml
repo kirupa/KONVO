@@ -1086,6 +1086,8 @@ checks:
     failure_signals:
       - a callout placed in the gap between row labels, axis labels, or legend entries
       - a callout squeezed into the label column while empty space sits to the right of the data
+      - rows spaced unevenly to make room for a callout
     preferred_fix:
       - move the callout into the nearest empty region beside its target, usually to the right of the data
       - wrap the callout onto two short lines, trim an empty axis range, or widen the artboard when the space is tight
+      - keep rows equidistant and point from the same row with a short, nearly straight arrow

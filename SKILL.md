@@ -1765,6 +1765,11 @@ do not write captions. And after the image, the prose picks up from what the
 image established rather than narrating it back. "As you can see in the figure
 above" is a tell that the setup sentence was not doing its job.
 
+The same goes for text inside the image. Do not draw a title or caption into
+the art, not even a small gray line across the top, because it repeats the
+setup sentence and pushes the drawing down. Legends, axis labels, and data
+labels stay, since they tell the reader how to read the picture.
+
 ### After a Figure, Say It Simply
 
 The paragraph after a figure has one job. It tells the reader the thing the figure can't show, usually the why, in words a 12-year-old could follow if you read them aloud. It does not grade the picture, rename what the picture already labeled, or squeeze the picture back into a summary.
@@ -2126,7 +2131,7 @@ Before delivering, verify:
 - every coordinate, count, label, and cited value in the prose was checked against the actual figure and code rather than assumed, and described return values match the code's real semantics
 - real people, product, and company names were verified rather than recalled, and any third-party image carries a source link in its setup sentence
 - notes and asides use the bolded-label blockquote form, with no heading nested inside the blockquote marker
-- no captions sit under image markers, and no "as you can see above" back-references
+- no captions sit under image markers, no title or caption is drawn inside a figure, and no "as you can see above" back-references
 - levity markers number three or fewer and none sits inside a step sequence
 - image markers are specific enough to build without a follow-up question, and each carries alt text
 - the voice sounds like a human teacher, not product copy

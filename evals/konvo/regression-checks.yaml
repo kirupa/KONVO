@@ -1091,3 +1091,16 @@ checks:
       - move the callout into the nearest empty region beside its target, usually to the right of the data
       - wrap the callout onto two short lines, trim an empty axis range, or widen the artboard when the space is tight
       - keep rows equidistant and point from the same row with a short, nearly straight arrow
+
+  - id: konvo_reg_075
+    name: no_title_inside_figure
+    priority: medium
+    description: >-
+      The sentence before a figure already sets it up. A title or caption
+      drawn inside the art repeats that sentence and pushes the drawing down.
+    failure_signals:
+      - a title or caption line across the top of a figure that restates its setup sentence
+      - a small gray caption treated as allowed because it is not a bold heading
+    preferred_fix:
+      - delete the in-image title or caption and trim the empty band it leaves at the top
+      - keep legends, axis labels, and data labels that tell the reader how to read the figure

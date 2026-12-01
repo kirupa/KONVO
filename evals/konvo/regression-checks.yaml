@@ -1075,3 +1075,17 @@ checks:
       - add a diagram roughly every 100 words of walkthrough, each handed off by a colon-ended paragraph
       - end on the compact recap or the last concrete point
       - use the guide's examples as patterns and write fresh sentences in the same shape
+
+  - id: konvo_reg_074
+    name: callout_in_open_space
+    priority: medium
+    description: >-
+      A handwritten callout belongs in the open space beside the thing it
+      points at. Parked between a chart's labels, it reads as another label
+      and adds noise where the reader is scanning.
+    failure_signals:
+      - a callout placed in the gap between row labels, axis labels, or legend entries
+      - a callout squeezed into the label column while empty space sits to the right of the data
+    preferred_fix:
+      - move the callout into the nearest empty region beside its target, usually to the right of the data
+      - wrap the callout onto two short lines, trim an empty axis range, or widen the artboard when the space is tight

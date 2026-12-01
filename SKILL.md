@@ -1691,6 +1691,8 @@ Use these moves often:
 
 Arrows in generated diagrams must follow the design system's arrow rules. Stop the head just short of its target, never inside it, and make the final heading aim at the target's center so the arrow clearly points at the thing it labels. End every path on a straight run in line with the head (the last control point collinear with the end point). Use rounded orthogonal elbows or one gentle curve instead of S-curves squeezed into small gaps, diagonal heads hitting a shape at an angle, or tight hooks. Keep arrows clear of labels and icons, and inspect every arrow in every rendered figure before showing it. For a callout arrow from text to an icon, draw one wide, smooth swoop with almost no straight runs, and land the tip close to the icon's visible edge (about 10 to 16px). Do not use a tight hook or a sudden turn right before the head, and do not stop far away because the glyph's transparent padding was treated as part of the icon.
 
+Place a callout in the open space beside the thing it points at, never in the band between a chart's row labels, axis labels, or legend entries. Text parked between labels reads as one more label and adds noise right where the reader is scanning. Before placing the words, find the empty region nearest the target (in a chart, that is usually to the right of the data) and put the callout there. If that space is too tight, wrap the callout onto two short lines, trim an empty axis range so the data spreads out, or widen the artboard. Do not fall back to the label column.
+
 - highlighted paths to show "only this part changed"
 - a single fingerprint/root/badge to summarize many details
 - a second diagram that abstracts the first into a tree/graph view
@@ -2119,6 +2121,7 @@ Before delivering, verify:
 - alternative approaches were considered when appropriate
 - every major conceptual jump has a corresponding visual or diagram direction
 - every image marker is set up by the sentence before it, and no image arrives unannounced
+- every callout sits in open space beside its target, not between row labels, axis labels, or legend entries
 - generated prose was proofread for agreement, doubled words, dangling subjects, reason-because redundancy, and spelling, not only for voice and rhythm
 - every coordinate, count, label, and cited value in the prose was checked against the actual figure and code rather than assumed, and described return values match the code's real semantics
 - real people, product, and company names were verified rather than recalled, and any third-party image carries a source link in its setup sentence

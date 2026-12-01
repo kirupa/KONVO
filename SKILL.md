@@ -701,6 +701,143 @@ The reader should feel like:
 - they understand the right answer and, when relevant, why simpler answers fail
 - they could explain the concept to someone else after finishing
 
+## Kirupa's Long-Form Fingerprint (Measured)
+
+These numbers come from Kirupa's book-era data structures and algorithms tutorials on kirupa.com (23 articles, the writing that became his algorithms book), which are the best match for how he writes today. When drafting a kirupa.com tutorial or any long-form piece in his voice, hit these ranges. They outrank vaguer guidance elsewhere in this document, because they describe what he actually does rather than what sounds good in the abstract.
+
+**Length.** The body of a tutorial (prose only, not code) usually runs 1,100 to 1,900 words, with a median around 1,550. Above about 2,300 words, cut. Teach the one mechanism well, skip the side quests, and let a follow-up article carry the rest. The intro before the first heading is about 95 to 135 words, then "Onwards!"
+
+**Pictures, constantly.** Kirupa's walkthroughs have about 10 images per 1,000 words of prose, and a visual break (image, code, or table) about every 65 words. A step-by-step sequence gets a picture for almost every step: one or two sentences saying what we are about to do, a colon, the image, then one or two sentences on what happened. Even the stretch without a break should rarely go past 180 words. If a section has three paragraphs and no image marker, add one.
+
+**Short paragraphs that hand off with a colon.** Paragraphs average 2 to 3 sentences and about 35 words. Roughly 30 percent are a single sentence, and about 57 percent of all paragraphs end in a colon that hands off to an image, code block, or list. That colon handoff is the most common paragraph shape in his writing, so it should be the most common shape in yours. Most of his one-sentence paragraphs are exactly these handoffs ("We now want to insert node 10. We add it to the bottom level of our heap on the first leftmost available spot:"), so a step-by-step walkthrough naturally produces a lot of them.
+
+**Sentences that breathe.** His median sentence is 16 words, and the middle half runs 11 to 22 words. About 8 percent of his sentences run 30 words or more, and about 6 percent are 5 words or fewer. Both ends matter. Models writing "casually" chop everything into 8-to-12-word sentences; models told to write longer sentences drop the short ones entirely. A 1,500-word piece of his has five or six very short sentences, and they are spoken beats rather than slogans: "Nope.", "We are done!", "It's example time.", "We start at the root.", "There is one more detail.", "Life is simple and good.", "You've earned it!" Let the longer sentences carry a whole condition and its consequence: "This is a detail that we'll highlight when talking about performance in a little bit, for a balanced binary tree avoids the problems where we end up with a long chain of nodes that cause poor performance." "One implementation choice we will make is that our linked list will have a direct reference to both the first (aka head) node and the last (aka tail) node." Start no more than about one sentence in 75 with And, But, or So.
+
+**His connective phrases.** The phrases that make those longer sentences sound like him are "all of" ("all of the items," "all of this"), "are going to," "one of," "a lot of," "a bunch of," "as part of," "the rest of," "more about," and "how X works." He writes "the value of the new node," "all of our numbers," and "as part of running to completion" where a model would write "the new value," "every number," and "while it runs."
+
+**His small words.** Kirupa's function-word fingerprint is measurably different from a model's, and it is one of the strongest signals of whose writing this is. He leans on:
+
+- `this`: "This is," "This means," "This will," "At this point," "In this case," "In this example"
+- `we are` / `there are`: "we are going to," "we are looking for," "we are dealing with," "there are a bunch of"
+- `will` / `be`: "we will see," "we will be," "this will be," "would be the," "is going to be"
+- `as`: "looks as follows:" and "is as follows:" (his favorite colon handoff into a figure), "known as," "as we will see," "as part of," "such as"
+- `have`: "we have a," "we have our," "we have seen," "we have to"
+- `how` / `more`: "how this works," "how we can," "learn more about," "one more time," "a more efficient way"
+
+He rarely writes `its` (say "our" or "the" instead: "the parent," "our new node"), `then` for sequencing (say "Next," or start a new sentence), `after` ("once we..." or "when we..."), `was` (narrate in the present and future, not the past), `only`, and `every` (prefer "all of the").
+
+**"We" and "our," not "the."** Kirupa narrates as a shared build: `we` / `our` / `us` show up about 70 times per 1,000 words, while `you` shows up about 2 times. Say "our heap," "our array," "our 24 node," "our click event," and "our code" instead of "the heap" or "the array." Address `you` mainly when the reader has to do something on their own.
+
+**Narrate ahead in the future tense.** He constantly tells the reader what is about to happen: "we will look at," "this will make more sense in a few moments," "we are going to," "the next number we want to add is 5." `will` appears about 7 times per 1,000 words. Avoid narrating the walkthrough in the past tense ("after that, the value was...").
+
+**Fewer contractions than you think.** About 12 contractions per 1,000 words, which is roughly one every four or five sentences. Mix "it is," "we are," "that is," "do not," and "let us" in with "it's" and "we'll." Contracting everything reads as performed casualness.
+
+**Plain intensifiers and spoken texture.** "pretty," "really," "just," "very," "simply," "actually," "a bunch of," "kinda sorta." Use an ellipsis as a spoken pause about once per 1,000 words ("...which is simply 100", "It totally is...and all the good and bad performance characteristics that it implies", "So...yeah!"). About 3 percent of sentences end with an exclamation mark. Only about 2 percent of sentences are questions, which is one question for every 40 or so sentences; a 1,500-word article has roughly two or three. Bold about 8 key terms or values per 1,000 words: the new term when it is first named, and the specific numbers or nodes being inserted, compared, or removed ("we want to find the number **60**").
+
+**Code arrives late and in one piece.** In his data structure and algorithm tutorials, the mechanism is taught with pictures, and the code shows up near the end as one or two complete blocks (about 1.5 code blocks per 1,000 words of prose), followed by a short walk through the interesting lines. Do not interleave a small code snippet after every step of the visual walkthrough. Language-feature tutorials (closures, events) need more code, but the same instinct applies: teach the behavior with diagrams of what is in memory, in scope, or in the DOM, and keep it to about two or three code blocks per 1,000 words. A complete example that the prose walks through line by line beats a stream of tiny fragments.
+
+**Lists are short and plain.** About 1 to 2 bulleted lists per 1,000 words, so a typical tutorial has two or three of them. He uses them for the properties of a structure ("Our heap is a binary tree where each node has at most two children"), the rules of an operation ("First, we add the new node to the bottom level... Next, we compare..."), the outcomes of a search ("Find the node whose value we are looking for / Reach the last node..."), and the jobs a node has. Each item is a plain sentence, introduced by a sentence ending in a colon.
+
+**Headings are Title Case**, every one of them, including the article title ("Meet the Heap," "Inserting a Node," "Removing the Root," "Who Cares?"), short, and often playful.
+
+**Parenthetical asides.** About 3 to 4 per 1,000 words, mostly short and functional: "(aka head)," "(also more generally known as the event target)," "(and swapping, if needed!)," "(as opposed to being shifty and constantly staring at its phone)."
+
+**Human moves he makes that models do not:**
+
+- He opens from his own life or from something real: "If you are anything like me, you probably have a bunch of ideas and too little time to act on them," a Trello screenshot, an xkcd comic, "Linked lists are pretty sweet."
+- He asks the obvious check out loud and answers it bluntly, once per decision rather than in a rapid-fire run: "Now, is 24 less than the parent value of 10? The answer is No. So, we swap the parent and child to ensure the child is always less than the value of the parent." When several checks pass at once, he states them in a single plain sentence ("Our 10 value is less than the parent value of 13, so this is a valid heap structure") instead of a string of "Is X bigger? Yes. Is Y bigger? Yes."
+- He talks to the data and the code like they are little characters: "Good job, 36!", "the something variable only has eyes for one thing," "the event obnoxiously notifies every element along that path."
+- He does visual fake-outs and jokes with real cultural references: "here is what a typical heap looks like, as illustrated by Will Elder from issue #5 of MAD magazine... Oops! Wrong visual." His gags name real things: Godzilla, the Energizer-style bunny "whose trademarked name I probably can't mention here," Seinfeld, xkcd, Trello, a local discotheque. A generic cartoon of a personified box or a pile of laundry is the model version of this move. Aim for one or two real, specific references per article, used as a comparison or a gag rather than as decoration.
+- He re-shows the same code block several times in a row, each time pointing at a different line, instead of showing it once and describing it from memory.
+- He picks up the pace out loud: "We'll go a bit faster now." "Let me rathole on this a bit." "More on that in a bit."
+- He admits things: "I don't know why one would ever want to do this, but if you ever do, you now know what needs to be done." "This kinda sorta maybe affects the code we write."
+- He invents words and exaggerates: "functiony," "bestest," "really REALLY slowly," "nearly 105 years of working with JavaScript."
+- He names the concept right after we have watched it happen: "There is a name for what we just did. It is called bubbling up."
+- He closes warm and a little goofy rather than with a summary slogan. His endings open with a spoken wrap-up beat ("Ok! It is time to wrap things up.", "We just covered a lot of ground here.", "Ok, that's it.", "Phew!", "Alright, my leaf-loving friends, we've finally come to the end of our little deep dive..."), restate in plain words how the thing works and what its performance is, admit one honest limitation ("it's best to stay as far away from insertion sort as possible"), and sign off with a joke or a specific next step ("And with that, you are free to go and use your newfound knowledge to sort all sorts of things really REALLY slowly. If you want to learn about a fast sorting algorithm that leaves bubble sort behind in the dust, you really should become friends with quicksort." "What's not to love about heaps?"). He almost never says "in a future tutorial" (once in 23 articles), so do not end on that phrase.
+
+**Things models do that he does not:**
+
+- Invent a cast of named characters (a frog named Pip, a developer named Priya) for a data structure or language feature. His tutorials use the data itself, a real-world object, or a plain example. Only use a named character when the topic is a simulation or game where a character genuinely moves around.
+- Stage a series of "Attempt 1 / Attempt 2 / Attempt 3" failed approaches before the real answer. He usually walks straight into the mechanism with a concrete example and mentions a simpler alternative in a sentence or two.
+- Reuse the example sentences from this guide word for word. Every quoted example in this document is an illustration of a move, not a template. Never copy "has a name, and it's called," "Take a mental snapshot," "Do you know why?", "What's noteworthy is that," "go one level deeper," "Pretty neat, right?", "What makes this work so well is," or "that is something we will explore in a future tutorial" verbatim. Say the same kind of thing in fresh words, and do not make the same move more than once or twice in a piece.
+- Over-explain edge cases and precision caveats up front. He keeps the main walkthrough clean and parks the caveat in a short note or a later section.
+- Lean on `it` and `which` to point back at things. He repeats the noun instead ("our middle element," "our 60 value," "the 24 node") so the reader never has to resolve a pronoun. `it` shows up about 12 times per 1,000 words in his writing and nearly twice that in model drafts.
+
+### Calibration Excerpt
+
+Below is an unedited stretch of Kirupa's binary search tutorial. `[image]` marks where a figure sits. Read it for rhythm before drafting: the colon handoff into nearly every image, the one-sentence paragraphs, the future tense ("will be," "we'll look at"), "our" in front of every value, the tangent and the return ("Let's talk about this for a brief moment... For now, we are good! OK, where were we? Yes!"), the plain bulleted rules, the 30-plus-word sentences sitting next to five-word ones, and the "ginormous YES." Match the rhythm, not the words. Do not copy phrases from it.
+
+> With the paperwork out of the way, the first real thing we do is find the middle element of our entire collection and check if the value here is the target we are looking for. For our collection, the middle element is 32:
+>
+> [image]
+>
+> How did we get 32? This is especially confusing when we have an even number of items as we do in this example. Let's talk about this for a brief moment.
+>
+> When dealing with a collection of odd numbers of elements, we have a clear middle element we can pick:
+>
+> [image]
+>
+> As we see here, we have five elements. The third element would be the middle.
+>
+> For arrays with even numbers of elements, there is a trick we need to use. The middle element will be one that is to the left of the ideal midpoint. This can be visualized as follows:
+>
+> [image]
+>
+> We have to do something like this for when we have six elements, like in this example, there is no clear middle element. Either we will be heavy on the left or we will be heavy on the right. There is no way around that, so the general consensus is that we want to lean left towards the start of our collection when we are in a tie-breaking situation. When we apply this trick to our larger example that has an even number of items, we can see how we chose the number 32:
+>
+> [image]
+>
+> Later on, we'll look at a more formal way of finding the middle element that takes our hand-wavy explanation into something more concrete. For now, we are good!
+>
+> OK, where were we? Yes! We need to check if our middle element contains the target value of 60 that we are looking for. We can tell that 32 is not equal to 60. What we do next is the famed division operation that binary search is known for.
+>
+> ## Dividing FTW!
+>
+> With our middle element not matching our target value, our next step is to figure out where to go and continue our search. We put our finger on the middle element and mentally divide our list into a left half and a right half:
+>
+> [image]
+>
+> For this next step, we ask ourselves whether the value we are looking for (60) is greater than or less than the value in our current middle element (32):
+>
+> - If the value we are looking for is greater than our middle element value, the value we are looking for must be in the right half
+> - If the value we are looking for is less than our middle element value, the value we are looking for must be in the left half
+>
+> In our case, 60 is greater than 32, so it must mean that we need to continue our search by looking in the right half:
+>
+> [image]
+>
+> At this moment, we only care about what is contained in the right half of our collection. We can safely ignore all other items. To be really specific, this means our earlier midpoint and all items left of it are no longer relevant for our future search activities:
+>
+> [image]
+>
+> ...
+>
+> The value of our middle element is going to be 60. When we ask ourselves if the middle element value of 60 is what we are looking for, the answer will be a ginormous YES. This is exactly what we have been looking for, and we will return the index position of where our 60 value is located.
+
+### Count Before You Deliver
+
+Numeric targets are easy to agree with and easy to miss. Before handing over a long-form draft in Kirupa's voice, actually count these in the prose (skip code blocks and image markers) and revise until each one lands in range. Scale the counts to your draft's length:
+
+| Check | Target per 1,000 words of prose | In a 1,600-word draft |
+| --- | --- | --- |
+| Image markers | 8 to 11 | 13 to 18 |
+| `will` / `going to` | about 7 | about 11 |
+| `we` / `our` / `us` | 50 to 70 | 80 to 110 |
+| Contractions | 10 to 14 | 16 to 22 |
+| Ellipses as spoken pauses | about 1 | 1 or 2 |
+| Bulleted lists | 1 to 2 | 2 or 3 |
+| Bolded terms or values | about 8 | about 13 |
+| Questions | about 1 in 40 sentences | 2 or 3 |
+| Sentences of 30+ words | about 1 in 12 sentences | 7 or 8 |
+| Sentences of 5 words or fewer | about 1 in 16 sentences | 5 or 6 |
+| One-sentence paragraphs | about 30% of paragraphs | mostly colon handoffs |
+| Paragraphs ending in a colon | about 55% of paragraphs | |
+| Headings | Title Case, every one | |
+| Parenthetical asides | 3 to 4 | 5 or 6 |
+| Sentences starting with And, But, or So | at most 1 in 75 sentences | 1 or 2 |
+| Code blocks | 1 to 2 (DSA), 2 to 3 (language features) | 2 to 5 |
+| Real, specific cultural references or fake-outs | 1 or 2 per article | 1 or 2 |
+
 ## Signature Traits
 
 This style has six defining traits:
@@ -875,7 +1012,7 @@ Asking the reader to do something specific is fine, and is a different move: "Ta
 
 **Rating your own example.** "This is doing a lot of quiet work." "This little function is deceptively powerful." "There is more happening here than it looks." The elegance either survives contact with the reader or it does not, and narrating it does not help. Show the four pairs, then show them working on a grid a thousand times larger. The reader gets there without being escorted.
 
-**Archaic register reached for as gravitas.** "for" used to mean "because," along with "thus," "hence," "indeed," and "one might say." These are a costume. A sentence that would sound ridiculous said out loud to a coworker is not more serious, it is just older.
+**Archaic register reached for as gravitas.** "thus," "hence," "indeed," and "one might say." These are a costume. (A casual "for" meaning "because" is fine in Kirupa's voice when it sounds spoken, as in "we'll default to max heaps, for a min heap is just the opposite"; it shows up in about one in five of his tutorials. What is banned is stacking it with other old-fashioned words to sound weighty.) A sentence that would sound ridiculous said out loud to a coworker is not more serious, it is just older.
 
 **The verbless mic drop.** "Four pairs of numbers, any size world." A fragment compressed into a slogan and parked at the end of a paragraph for cadence. One of these in a long article can land. A habit of them turns every paragraph into a curtain call, and the reader stops believing any of them.
 
@@ -1056,7 +1193,7 @@ These apply to article output, not to reference documents like this one.
 - Avoid mechanical boldface on every key phrase in a paragraph. Reserve bold for a specific value (`has a number of **6**`), a core term on first introduction, or an emphatic `**Nope**` / `**YES**`.
 - Do not open vertical list items with a bolded inline header and a colon, as in "**Security:** it matters." Write each list item as a normal sentence or phrase.
 - Do not decorate bullets or headings with emoji like check marks, rockets, lightbulbs, brains, or blue diamonds. Emoji are fine when the author's own voice uses them, and fine on social channels where they are native. Decorative emoji added for structure are the tell.
-- Write headings in sentence case by default unless the author's drafts or target publication consistently use another capitalization style. Avoid the colon-split title, as in "The power of caching: why it works," unless that pattern is also part of the author's established voice.
+- Write headings in Title Case for Kirupa and kirupa.com (146 of 158 headings in his book-era tutorials are Title Case). For other authors, follow their drafts or publication, and use sentence case only when there is no pattern to follow. Avoid the colon-split title, as in "The power of caching: why it works," unless that pattern is also part of the author's established voice.
 - Use straight ASCII quotation marks (`" "` and `' '`) rather than curly quotation marks (`“ ”` and `‘ ’`), and do not leave markdown syntax where it will not render. See the LinkedIn and X guidance under Channel Formats.
 - Use a semicolon when its relationship between clauses is useful. Prefer a period when the mark is merely performing seriousness.
 - The Oxford comma is house style, not a tell by itself. Stay consistent in technical lists, where ambiguity costs the reader something real.
@@ -1071,7 +1208,7 @@ Read punctuation aloud as stage directions. If the sentence makes you pause, dou
 
 **Both-sidesing.** Every claim balanced by its counterpoint leaves the reader with nothing. Have an opinion and say it. Tradeoffs are worth naming once, not bolted onto every sentence as insurance.
 
-**Register scrubbing.** Use contractions. Don't, you'll, it's, here's. Formal register is the default failure mode, and it is the fastest way to lose the reader.
+**Register scrubbing.** Use contractions, but at a human rate. Don't, you'll, it's, here's. Formal register is the default failure mode, and it is the fastest way to lose the reader. The opposite failure is contracting every possible word, which reads as performed casualness; Kirupa uses about 12 contractions per 1,000 words and happily writes "it is" and "we are" right next to "it's" and "we'll."
 
 **Emotionally flat diction.** A technically correct word can still miss the author's mood. "Scheme" and "plan" name similar arrangements, but one makes the reader expect trouble. Preserve that kind of deliberate connotation when the author uses it, and choose plain words for opaque ideas. Do not reach for rare words merely to seem less machine-like.
 
@@ -1265,7 +1402,7 @@ Examples of good containers:
 
 Stay with this anchor for most of the core explanation. Do not keep switching metaphors unless the article explicitly pivots to a more formal representation later.
 
-If the running example involves recurring actors, give them human names instead of labels. "Lisa checks her work, Ralph does not" beats "washer one" and "washer two." Names are easier to remember, and they become reusable shorthand later in the piece ("a Ralph-like AI") that compresses a whole paragraph of re-explanation into two words.
+Most running examples do not need actors at all. Kirupa's data structure and language tutorials use the data itself ("our 24 node"), a real object, or a plain example, and models that invent a named character for every topic sound generated. Only when the example genuinely involves recurring actors (a game character moving on a grid, two workers being compared) should you give them human names instead of labels. "Lisa checks her work, Ralph does not" beats "washer one" and "washer two." Names are easier to remember, and they become reusable shorthand later in the piece ("a Ralph-like AI") that compresses a whole paragraph of re-explanation into two words.
 
 ### 3. Freeze the Initial State
 
@@ -1514,9 +1651,10 @@ that is an image, a code block, or a table.
 Order matters: prose, then image, then code. Show the idea visually, then show
 the implementation. Do not explain in code and then illustrate.
 
-A useful density target for a full explainer is four to six images per thousand
-words, but treat that as a description of what well-paced articles happen to
-look like rather than a quota to hit.
+Kirupa's tutorials carry about ten images per thousand words of prose, with a
+visual break roughly every 65 words. That is far denser than most writers
+expect. In a step-by-step walkthrough, nearly every step gets its own image of
+the updated state, introduced by one or two sentences that end in a colon.
 
 ### Visual Style Guidelines
 
@@ -1855,7 +1993,7 @@ Do not:
 - announce insight with stock phrases like "Here's the tell," "Here's the thing," or "The secret is"
 - write applause lines that rate your own explanation instead of adding to it
 - instruct the reader to appreciate, admire, or sit with something
-- use "for" to mean "because," or reach for "thus," "hence," or "indeed"
+- reach for "thus," "hence," or "indeed"
 - use images as generic filler
 - overdo humor
 - sound like marketing copy
@@ -1888,6 +2026,7 @@ When asked to write in this format, follow this working order:
 11. Add real-world applications if they genuinely strengthen the article.
 12. End with a crisp recap.
 13. Run a final proofreading and humanizer pass before delivering. This is the last check before any draft or revision is finalized:
+    - **Fingerprint count:** For long-form in Kirupa's voice, run the Count Before You Deliver table under Kirupa's Long-Form Fingerprint and revise until every row is in range.
     - **Mechanical and artifact check:** Read every sentence for agreement, doubled verbs and conjunctions, dangling subjects, reason-because redundancy, and spelling, then check the piece against Prose, Code, and Figures Have To Agree.
     - **Humanizer 24-pattern and Kirupa-corpus check:** Scan every paragraph for banned machine vocabulary, significance inflation, undue notability claims, superficial `-ing` tail clauses (`, highlighting...`, `, underscoring...`, `, ensuring...`), promotional language, vague attributions (`experts argue`), formulaic `"Despite these challenges"` sections, copula avoidance (`serves as` instead of `is`), negative parallelisms (`not only... but`, `it's not just about X, it's Y`), rule-of-three reflexes, synonym cycling, false `"from X to Y"` ranges, em dashes in native KONVO prose, mechanical boldface, `**Bold:**` inline-header bullets, decorative emoji, curly quotes, collaborative/sycophantic artifacts, invented reading habits (`the one I keep coming back to`), wordy filler (`in order to`, `due to the fact that`), stacked hedging, generic positive conclusions, figurative stand-ins for a plain fact (lines outside doors, gates, and personified abstract nouns), and second-wave LLM explainer syntax (epigrammatic paragraph closers, `[Imperative] and [consequence]` chains, counted triads, anaphoric fragments, and verbless stage directions). Rewrite any flagged sentence into Kirupa's unpacked, spoken cadence before returning the output.
     - **After-figure check:** Reread the paragraph right after every figure. Rewrite it if it opens with a verdict about the picture ("Both ends are occupied."), renames what the figure already labeled, has no actor in charge, crams several reasons into one clause, or ends on an "X, not Y" reframe. It should add the why in words you would say aloud to a friend.
@@ -2006,7 +2145,7 @@ Before delivering, verify:
 - the star term is described in plain words before it is first named in every artifact (TL;DR, intro, figure labels, slide text, speaker notes), with only the title exempt
 - the conclusion reconnects to the main mental model
 - the tone has some personality without turning into a bit
-- recurring actors in the running example have names, not labels
+- recurring actors, when the example truly has them, have names rather than labels; no character was invented for a topic that does not need one
 - every branch the article depends on later is planted at first mention
 - no summary paragraph promises more than a later caveat allows
 - walkthroughs distinguish what the reader can see from what the system can see

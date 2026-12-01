@@ -1,0 +1,2170 @@
+{
+ "run": "pool6",
+ "articles": {
+  "bubbling": {
+   "likeness": 97.71241830065358,
+   "groups": {
+    "Tone & voice": 100.0,
+    "Sentence length": 100.0,
+    "Paragraph spacing": 52.17391304347826,
+    "Visual pacing": 100.0,
+    "Length": 100.0,
+    "Word choice": 0.0
+   },
+   "features": {
+    "we_per_k": 54.73897617840852,
+    "you_per_k": 2.0273694880892044,
+    "i_per_k": 1.5205271160669032,
+    "contractions_per_k": 11.150532184490624,
+    "question_pct": 2.380952380952381,
+    "exclaim_pct": 3.1746031746031744,
+    "paren_per_k": 3.5478966041561075,
+    "emdash_per_k": 0.0,
+    "spaced_hyphen_per_k": 0.0,
+    "hinge_per_k": 7.095793208312215,
+    "ai_vocab_per_k": 0.0,
+    "ai_construct_pct": 0.7936507936507936,
+    "and_but_so_start_pct": 1.5873015873015872,
+    "bold_per_k": 5.575266092245312,
+    "ellipsis_per_k": 0.5068423720223011,
+    "caps_emphasis_per_k": 0.0,
+    "sent_len_median": 16.0,
+    "sent_len_iqr": 11,
+    "sent_len_sd_within_para": 4.809462913123375,
+    "short_sent_pct": 4.761904761904762,
+    "long_sent_pct": 7.142857142857143,
+    "para_sents_mean": 2.4705882352941178,
+    "single_sent_para_pct": 23.529411764705884,
+    "para_words_median": 35,
+    "title_case_heading_pct": 100.0,
+    "colon_para_pct": 43.13725490196079,
+    "visuals_per_k": 8.616320324379119,
+    "code_per_k": 2.5342118601115056,
+    "breaks_per_k": 11.150532184490624,
+    "run_words_median": 78,
+    "run_words_p90": 159,
+    "visual_intro_colon_pct": 100.0,
+    "headings_per_k": 4.5615813482007095,
+    "lists_per_k": 0.0,
+    "total_words": 1973,
+    "intro_words": 129,
+    "_n_sents": 126
+   },
+   "report": {
+    "we_per_k": {
+     "value": 54.73897617840852,
+     "kirupa_median": 68.50192061459667,
+     "z": -0.7733354333220207,
+     "pct": 30.434782608695652
+    },
+    "you_per_k": {
+     "value": 2.0273694880892044,
+     "kirupa_median": 2.2271714922048997,
+     "z": -0.11890484119441867,
+     "pct": 43.47826086956522
+    },
+    "i_per_k": {
+     "value": 1.5205271160669032,
+     "kirupa_median": 1.0476689366160294,
+     "z": 0.35657809740028884,
+     "pct": 65.21739130434783
+    },
+    "contractions_per_k": {
+     "value": 11.150532184490624,
+     "kirupa_median": 12.039660056657222,
+     "z": -0.21949518555639586,
+     "pct": 39.130434782608695
+    },
+    "question_pct": {
+     "value": 2.380952380952381,
+     "kirupa_median": 2.3255813953488373,
+     "z": 0.020914728682170484,
+     "pct": 52.17391304347826
+    },
+    "exclaim_pct": {
+     "value": 3.1746031746031744,
+     "kirupa_median": 2.8368794326241136,
+     "z": 0.1595896079933442,
+     "pct": 56.52173913043478
+    },
+    "paren_per_k": {
+     "value": 3.5478966041561075,
+     "kirupa_median": 3.5746201966041107,
+     "z": -0.015093530968716221,
+     "pct": 47.82608695652174
+    },
+    "emdash_per_k": {
+     "value": 0.0,
+     "kirupa_median": 0.0,
+     "z": 0.0,
+     "pct": 100.0
+    },
+    "spaced_hyphen_per_k": {
+     "value": 0.0,
+     "kirupa_median": 0.0,
+     "z": 0.0,
+     "pct": 56.52173913043478
+    },
+    "hinge_per_k": {
+     "value": 7.095793208312215,
+     "kirupa_median": 10.061919504643964,
+     "z": -0.8980355519897308,
+     "pct": 13.043478260869565
+    },
+    "ai_vocab_per_k": {
+     "value": 0.0,
+     "kirupa_median": 0.0,
+     "z": 0.0,
+     "pct": 82.6086956521739
+    },
+    "ai_construct_pct": {
+     "value": 0.7936507936507936,
+     "kirupa_median": 0.0,
+     "z": 1.020244940209175,
+     "pct": 86.95652173913044
+    },
+    "and_but_so_start_pct": {
+     "value": 1.5873015873015872,
+     "kirupa_median": 1.3245033112582782,
+     "z": 0.10753617856266856,
+     "pct": 56.52173913043478
+    },
+    "bold_per_k": {
+     "value": 5.575266092245312,
+     "kirupa_median": 8.327994875080078,
+     "z": -0.5449697990759702,
+     "pct": 30.434782608695652
+    },
+    "ellipsis_per_k": {
+     "value": 0.5068423720223011,
+     "kirupa_median": 0.7158196134574087,
+     "z": -0.352267028070179,
+     "pct": 30.434782608695652
+    },
+    "caps_emphasis_per_k": {
+     "value": 0.0,
+     "kirupa_median": 0.0,
+     "z": 0.0,
+     "pct": 73.91304347826087
+    },
+    "sent_len_median": {
+     "value": 16.0,
+     "kirupa_median": 16,
+     "z": 0.0,
+     "pct": 60.869565217391305
+    },
+    "sent_len_iqr": {
+     "value": 11,
+     "kirupa_median": 11,
+     "z": 0.0,
+     "pct": 65.21739130434783
+    },
+    "sent_len_sd_within_para": {
+     "value": 4.809462913123375,
+     "kirupa_median": 5.464395274441462,
+     "z": -1.0929892388913174,
+     "pct": 8.695652173913043
+    },
+    "short_sent_pct": {
+     "value": 4.761904761904762,
+     "kirupa_median": 5.825242718446602,
+     "z": -0.5111173810942484,
+     "pct": 30.434782608695652
+    },
+    "long_sent_pct": {
+     "value": 7.142857142857143,
+     "kirupa_median": 7.8125,
+     "z": -0.26765873015873,
+     "pct": 39.130434782608695
+    },
+    "para_sents_mean": {
+     "value": 2.4705882352941178,
+     "kirupa_median": 2.5,
+     "z": -0.10631259426847627,
+     "pct": 43.47826086956522
+    },
+    "single_sent_para_pct": {
+     "value": 23.529411764705884,
+     "kirupa_median": 29.6875,
+     "z": -0.6847487993029583,
+     "pct": 30.434782608695652
+    },
+    "para_words_median": {
+     "value": 35,
+     "kirupa_median": 36.5,
+     "z": -0.2698,
+     "pct": 39.130434782608695
+    },
+    "colon_para_pct": {
+     "value": 43.13725490196079,
+     "kirupa_median": 56.75675675675676,
+     "z": -2.798304757245932,
+     "pct": 0.0
+    },
+    "title_case_heading_pct": {
+     "value": 100.0,
+     "kirupa_median": 100.0,
+     "z": 0.0,
+     "pct": 100.0
+    },
+    "visuals_per_k": {
+     "value": 8.616320324379119,
+     "kirupa_median": 9.838998211091234,
+     "z": -0.5333897248999451,
+     "pct": 30.434782608695652
+    },
+    "code_per_k": {
+     "value": 2.5342118601115056,
+     "kirupa_median": 1.549186676994578,
+     "z": 0.8375364952369108,
+     "pct": 82.6086956521739
+    },
+    "breaks_per_k": {
+     "value": 11.150532184490624,
+     "kirupa_median": 11.996904024767803,
+     "z": -0.40272518105293387,
+     "pct": 34.78260869565217
+    },
+    "run_words_median": {
+     "value": 78,
+     "kirupa_median": 64.50000000000003,
+     "z": 0.676814907456901,
+     "pct": 82.6086956521739
+    },
+    "run_words_p90": {
+     "value": 159,
+     "kirupa_median": 183.00000000000006,
+     "z": -0.5541998856891215,
+     "pct": 39.130434782608695
+    },
+    "visual_intro_colon_pct": {
+     "value": 100.0,
+     "kirupa_median": 100.0,
+     "z": 0.0,
+     "pct": 100.0
+    },
+    "headings_per_k": {
+     "value": 4.5615813482007095,
+     "kirupa_median": 4.818221638195357,
+     "z": -0.1543055141682473,
+     "pct": 39.130434782608695
+    },
+    "lists_per_k": {
+     "value": 0.0,
+     "kirupa_median": 1.4847809948032664,
+     "z": -2.4073276349371606,
+     "pct": 0.0
+    },
+    "total_words": {
+     "value": 1973,
+     "kirupa_median": 1561.0000000000005,
+     "z": 0.5916243141746975,
+     "pct": 78.26086956521739
+    },
+    "intro_words": {
+     "value": 129,
+     "kirupa_median": 116.00000000000003,
+     "z": 0.2889449584867152,
+     "pct": 65.21739130434783
+    }
+   }
+  },
+  "bubbling_b": {
+   "likeness": 81.74019607843137,
+   "groups": {
+    "Tone & voice": 60.86956521739131,
+    "Sentence length": 100.0,
+    "Paragraph spacing": 17.391304347826086,
+    "Visual pacing": 100.0,
+    "Length": 100.0,
+    "Word choice": 0.0
+   },
+   "features": {
+    "we_per_k": 50.02428363283147,
+    "you_per_k": 1.942690626517727,
+    "i_per_k": 8.742107819329771,
+    "contractions_per_k": 11.656143759106362,
+    "question_pct": 2.4390243902439024,
+    "exclaim_pct": 1.6260162601626016,
+    "paren_per_k": 2.4283632831471587,
+    "emdash_per_k": 0.0,
+    "spaced_hyphen_per_k": 0.0,
+    "hinge_per_k": 9.713453132588635,
+    "ai_vocab_per_k": 0.0,
+    "ai_construct_pct": 0.0,
+    "and_but_so_start_pct": 0.8130081300813008,
+    "bold_per_k": 4.856726566294317,
+    "ellipsis_per_k": 0.48567265662943176,
+    "caps_emphasis_per_k": 0.0,
+    "sent_len_median": 16,
+    "sent_len_iqr": 10,
+    "sent_len_sd_within_para": 5.731385678540453,
+    "short_sent_pct": 3.252032520325203,
+    "long_sent_pct": 7.317073170731708,
+    "para_sents_mean": 2.86046511627907,
+    "single_sent_para_pct": 13.953488372093023,
+    "para_words_median": 51,
+    "title_case_heading_pct": 100.0,
+    "colon_para_pct": 53.48837209302326,
+    "visuals_per_k": 7.770762506070908,
+    "code_per_k": 2.4283632831471587,
+    "breaks_per_k": 10.199125789218067,
+    "run_words_median": 79.5,
+    "run_words_p90": 256,
+    "visual_intro_colon_pct": 100.0,
+    "headings_per_k": 4.3710539096648855,
+    "lists_per_k": 0.9713453132588635,
+    "total_words": 2059,
+    "intro_words": 130,
+    "_n_sents": 123
+   },
+   "report": {
+    "we_per_k": {
+     "value": 50.02428363283147,
+     "kirupa_median": 68.50192061459667,
+     "z": -1.038252495191941,
+     "pct": 26.08695652173913
+    },
+    "you_per_k": {
+     "value": 1.942690626517727,
+     "kirupa_median": 2.2271714922048997,
+     "z": -0.16929836268207288,
+     "pct": 43.47826086956522
+    },
+    "i_per_k": {
+     "value": 8.742107819329771,
+     "kirupa_median": 1.0476689366160294,
+     "z": 4,
+     "pct": 100.0
+    },
+    "contractions_per_k": {
+     "value": 11.656143759106362,
+     "kirupa_median": 12.039660056657222,
+     "z": -0.09467702400297152,
+     "pct": 47.82608695652174
+    },
+    "question_pct": {
+     "value": 2.4390243902439024,
+     "kirupa_median": 2.3255813953488373,
+     "z": 0.04284968803176396,
+     "pct": 52.17391304347826
+    },
+    "exclaim_pct": {
+     "value": 1.6260162601626016,
+     "kirupa_median": 2.8368794326241136,
+     "z": -0.5721871310980883,
+     "pct": 21.73913043478261
+    },
+    "paren_per_k": {
+     "value": 2.4283632831471587,
+     "kirupa_median": 3.5746201966041107,
+     "z": -0.6474078758322162,
+     "pct": 17.391304347826086
+    },
+    "emdash_per_k": {
+     "value": 0.0,
+     "kirupa_median": 0.0,
+     "z": 0.0,
+     "pct": 100.0
+    },
+    "spaced_hyphen_per_k": {
+     "value": 0.0,
+     "kirupa_median": 0.0,
+     "z": 0.0,
+     "pct": 56.52173913043478
+    },
+    "hinge_per_k": {
+     "value": 9.713453132588635,
+     "kirupa_median": 10.061919504643964,
+     "z": -0.10550298925759762,
+     "pct": 47.82608695652174
+    },
+    "ai_vocab_per_k": {
+     "value": 0.0,
+     "kirupa_median": 0.0,
+     "z": 0.0,
+     "pct": 82.6086956521739
+    },
+    "ai_construct_pct": {
+     "value": 0.0,
+     "kirupa_median": 0.0,
+     "z": 0.0,
+     "pct": 86.95652173913044
+    },
+    "and_but_so_start_pct": {
+     "value": 0.8130081300813008,
+     "kirupa_median": 1.3245033112582782,
+     "z": -0.20930212315368193,
+     "pct": 26.08695652173913
+    },
+    "bold_per_k": {
+     "value": 4.856726566294317,
+     "kirupa_median": 8.327994875080078,
+     "z": -0.6872222227536868,
+     "pct": 21.73913043478261
+    },
+    "ellipsis_per_k": {
+     "value": 0.48567265662943176,
+     "kirupa_median": 0.7158196134574087,
+     "z": -0.3879522188370085,
+     "pct": 30.434782608695652
+    },
+    "caps_emphasis_per_k": {
+     "value": 0.0,
+     "kirupa_median": 0.0,
+     "z": 0.0,
+     "pct": 73.91304347826087
+    },
+    "sent_len_median": {
+     "value": 16,
+     "kirupa_median": 16,
+     "z": 0.0,
+     "pct": 60.869565217391305
+    },
+    "sent_len_iqr": {
+     "value": 10,
+     "kirupa_median": 11,
+     "z": -0.6745,
+     "pct": 39.130434782608695
+    },
+    "sent_len_sd_within_para": {
+     "value": 5.731385678540453,
+     "kirupa_median": 5.464395274441462,
+     "z": 0.4455691240850308,
+     "pct": 65.21739130434783
+    },
+    "short_sent_pct": {
+     "value": 3.252032520325203,
+     "kirupa_median": 5.825242718446602,
+     "z": -1.2368715415239395,
+     "pct": 13.043478260869565
+    },
+    "long_sent_pct": {
+     "value": 7.317073170731708,
+     "kirupa_median": 7.8125,
+     "z": -0.19802393857271894,
+     "pct": 39.130434782608695
+    },
+    "para_sents_mean": {
+     "value": 2.86046511627907,
+     "kirupa_median": 2.5,
+     "z": 1.3029473762671446,
+     "pct": 95.65217391304348
+    },
+    "single_sent_para_pct": {
+     "value": 13.953488372093023,
+     "kirupa_median": 29.6875,
+     "z": -1.7495438777053374,
+     "pct": 8.695652173913043
+    },
+    "para_words_median": {
+     "value": 51,
+     "kirupa_median": 36.5,
+     "z": 2.6080666666666668,
+     "pct": 100.0
+    },
+    "colon_para_pct": {
+     "value": 53.48837209302326,
+     "kirupa_median": 56.75675675675676,
+     "z": -0.6715323695788806,
+     "pct": 21.73913043478261
+    },
+    "title_case_heading_pct": {
+     "value": 100.0,
+     "kirupa_median": 100.0,
+     "z": 0.0,
+     "pct": 100.0
+    },
+    "visuals_per_k": {
+     "value": 7.770762506070908,
+     "kirupa_median": 9.838998211091234,
+     "z": -0.9022619004712428,
+     "pct": 17.391304347826086
+    },
+    "code_per_k": {
+     "value": 2.4283632831471587,
+     "kirupa_median": 1.549186676994578,
+     "z": 0.7475367188900658,
+     "pct": 82.6086956521739
+    },
+    "breaks_per_k": {
+     "value": 10.199125789218067,
+     "kirupa_median": 11.996904024767803,
+     "z": -0.8554284664854687,
+     "pct": 21.73913043478261
+    },
+    "run_words_median": {
+     "value": 79.5,
+     "kirupa_median": 64.50000000000003,
+     "z": 0.7447476280860474,
+     "pct": 82.6086956521739
+    },
+    "run_words_p90": {
+     "value": 256,
+     "kirupa_median": 183.00000000000006,
+     "z": 1.3249710760965348,
+     "pct": 86.95652173913044
+    },
+    "visual_intro_colon_pct": {
+     "value": 100.0,
+     "kirupa_median": 100.0,
+     "z": 0.0,
+     "pct": 100.0
+    },
+    "headings_per_k": {
+     "value": 4.3710539096648855,
+     "kirupa_median": 4.818221638195357,
+     "z": -0.26886053733722276,
+     "pct": 39.130434782608695
+    },
+    "lists_per_k": {
+     "value": 0.9713453132588635,
+     "kirupa_median": 1.4847809948032664,
+     "z": -0.8324513239802127,
+     "pct": 17.391304347826086
+    },
+    "total_words": {
+     "value": 2059,
+     "kirupa_median": 1561.0000000000005,
+     "z": 0.6993979269243916,
+     "pct": 78.26086956521739
+    },
+    "intro_words": {
+     "value": 130,
+     "kirupa_median": 116.00000000000003,
+     "z": 0.3099599320138778,
+     "pct": 65.21739130434783
+    }
+   }
+  },
+  "closures": {
+   "likeness": 87.37745098039215,
+   "groups": {
+    "Tone & voice": 100.0,
+    "Sentence length": 69.56521739130434,
+    "Paragraph spacing": 8.695652173913043,
+    "Visual pacing": 100.0,
+    "Length": 100.0,
+    "Word choice": 26.08695652173913
+   },
+   "features": {
+    "we_per_k": 50.29239766081871,
+    "you_per_k": 4.093567251461988,
+    "i_per_k": 0.0,
+    "contractions_per_k": 11.11111111111111,
+    "question_pct": 2.9411764705882355,
+    "exclaim_pct": 1.9607843137254901,
+    "paren_per_k": 1.7543859649122806,
+    "emdash_per_k": 0.0,
+    "spaced_hyphen_per_k": 0.0,
+    "hinge_per_k": 8.187134502923977,
+    "ai_vocab_per_k": 0.0,
+    "ai_construct_pct": 0.9803921568627451,
+    "and_but_so_start_pct": 2.9411764705882355,
+    "bold_per_k": 9.35672514619883,
+    "ellipsis_per_k": 0.5847953216374269,
+    "caps_emphasis_per_k": 0.0,
+    "sent_len_median": 16.0,
+    "sent_len_iqr": 9,
+    "sent_len_sd_within_para": 6.528839805323712,
+    "short_sent_pct": 3.9215686274509802,
+    "long_sent_pct": 7.8431372549019605,
+    "para_sents_mean": 2.8333333333333335,
+    "single_sent_para_pct": 8.333333333333334,
+    "para_words_median": 47.0,
+    "title_case_heading_pct": 100.0,
+    "colon_para_pct": 69.44444444444444,
+    "visuals_per_k": 10.526315789473683,
+    "code_per_k": 2.923976608187134,
+    "breaks_per_k": 13.450292397660817,
+    "run_words_median": 67.0,
+    "run_words_p90": 168,
+    "visual_intro_colon_pct": 100.0,
+    "headings_per_k": 4.093567251461988,
+    "lists_per_k": 1.1695906432748537,
+    "total_words": 1710,
+    "intro_words": 136,
+    "_n_sents": 102
+   },
+   "report": {
+    "we_per_k": {
+     "value": 50.29239766081871,
+     "kirupa_median": 68.50192061459667,
+     "z": -1.0231872539585287,
+     "pct": 26.08695652173913
+    },
+    "you_per_k": {
+     "value": 4.093567251461988,
+     "kirupa_median": 2.2271714922048997,
+     "z": 1.1107170438185183,
+     "pct": 78.26086956521739
+    },
+    "i_per_k": {
+     "value": 0.0,
+     "kirupa_median": 1.0476689366160294,
+     "z": -0.7900377160817182,
+     "pct": 34.78260869565217
+    },
+    "contractions_per_k": {
+     "value": 11.11111111111111,
+     "kirupa_median": 12.039660056657222,
+     "z": -0.2292268969188839,
+     "pct": 39.130434782608695
+    },
+    "question_pct": {
+     "value": 2.9411764705882355,
+     "kirupa_median": 2.3255813953488373,
+     "z": 0.23252257181942546,
+     "pct": 60.869565217391305
+    },
+    "exclaim_pct": {
+     "value": 1.9607843137254901,
+     "kirupa_median": 2.8368794326241136,
+     "z": -0.41399421838273454,
+     "pct": 26.08695652173913
+    },
+    "paren_per_k": {
+     "value": 1.7543859649122806,
+     "kirupa_median": 3.5746201966041107,
+     "z": -1.0280714241475764,
+     "pct": 8.695652173913043
+    },
+    "emdash_per_k": {
+     "value": 0.0,
+     "kirupa_median": 0.0,
+     "z": 0.0,
+     "pct": 100.0
+    },
+    "spaced_hyphen_per_k": {
+     "value": 0.0,
+     "kirupa_median": 0.0,
+     "z": 0.0,
+     "pct": 56.52173913043478
+    },
+    "hinge_per_k": {
+     "value": 8.187134502923977,
+     "kirupa_median": 10.061919504643964,
+     "z": -0.5676169574990245,
+     "pct": 26.08695652173913
+    },
+    "ai_vocab_per_k": {
+     "value": 0.0,
+     "kirupa_median": 0.0,
+     "z": 0.0,
+     "pct": 82.6086956521739
+    },
+    "ai_construct_pct": {
+     "value": 0.9803921568627451,
+     "kirupa_median": 0.0,
+     "z": 1.2603025731995692,
+     "pct": 86.95652173913044
+    },
+    "and_but_so_start_pct": {
+     "value": 2.9411764705882355,
+     "kirupa_median": 1.3245033112582782,
+     "z": 0.6615372678872875,
+     "pct": 73.91304347826087
+    },
+    "bold_per_k": {
+     "value": 9.35672514619883,
+     "kirupa_median": 8.327994875080078,
+     "z": 0.20366224694959584,
+     "pct": 52.17391304347826
+    },
+    "ellipsis_per_k": {
+     "value": 0.5847953216374269,
+     "kirupa_median": 0.7158196134574087,
+     "z": -0.22086394464517448,
+     "pct": 39.130434782608695
+    },
+    "caps_emphasis_per_k": {
+     "value": 0.0,
+     "kirupa_median": 0.0,
+     "z": 0.0,
+     "pct": 73.91304347826087
+    },
+    "sent_len_median": {
+     "value": 16.0,
+     "kirupa_median": 16,
+     "z": 0.0,
+     "pct": 60.869565217391305
+    },
+    "sent_len_iqr": {
+     "value": 9,
+     "kirupa_median": 11,
+     "z": -1.349,
+     "pct": 8.695652173913043
+    },
+    "sent_len_sd_within_para": {
+     "value": 6.528839805323712,
+     "kirupa_median": 5.464395274441462,
+     "z": 1.7764069793551762,
+     "pct": 95.65217391304348
+    },
+    "short_sent_pct": {
+     "value": 3.9215686274509802,
+     "kirupa_median": 5.825242718446602,
+     "z": -0.9150439047723119,
+     "pct": 21.73913043478261
+    },
+    "long_sent_pct": {
+     "value": 7.8431372549019605,
+     "kirupa_median": 7.8125,
+     "z": 0.012245824255628044,
+     "pct": 52.17391304347826
+    },
+    "para_sents_mean": {
+     "value": 2.8333333333333335,
+     "kirupa_median": 2.5,
+     "z": 1.204876068376069,
+     "pct": 95.65217391304348
+    },
+    "single_sent_para_pct": {
+     "value": 8.333333333333334,
+     "kirupa_median": 29.6875,
+     "z": -2.3744771796724478,
+     "pct": 4.3478260869565215
+    },
+    "para_words_median": {
+     "value": 47.0,
+     "kirupa_median": 36.5,
+     "z": 1.8886,
+     "pct": 86.95652173913044
+    },
+    "colon_para_pct": {
+     "value": 69.44444444444444,
+     "kirupa_median": 56.75675675675676,
+     "z": 2.60685135135135,
+     "pct": 95.65217391304348
+    },
+    "title_case_heading_pct": {
+     "value": 100.0,
+     "kirupa_median": 100.0,
+     "z": 0.0,
+     "pct": 100.0
+    },
+    "visuals_per_k": {
+     "value": 10.526315789473683,
+     "kirupa_median": 9.838998211091234,
+     "z": 0.2998403242886415,
+     "pct": 52.17391304347826
+    },
+    "code_per_k": {
+     "value": 2.923976608187134,
+     "kirupa_median": 1.549186676994578,
+     "z": 1.1689414244359737,
+     "pct": 82.6086956521739
+    },
+    "breaks_per_k": {
+     "value": 13.450292397660817,
+     "kirupa_median": 11.996904024767803,
+     "z": 0.6915590379541486,
+     "pct": 73.91304347826087
+    },
+    "run_words_median": {
+     "value": 67.0,
+     "kirupa_median": 64.50000000000003,
+     "z": 0.13528359948573554,
+     "pct": 56.52173913043478
+    },
+    "run_words_p90": {
+     "value": 168,
+     "kirupa_median": 183.00000000000006,
+     "z": -0.3371985143807636,
+     "pct": 39.130434782608695
+    },
+    "visual_intro_colon_pct": {
+     "value": 100.0,
+     "kirupa_median": 100.0,
+     "z": 0.0,
+     "pct": 100.0
+    },
+    "headings_per_k": {
+     "value": 4.093567251461988,
+     "kirupa_median": 4.818221638195357,
+     "z": -0.4356999742382632,
+     "pct": 34.78260869565217
+    },
+    "lists_per_k": {
+     "value": 1.1695906432748537,
+     "kirupa_median": 1.4847809948032664,
+     "z": -0.5110291996971867,
+     "pct": 30.434782608695652
+    },
+    "total_words": {
+     "value": 1710,
+     "kirupa_median": 1561.0000000000005,
+     "z": 0.23026324731449904,
+     "pct": 65.21739130434783
+    },
+    "intro_words": {
+     "value": 136,
+     "kirupa_median": 116.00000000000003,
+     "z": 0.4327763032241432,
+     "pct": 73.91304347826087
+    }
+   }
+  },
+  "closures_b": {
+   "likeness": 100.0,
+   "groups": {
+    "Tone & voice": 100.0,
+    "Sentence length": 100.0,
+    "Paragraph spacing": 26.08695652173913,
+    "Visual pacing": 100.0,
+    "Length": 100.0,
+    "Word choice": 52.17391304347826
+   },
+   "features": {
+    "we_per_k": 49.94742376445846,
+    "you_per_k": 3.6803364879074656,
+    "i_per_k": 0.0,
+    "contractions_per_k": 11.566771819137749,
+    "question_pct": 2.608695652173913,
+    "exclaim_pct": 2.608695652173913,
+    "paren_per_k": 2.103049421661409,
+    "emdash_per_k": 0.0,
+    "spaced_hyphen_per_k": 0.0,
+    "hinge_per_k": 9.46372239747634,
+    "ai_vocab_per_k": 0.0,
+    "ai_construct_pct": 0.0,
+    "and_but_so_start_pct": 2.608695652173913,
+    "bold_per_k": 6.834910620399579,
+    "ellipsis_per_k": 0.5257623554153522,
+    "caps_emphasis_per_k": 0.5257623554153522,
+    "sent_len_median": 15,
+    "sent_len_iqr": 10,
+    "sent_len_sd_within_para": 5.712256658259998,
+    "short_sent_pct": 4.3478260869565215,
+    "long_sent_pct": 6.086956521739131,
+    "para_sents_mean": 2.875,
+    "single_sent_para_pct": 7.5,
+    "para_words_median": 44.0,
+    "title_case_heading_pct": 100.0,
+    "colon_para_pct": 60.0,
+    "visuals_per_k": 8.937960042060988,
+    "code_per_k": 2.628811777076761,
+    "breaks_per_k": 11.566771819137749,
+    "run_words_median": 77,
+    "run_words_p90": 163,
+    "visual_intro_colon_pct": 100.0,
+    "headings_per_k": 7.360672975814931,
+    "lists_per_k": 1.0515247108307044,
+    "total_words": 1902,
+    "intro_words": 142,
+    "_n_sents": 115
+   },
+   "report": {
+    "we_per_k": {
+     "value": 49.94742376445846,
+     "kirupa_median": 68.50192061459667,
+     "z": -1.0425712265425542,
+     "pct": 26.08695652173913
+    },
+    "you_per_k": {
+     "value": 3.6803364879074656,
+     "kirupa_median": 2.2271714922048997,
+     "z": 0.8647978973386502,
+     "pct": 69.56521739130434
+    },
+    "i_per_k": {
+     "value": 0.0,
+     "kirupa_median": 1.0476689366160294,
+     "z": -0.7900377160817182,
+     "pct": 34.78260869565217
+    },
+    "contractions_per_k": {
+     "value": 11.566771819137749,
+     "kirupa_median": 12.039660056657222,
+     "z": -0.11673989162981176,
+     "pct": 47.82608695652174
+    },
+    "question_pct": {
+     "value": 2.608695652173913,
+     "kirupa_median": 2.3255813953488373,
+     "z": 0.1069379170879676,
+     "pct": 52.17391304347826
+    },
+    "exclaim_pct": {
+     "value": 2.608695652173913,
+     "kirupa_median": 2.8368794326241136,
+     "z": -0.10782706557463355,
+     "pct": 43.47826086956522
+    },
+    "paren_per_k": {
+     "value": 2.103049421661409,
+     "kirupa_median": 3.5746201966041107,
+     "z": -0.8311457042114512,
+     "pct": 8.695652173913043
+    },
+    "emdash_per_k": {
+     "value": 0.0,
+     "kirupa_median": 0.0,
+     "z": 0.0,
+     "pct": 100.0
+    },
+    "spaced_hyphen_per_k": {
+     "value": 0.0,
+     "kirupa_median": 0.0,
+     "z": 0.0,
+     "pct": 56.52173913043478
+    },
+    "hinge_per_k": {
+     "value": 9.46372239747634,
+     "kirupa_median": 10.061919504643964,
+     "z": -0.18111240576583082,
+     "pct": 39.130434782608695
+    },
+    "ai_vocab_per_k": {
+     "value": 0.0,
+     "kirupa_median": 0.0,
+     "z": 0.0,
+     "pct": 82.6086956521739
+    },
+    "ai_construct_pct": {
+     "value": 0.0,
+     "kirupa_median": 0.0,
+     "z": 0.0,
+     "pct": 86.95652173913044
+    },
+    "and_but_so_start_pct": {
+     "value": 2.608695652173913,
+     "kirupa_median": 1.3245033112582782,
+     "z": 0.5254872252615415,
+     "pct": 73.91304347826087
+    },
+    "bold_per_k": {
+     "value": 6.834910620399579,
+     "kirupa_median": 8.327994875080078,
+     "z": -0.2955924431606339,
+     "pct": 39.130434782608695
+    },
+    "ellipsis_per_k": {
+     "value": 0.5257623554153522,
+     "kirupa_median": 0.7158196134574087,
+     "z": -0.3203741469351925,
+     "pct": 34.78260869565217
+    },
+    "caps_emphasis_per_k": {
+     "value": 0.5257623554153522,
+     "kirupa_median": 0.0,
+     "z": 1.3539647739221867,
+     "pct": 78.26086956521739
+    },
+    "sent_len_median": {
+     "value": 15,
+     "kirupa_median": 16,
+     "z": -0.6745,
+     "pct": 26.08695652173913
+    },
+    "sent_len_iqr": {
+     "value": 10,
+     "kirupa_median": 11,
+     "z": -0.6745,
+     "pct": 39.130434782608695
+    },
+    "sent_len_sd_within_para": {
+     "value": 5.712256658259998,
+     "kirupa_median": 5.464395274441462,
+     "z": 0.41364550181204823,
+     "pct": 65.21739130434783
+    },
+    "short_sent_pct": {
+     "value": 4.3478260869565215,
+     "kirupa_median": 5.825242718446602,
+     "z": -0.7101536391385117,
+     "pct": 26.08695652173913
+    },
+    "long_sent_pct": {
+     "value": 6.086956521739131,
+     "kirupa_median": 7.8125,
+     "z": -0.6897061191626407,
+     "pct": 26.08695652173913
+    },
+    "para_sents_mean": {
+     "value": 2.875,
+     "kirupa_median": 2.5,
+     "z": 1.3554855769230771,
+     "pct": 95.65217391304348
+    },
+    "single_sent_para_pct": {
+     "value": 7.5,
+     "kirupa_median": 29.6875,
+     "z": -2.4671397037572262,
+     "pct": 4.3478260869565215
+    },
+    "para_words_median": {
+     "value": 44.0,
+     "kirupa_median": 36.5,
+     "z": 1.349,
+     "pct": 82.6086956521739
+    },
+    "colon_para_pct": {
+     "value": 60.0,
+     "kirupa_median": 56.75675675675676,
+     "z": 0.6663667359667355,
+     "pct": 65.21739130434783
+    },
+    "title_case_heading_pct": {
+     "value": 100.0,
+     "kirupa_median": 100.0,
+     "z": 0.0,
+     "pct": 100.0
+    },
+    "visuals_per_k": {
+     "value": 8.937960042060988,
+     "kirupa_median": 9.838998211091234,
+     "z": -0.3930753196132299,
+     "pct": 39.130434782608695
+    },
+    "code_per_k": {
+     "value": 2.628811777076761,
+     "kirupa_median": 1.549186676994578,
+     "z": 0.9179718833495999,
+     "pct": 82.6086956521739
+    },
+    "breaks_per_k": {
+     "value": 11.566771819137749,
+     "kirupa_median": 11.996904024767803,
+     "z": -0.20466780928383865,
+     "pct": 43.47826086956522
+    },
+    "run_words_median": {
+     "value": 77,
+     "kirupa_median": 64.50000000000003,
+     "z": 0.6308060071311911,
+     "pct": 82.6086956521739
+    },
+    "run_words_p90": {
+     "value": 163,
+     "kirupa_median": 183.00000000000006,
+     "z": -0.45628594114607357,
+     "pct": 39.130434782608695
+    },
+    "visual_intro_colon_pct": {
+     "value": 100.0,
+     "kirupa_median": 100.0,
+     "z": 0.0,
+     "pct": 100.0
+    },
+    "headings_per_k": {
+     "value": 7.360672975814931,
+     "kirupa_median": 4.818221638195357,
+     "z": 1.528654214454473,
+     "pct": 82.6086956521739
+    },
+    "lists_per_k": {
+     "value": 1.0515247108307044,
+     "kirupa_median": 1.4847809948032664,
+     "z": -0.7024536474185721,
+     "pct": 26.08695652173913
+    },
+    "total_words": {
+     "value": 1902,
+     "kirupa_median": 1561.0000000000005,
+     "z": 0.4990490028122454,
+     "pct": 73.91304347826087
+    },
+    "intro_words": {
+     "value": 142,
+     "kirupa_median": 116.00000000000003,
+     "z": 0.5503274676266696,
+     "pct": 73.91304347826087
+    }
+   }
+  },
+  "heap": {
+   "likeness": 85.4983660130719,
+   "groups": {
+    "Tone & voice": 100.0,
+    "Sentence length": 34.78260869565217,
+    "Paragraph spacing": 8.695652173913043,
+    "Visual pacing": 100.0,
+    "Length": 100.0,
+    "Word choice": 52.17391304347826
+   },
+   "features": {
+    "we_per_k": 61.734443900048994,
+    "you_per_k": 5.389514943655071,
+    "i_per_k": 0.0,
+    "contractions_per_k": 12.24889759921607,
+    "question_pct": 4.166666666666667,
+    "exclaim_pct": 1.6666666666666667,
+    "paren_per_k": 3.4296913277804997,
+    "emdash_per_k": 0.0,
+    "spaced_hyphen_per_k": 0.4899559039686428,
+    "hinge_per_k": 6.859382655560999,
+    "ai_vocab_per_k": 0.0,
+    "ai_construct_pct": 0.8333333333333334,
+    "and_but_so_start_pct": 3.3333333333333335,
+    "bold_per_k": 5.389514943655071,
+    "ellipsis_per_k": 0.4899559039686428,
+    "caps_emphasis_per_k": 0.4899559039686428,
+    "sent_len_median": 15.0,
+    "sent_len_iqr": 14,
+    "sent_len_sd_within_para": 6.316150205324702,
+    "short_sent_pct": 4.166666666666667,
+    "long_sent_pct": 10.0,
+    "para_sents_mean": 2.926829268292683,
+    "single_sent_para_pct": 7.317073170731708,
+    "para_words_median": 49,
+    "title_case_heading_pct": 100.0,
+    "colon_para_pct": 56.09756097560975,
+    "visuals_per_k": 8.81920627143557,
+    "code_per_k": 0.9799118079372856,
+    "breaks_per_k": 10.289073983341499,
+    "run_words_median": 87.5,
+    "run_words_p90": 211,
+    "visual_intro_colon_pct": 100.0,
+    "headings_per_k": 3.9196472317491424,
+    "lists_per_k": 0.9799118079372856,
+    "total_words": 2041,
+    "intro_words": 136,
+    "_n_sents": 120
+   },
+   "report": {
+    "we_per_k": {
+     "value": 61.734443900048994,
+     "kirupa_median": 68.50192061459667,
+     "z": -0.38026234588148317,
+     "pct": 34.78260869565217
+    },
+    "you_per_k": {
+     "value": 5.389514943655071,
+     "kirupa_median": 2.2271714922048997,
+     "z": 1.8819528240525514,
+     "pct": 82.6086956521739
+    },
+    "i_per_k": {
+     "value": 0.0,
+     "kirupa_median": 1.0476689366160294,
+     "z": -0.7900377160817182,
+     "pct": 34.78260869565217
+    },
+    "contractions_per_k": {
+     "value": 12.24889759921607,
+     "kirupa_median": 12.039660056657222,
+     "z": 0.051653574999742095,
+     "pct": 52.17391304347826
+    },
+    "question_pct": {
+     "value": 4.166666666666667,
+     "kirupa_median": 2.3255813953488373,
+     "z": 0.6954147286821706,
+     "pct": 82.6086956521739
+    },
+    "exclaim_pct": {
+     "value": 1.6666666666666667,
+     "kirupa_median": 2.8368794326241136,
+     "z": -0.5529779916969382,
+     "pct": 21.73913043478261
+    },
+    "paren_per_k": {
+     "value": 3.4296913277804997,
+     "kirupa_median": 3.5746201966041107,
+     "z": -0.08185607433231297,
+     "pct": 43.47826086956522
+    },
+    "emdash_per_k": {
+     "value": 0.0,
+     "kirupa_median": 0.0,
+     "z": 0.0,
+     "pct": 100.0
+    },
+    "spaced_hyphen_per_k": {
+     "value": 0.4899559039686428,
+     "kirupa_median": 0.0,
+     "z": 1.0376923076923077,
+     "pct": 65.21739130434783
+    },
+    "hinge_per_k": {
+     "value": 6.859382655560999,
+     "kirupa_median": 10.061919504643964,
+     "z": -0.9696120999940071,
+     "pct": 13.043478260869565
+    },
+    "ai_vocab_per_k": {
+     "value": 0.0,
+     "kirupa_median": 0.0,
+     "z": 0.0,
+     "pct": 82.6086956521739
+    },
+    "ai_construct_pct": {
+     "value": 0.8333333333333334,
+     "kirupa_median": 0.0,
+     "z": 1.071257187219634,
+     "pct": 86.95652173913044
+    },
+    "and_but_so_start_pct": {
+     "value": 3.3333333333333335,
+     "kirupa_median": 1.3245033112582782,
+     "z": 0.822006548933039,
+     "pct": 78.26086956521739
+    },
+    "bold_per_k": {
+     "value": 5.389514943655071,
+     "kirupa_median": 8.327994875080078,
+     "z": -0.5817437692384462,
+     "pct": 30.434782608695652
+    },
+    "ellipsis_per_k": {
+     "value": 0.4899559039686428,
+     "kirupa_median": 0.7158196134574087,
+     "z": -0.3807320698853251,
+     "pct": 30.434782608695652
+    },
+    "caps_emphasis_per_k": {
+     "value": 0.4899559039686428,
+     "kirupa_median": 0.0,
+     "z": 1.2617545320921115,
+     "pct": 73.91304347826087
+    },
+    "sent_len_median": {
+     "value": 15.0,
+     "kirupa_median": 16,
+     "z": -0.6745,
+     "pct": 26.08695652173913
+    },
+    "sent_len_iqr": {
+     "value": 14,
+     "kirupa_median": 11,
+     "z": 2.0235,
+     "pct": 100.0
+    },
+    "sent_len_sd_within_para": {
+     "value": 6.316150205324702,
+     "kirupa_median": 5.464395274441462,
+     "z": 1.4214581972318376,
+     "pct": 95.65217391304348
+    },
+    "short_sent_pct": {
+     "value": 4.166666666666667,
+     "kirupa_median": 5.825242718446602,
+     "z": -0.7972320020328765,
+     "pct": 21.73913043478261
+    },
+    "long_sent_pct": {
+     "value": 10.0,
+     "kirupa_median": 7.8125,
+     "z": 0.8743518518518518,
+     "pct": 82.6086956521739
+    },
+    "para_sents_mean": {
+     "value": 2.926829268292683,
+     "kirupa_median": 2.5,
+     "z": 1.5428291119449657,
+     "pct": 95.65217391304348
+    },
+    "single_sent_para_pct": {
+     "value": 7.317073170731708,
+     "kirupa_median": 29.6875,
+     "z": -2.487480257824617,
+     "pct": 4.3478260869565215
+    },
+    "para_words_median": {
+     "value": 49,
+     "kirupa_median": 36.5,
+     "z": 2.2483333333333335,
+     "pct": 95.65217391304348
+    },
+    "colon_para_pct": {
+     "value": 56.09756097560975,
+     "kirupa_median": 56.75675675675676,
+     "z": -0.1354403934891749,
+     "pct": 43.47826086956522
+    },
+    "title_case_heading_pct": {
+     "value": 100.0,
+     "kirupa_median": 100.0,
+     "z": 0.0,
+     "pct": 100.0
+    },
+    "visuals_per_k": {
+     "value": 8.81920627143557,
+     "kirupa_median": 9.838998211091234,
+     "z": -0.4448813117990008,
+     "pct": 34.78260869565217
+    },
+    "code_per_k": {
+     "value": 0.9799118079372856,
+     "kirupa_median": 1.549186676994578,
+     "z": -0.4840368417262065,
+     "pct": 34.78260869565217
+    },
+    "breaks_per_k": {
+     "value": 10.289073983341499,
+     "kirupa_median": 11.996904024767803,
+     "z": -0.8126288351179124,
+     "pct": 21.73913043478261
+    },
+    "run_words_median": {
+     "value": 87.5,
+     "kirupa_median": 64.50000000000003,
+     "z": 1.0869347191479954,
+     "pct": 95.65217391304348
+    },
+    "run_words_p90": {
+     "value": 211,
+     "kirupa_median": 183.00000000000006,
+     "z": 0.5616886759731166,
+     "pct": 73.91304347826087
+    },
+    "visual_intro_colon_pct": {
+     "value": 100.0,
+     "kirupa_median": 100.0,
+     "z": 0.0,
+     "pct": 100.0
+    },
+    "headings_per_k": {
+     "value": 3.9196472317491424,
+     "kirupa_median": 4.818221638195357,
+     "z": -0.5402697519084102,
+     "pct": 34.78260869565217
+    },
+    "lists_per_k": {
+     "value": 0.9799118079372856,
+     "kirupa_median": 1.4847809948032664,
+     "z": -0.818562164941886,
+     "pct": 21.73913043478261
+    },
+    "total_words": {
+     "value": 2041,
+     "kirupa_median": 1561.0000000000005,
+     "z": 0.6772178160201467,
+     "pct": 78.26086956521739
+    },
+    "intro_words": {
+     "value": 136,
+     "kirupa_median": 116.00000000000003,
+     "z": 0.4327763032241432,
+     "pct": 73.91304347826087
+    }
+   }
+  },
+  "heap_b": {
+   "likeness": 100.0,
+   "groups": {
+    "Tone & voice": 100.0,
+    "Sentence length": 100.0,
+    "Paragraph spacing": 69.56521739130434,
+    "Visual pacing": 100.0,
+    "Length": 100.0,
+    "Word choice": 26.08695652173913
+   },
+   "features": {
+    "we_per_k": 57.25190839694656,
+    "you_per_k": 4.362050163576881,
+    "i_per_k": 0.0,
+    "contractions_per_k": 9.814612868047982,
+    "question_pct": 2.7522935779816513,
+    "exclaim_pct": 1.834862385321101,
+    "paren_per_k": 3.8167938931297707,
+    "emdash_per_k": 0.0,
+    "spaced_hyphen_per_k": 0.5452562704471101,
+    "hinge_per_k": 7.633587786259541,
+    "ai_vocab_per_k": 0.0,
+    "ai_construct_pct": 0.0,
+    "and_but_so_start_pct": 3.669724770642202,
+    "bold_per_k": 5.997818974918212,
+    "ellipsis_per_k": 1.0905125408942202,
+    "caps_emphasis_per_k": 0.5452562704471101,
+    "sent_len_median": 15,
+    "sent_len_iqr": 13,
+    "sent_len_sd_within_para": 5.905375740723607,
+    "short_sent_pct": 5.504587155963303,
+    "long_sent_pct": 7.339449541284404,
+    "para_sents_mean": 2.5952380952380953,
+    "single_sent_para_pct": 14.285714285714286,
+    "para_words_median": 43.0,
+    "title_case_heading_pct": 100.0,
+    "colon_para_pct": 64.28571428571429,
+    "visuals_per_k": 10.359869138495092,
+    "code_per_k": 1.6357688113413302,
+    "breaks_per_k": 13.086150490730642,
+    "run_words_median": 79,
+    "run_words_p90": 168,
+    "visual_intro_colon_pct": 100.0,
+    "headings_per_k": 4.362050163576881,
+    "lists_per_k": 1.6357688113413302,
+    "total_words": 1834,
+    "intro_words": 125,
+    "_n_sents": 109
+   },
+   "report": {
+    "we_per_k": {
+     "value": 57.25190839694656,
+     "kirupa_median": 68.50192061459667,
+     "z": -0.6321345780005254,
+     "pct": 34.78260869565217
+    },
+    "you_per_k": {
+     "value": 4.362050163576881,
+     "kirupa_median": 2.2271714922048997,
+     "z": 1.270494810661892,
+     "pct": 78.26086956521739
+    },
+    "i_per_k": {
+     "value": 0.0,
+     "kirupa_median": 1.0476689366160294,
+     "z": -0.7900377160817182,
+     "pct": 34.78260869565217
+    },
+    "contractions_per_k": {
+     "value": 9.814612868047982,
+     "kirupa_median": 12.039660056657222,
+     "z": -0.5492878592878162,
+     "pct": 26.08695652173913
+    },
+    "question_pct": {
+     "value": 2.7522935779816513,
+     "kirupa_median": 2.3255813953488373,
+     "z": 0.1611777256240665,
+     "pct": 52.17391304347826
+    },
+    "exclaim_pct": {
+     "value": 1.834862385321101,
+     "kirupa_median": 2.8368794326241136,
+     "z": -0.4734979745417207,
+     "pct": 26.08695652173913
+    },
+    "paren_per_k": {
+     "value": 3.8167938931297707,
+     "kirupa_median": 3.5746201966041107,
+     "z": 0.13678012024134362,
+     "pct": 56.52173913043478
+    },
+    "emdash_per_k": {
+     "value": 0.0,
+     "kirupa_median": 0.0,
+     "z": 0.0,
+     "pct": 100.0
+    },
+    "spaced_hyphen_per_k": {
+     "value": 0.5452562704471101,
+     "kirupa_median": 0.0,
+     "z": 1.154814612868048,
+     "pct": 69.56521739130434
+    },
+    "hinge_per_k": {
+     "value": 7.633587786259541,
+     "kirupa_median": 10.061919504643964,
+     "z": -0.7352108431223797,
+     "pct": 13.043478260869565
+    },
+    "ai_vocab_per_k": {
+     "value": 0.0,
+     "kirupa_median": 0.0,
+     "z": 0.0,
+     "pct": 82.6086956521739
+    },
+    "ai_construct_pct": {
+     "value": 0.0,
+     "kirupa_median": 0.0,
+     "z": 0.0,
+     "pct": 86.95652173913044
+    },
+    "and_but_so_start_pct": {
+     "value": 3.669724770642202,
+     "kirupa_median": 1.3245033112582782,
+     "z": 0.959656803775037,
+     "pct": 86.95652173913044
+    },
+    "bold_per_k": {
+     "value": 5.997818974918212,
+     "kirupa_median": 8.327994875080078,
+     "z": -0.4613151502761415,
+     "pct": 30.434782608695652
+    },
+    "ellipsis_per_k": {
+     "value": 1.0905125408942202,
+     "kirupa_median": 0.7158196134574087,
+     "z": 0.6316092751567276,
+     "pct": 73.91304347826087
+    },
+    "caps_emphasis_per_k": {
+     "value": 0.5452562704471101,
+     "kirupa_median": 0.0,
+     "z": 1.404166303162486,
+     "pct": 86.95652173913044
+    },
+    "sent_len_median": {
+     "value": 15,
+     "kirupa_median": 16,
+     "z": -0.6745,
+     "pct": 26.08695652173913
+    },
+    "sent_len_iqr": {
+     "value": 13,
+     "kirupa_median": 11,
+     "z": 1.349,
+     "pct": 91.30434782608695
+    },
+    "sent_len_sd_within_para": {
+     "value": 5.905375740723607,
+     "kirupa_median": 5.464395274441462,
+     "z": 0.735933865350057,
+     "pct": 69.56521739130434
+    },
+    "short_sent_pct": {
+     "value": 5.504587155963303,
+     "kirupa_median": 5.825242718446602,
+     "z": -0.15413033111577665,
+     "pct": 43.47826086956522
+    },
+    "long_sent_pct": {
+     "value": 7.339449541284404,
+     "kirupa_median": 7.8125,
+     "z": -0.18908002038735966,
+     "pct": 39.130434782608695
+    },
+    "para_sents_mean": {
+     "value": 2.5952380952380953,
+     "kirupa_median": 2.5,
+     "z": 0.3442503052503057,
+     "pct": 69.56521739130434
+    },
+    "single_sent_para_pct": {
+     "value": 14.285714285714286,
+     "kirupa_median": 29.6875,
+     "z": -1.712602007638316,
+     "pct": 8.695652173913043
+    },
+    "para_words_median": {
+     "value": 43.0,
+     "kirupa_median": 36.5,
+     "z": 1.1691333333333334,
+     "pct": 78.26086956521739
+    },
+    "colon_para_pct": {
+     "value": 64.28571428571429,
+     "kirupa_median": 56.75675675675676,
+     "z": 1.5469227799227803,
+     "pct": 91.30434782608695
+    },
+    "title_case_heading_pct": {
+     "value": 100.0,
+     "kirupa_median": 100.0,
+     "z": 0.0,
+     "pct": 100.0
+    },
+    "visuals_per_k": {
+     "value": 10.359869138495092,
+     "kirupa_median": 9.838998211091234,
+     "z": 0.22722844969693917,
+     "pct": 52.17391304347826
+    },
+    "code_per_k": {
+     "value": 1.6357688113413302,
+     "kirupa_median": 1.549186676994578,
+     "z": 0.07361811514447575,
+     "pct": 56.52173913043478
+    },
+    "breaks_per_k": {
+     "value": 13.086150490730642,
+     "kirupa_median": 11.996904024767803,
+     "z": 0.5182910859516467,
+     "pct": 69.56521739130434
+    },
+    "run_words_median": {
+     "value": 79,
+     "kirupa_median": 64.50000000000003,
+     "z": 0.7222450641176709,
+     "pct": 82.6086956521739
+    },
+    "run_words_p90": {
+     "value": 168,
+     "kirupa_median": 183.00000000000006,
+     "z": -0.3371985143807636,
+     "pct": 39.130434782608695
+    },
+    "visual_intro_colon_pct": {
+     "value": 100.0,
+     "kirupa_median": 100.0,
+     "z": 0.0,
+     "pct": 100.0
+    },
+    "headings_per_k": {
+     "value": 4.362050163576881,
+     "kirupa_median": 4.818221638195357,
+     "z": -0.27427405861082665,
+     "pct": 39.130434782608695
+    },
+    "lists_per_k": {
+     "value": 1.6357688113413302,
+     "kirupa_median": 1.4847809948032664,
+     "z": 0.24480185600642324,
+     "pct": 60.869565217391305
+    },
+    "total_words": {
+     "value": 1834,
+     "kirupa_median": 1561.0000000000005,
+     "z": 0.40708844294213936,
+     "pct": 65.21739130434783
+    },
+    "intro_words": {
+     "value": 125,
+     "kirupa_median": 116.00000000000003,
+     "z": 0.20323671352401212,
+     "pct": 56.52173913043478
+    }
+   }
+  },
+  "linkedlist": {
+   "likeness": 100.0,
+   "groups": {
+    "Tone & voice": 100.0,
+    "Sentence length": 69.56521739130434,
+    "Paragraph spacing": 52.17391304347826,
+    "Visual pacing": 100.0,
+    "Length": 100.0,
+    "Word choice": 100.0
+   },
+   "features": {
+    "we_per_k": 56.061987237921606,
+    "you_per_k": 4.102096627164995,
+    "i_per_k": 0.9115770282588879,
+    "contractions_per_k": 10.938924339106654,
+    "question_pct": 3.1496062992125986,
+    "exclaim_pct": 3.1496062992125986,
+    "paren_per_k": 2.2789425706472195,
+    "emdash_per_k": 0.0,
+    "spaced_hyphen_per_k": 0.0,
+    "hinge_per_k": 8.20419325432999,
+    "ai_vocab_per_k": 0.0,
+    "ai_construct_pct": 0.0,
+    "and_but_so_start_pct": 2.3622047244094486,
+    "bold_per_k": 5.013673655423883,
+    "ellipsis_per_k": 0.45578851412944393,
+    "caps_emphasis_per_k": 0.9115770282588879,
+    "sent_len_median": 18,
+    "sent_len_iqr": 10,
+    "sent_len_sd_within_para": 5.045808763458125,
+    "short_sent_pct": 3.1496062992125986,
+    "long_sent_pct": 4.724409448818897,
+    "para_sents_mean": 2.702127659574468,
+    "single_sent_para_pct": 14.893617021276595,
+    "para_words_median": 48,
+    "title_case_heading_pct": 100.0,
+    "colon_para_pct": 53.191489361702125,
+    "visuals_per_k": 9.115770282588878,
+    "code_per_k": 1.3673655423883317,
+    "breaks_per_k": 10.938924339106654,
+    "run_words_median": 81,
+    "run_words_p90": 162,
+    "visual_intro_colon_pct": 100.0,
+    "headings_per_k": 5.013673655423883,
+    "lists_per_k": 0.45578851412944393,
+    "total_words": 2194,
+    "intro_words": 135,
+    "_n_sents": 127
+   },
+   "report": {
+    "we_per_k": {
+     "value": 56.061987237921606,
+     "kirupa_median": 68.50192061459667,
+     "z": -0.698995866251753,
+     "pct": 30.434782608695652
+    },
+    "you_per_k": {
+     "value": 4.102096627164995,
+     "kirupa_median": 2.2271714922048997,
+     "z": 1.1157929892172755,
+     "pct": 78.26086956521739
+    },
+    "i_per_k": {
+     "value": 0.9115770282588879,
+     "kirupa_median": 1.0476689366160294,
+     "z": -0.10262568326494526,
+     "pct": 47.82608695652174
+    },
+    "contractions_per_k": {
+     "value": 10.938924339106654,
+     "kirupa_median": 12.039660056657222,
+     "z": -0.2717339070516103,
+     "pct": 39.130434782608695
+    },
+    "question_pct": {
+     "value": 3.1496062992125986,
+     "kirupa_median": 2.3255813953488373,
+     "z": 0.3112506866874199,
+     "pct": 65.21739130434783
+    },
+    "exclaim_pct": {
+     "value": 3.1496062992125986,
+     "kirupa_median": 2.8368794326241136,
+     "z": 0.14777746377966378,
+     "pct": 56.52173913043478
+    },
+    "paren_per_k": {
+     "value": 2.2789425706472195,
+     "kirupa_median": 3.5746201966041107,
+     "z": -0.7318009511971264,
+     "pct": 17.391304347826086
+    },
+    "emdash_per_k": {
+     "value": 0.0,
+     "kirupa_median": 0.0,
+     "z": 0.0,
+     "pct": 100.0
+    },
+    "spaced_hyphen_per_k": {
+     "value": 0.0,
+     "kirupa_median": 0.0,
+     "z": 0.0,
+     "pct": 56.52173913043478
+    },
+    "hinge_per_k": {
+     "value": 8.20419325432999,
+     "kirupa_median": 10.061919504643964,
+     "z": -0.562452185771637,
+     "pct": 26.08695652173913
+    },
+    "ai_vocab_per_k": {
+     "value": 0.0,
+     "kirupa_median": 0.0,
+     "z": 0.0,
+     "pct": 82.6086956521739
+    },
+    "ai_construct_pct": {
+     "value": 0.0,
+     "kirupa_median": 0.0,
+     "z": 0.0,
+     "pct": 86.95652173913044
+    },
+    "and_but_so_start_pct": {
+     "value": 2.3622047244094486,
+     "kirupa_median": 1.3245033112582782,
+     "z": 0.42462395925674845,
+     "pct": 73.91304347826087
+    },
+    "bold_per_k": {
+     "value": 5.013673655423883,
+     "kirupa_median": 8.327994875080078,
+     "z": -0.6561507186658713,
+     "pct": 26.08695652173913
+    },
+    "ellipsis_per_k": {
+     "value": 0.45578851412944393,
+     "kirupa_median": 0.7158196134574087,
+     "z": -0.43832707302018703,
+     "pct": 30.434782608695652
+    },
+    "caps_emphasis_per_k": {
+     "value": 0.9115770282588879,
+     "kirupa_median": 0.0,
+     "z": 2.3475305378304463,
+     "pct": 100.0
+    },
+    "sent_len_median": {
+     "value": 18,
+     "kirupa_median": 16,
+     "z": 1.349,
+     "pct": 95.65217391304348
+    },
+    "sent_len_iqr": {
+     "value": 10,
+     "kirupa_median": 11,
+     "z": -0.6745,
+     "pct": 39.130434782608695
+    },
+    "sent_len_sd_within_para": {
+     "value": 5.045808763458125,
+     "kirupa_median": 5.464395274441462,
+     "z": -0.6985615295128867,
+     "pct": 17.391304347826086
+    },
+    "short_sent_pct": {
+     "value": 3.1496062992125986,
+     "kirupa_median": 5.825242718446602,
+     "z": -1.2861050157626586,
+     "pct": 13.043478260869565
+    },
+    "long_sent_pct": {
+     "value": 4.724409448818897,
+     "kirupa_median": 7.8125,
+     "z": -1.2343212306794986,
+     "pct": 17.391304347826086
+    },
+    "para_sents_mean": {
+     "value": 2.702127659574468,
+     "kirupa_median": 2.5,
+     "z": 0.7306163393344238,
+     "pct": 82.6086956521739
+    },
+    "single_sent_para_pct": {
+     "value": 14.893617021276595,
+     "kirupa_median": 29.6875,
+     "z": -1.6450062453880219,
+     "pct": 8.695652173913043
+    },
+    "para_words_median": {
+     "value": 48,
+     "kirupa_median": 36.5,
+     "z": 2.0684666666666667,
+     "pct": 86.95652173913044
+    },
+    "colon_para_pct": {
+     "value": 53.191489361702125,
+     "kirupa_median": 56.75675675675676,
+     "z": -0.7325308090414479,
+     "pct": 21.73913043478261
+    },
+    "title_case_heading_pct": {
+     "value": 100.0,
+     "kirupa_median": 100.0,
+     "z": 0.0,
+     "pct": 100.0
+    },
+    "visuals_per_k": {
+     "value": 9.115770282588878,
+     "kirupa_median": 9.838998211091234,
+     "z": -0.315506111639245,
+     "pct": 39.130434782608695
+    },
+    "code_per_k": {
+     "value": 1.3673655423883317,
+     "kirupa_median": 1.549186676994578,
+     "z": -0.15459689604711085,
+     "pct": 43.47826086956522
+    },
+    "breaks_per_k": {
+     "value": 10.938924339106654,
+     "kirupa_median": 11.996904024767803,
+     "z": -0.5034135591263015,
+     "pct": 26.08695652173913
+    },
+    "run_words_median": {
+     "value": 81,
+     "kirupa_median": 64.50000000000003,
+     "z": 0.8114261342639167,
+     "pct": 82.6086956521739
+    },
+    "run_words_p90": {
+     "value": 162,
+     "kirupa_median": 183.00000000000006,
+     "z": -0.4805386973421297,
+     "pct": 39.130434782608695
+    },
+    "visual_intro_colon_pct": {
+     "value": 100.0,
+     "kirupa_median": 100.0,
+     "z": 0.0,
+     "pct": 100.0
+    },
+    "headings_per_k": {
+     "value": 5.013673655423883,
+     "kirupa_median": 4.818221638195357,
+     "z": 0.11751593646616341,
+     "pct": 52.17391304347826
+    },
+    "lists_per_k": {
+     "value": 0.45578851412944393,
+     "kirupa_median": 1.4847809948032664,
+     "z": -1.6683416904840256,
+     "pct": 0.0
+    },
+    "total_words": {
+     "value": 2194,
+     "kirupa_median": 1561.0000000000005,
+     "z": 0.8598199794235221,
+     "pct": 78.26086956521739
+    },
+    "intro_words": {
+     "value": 135,
+     "kirupa_median": 116.00000000000003,
+     "z": 0.4126850732499974,
+     "pct": 73.91304347826087
+    }
+   }
+  },
+  "linkedlist_b": {
+   "likeness": 100.0,
+   "groups": {
+    "Tone & voice": 100.0,
+    "Sentence length": 100.0,
+    "Paragraph spacing": 100.0,
+    "Visual pacing": 100.0,
+    "Length": 100.0,
+    "Word choice": 100.0
+   },
+   "features": {
+    "we_per_k": 55.96234309623431,
+    "you_per_k": 6.2761506276150625,
+    "i_per_k": 0.0,
+    "contractions_per_k": 12.02928870292887,
+    "question_pct": 1.680672268907563,
+    "exclaim_pct": 2.5210084033613445,
+    "paren_per_k": 2.092050209205021,
+    "emdash_per_k": 0.0,
+    "spaced_hyphen_per_k": 0.0,
+    "hinge_per_k": 7.845188284518828,
+    "ai_vocab_per_k": 0.0,
+    "ai_construct_pct": 0.0,
+    "and_but_so_start_pct": 0.0,
+    "bold_per_k": 8.368200836820083,
+    "ellipsis_per_k": 0.5230125523012552,
+    "caps_emphasis_per_k": 0.0,
+    "sent_len_median": 15,
+    "sent_len_iqr": 9,
+    "sent_len_sd_within_para": 5.376367937336507,
+    "short_sent_pct": 4.201680672268908,
+    "long_sent_pct": 6.722689075630252,
+    "para_sents_mean": 2.5869565217391304,
+    "single_sent_para_pct": 17.391304347826086,
+    "para_words_median": 42.0,
+    "title_case_heading_pct": 100.0,
+    "colon_para_pct": 54.34782608695652,
+    "visuals_per_k": 9.414225941422593,
+    "code_per_k": 1.5690376569037656,
+    "breaks_per_k": 11.506276150627615,
+    "run_words_median": 72,
+    "run_words_p90": 144,
+    "visual_intro_colon_pct": 100.0,
+    "headings_per_k": 4.184100418410042,
+    "lists_per_k": 1.5690376569037656,
+    "total_words": 1912,
+    "intro_words": 134,
+    "_n_sents": 119
+   },
+   "report": {
+    "we_per_k": {
+     "value": 55.96234309623431,
+     "kirupa_median": 68.50192061459667,
+     "z": -0.7045948386117032,
+     "pct": 30.434782608695652
+    },
+    "you_per_k": {
+     "value": 6.2761506276150625,
+     "kirupa_median": 2.2271714922048997,
+     "z": 2.4096015614371926,
+     "pct": 82.6086956521739
+    },
+    "i_per_k": {
+     "value": 0.0,
+     "kirupa_median": 1.0476689366160294,
+     "z": -0.7900377160817182,
+     "pct": 34.78260869565217
+    },
+    "contractions_per_k": {
+     "value": 12.02928870292887,
+     "kirupa_median": 12.039660056657222,
+     "z": -0.002560331626460593,
+     "pct": 47.82608695652174
+    },
+    "question_pct": {
+     "value": 1.680672268907563,
+     "kirupa_median": 2.3255813953488373,
+     "z": -0.2435950752393981,
+     "pct": 39.130434782608695
+    },
+    "exclaim_pct": {
+     "value": 2.5210084033613445,
+     "kirupa_median": 2.8368794326241136,
+     "z": -0.1492632215937751,
+     "pct": 43.47826086956522
+    },
+    "paren_per_k": {
+     "value": 2.092050209205021,
+     "kirupa_median": 3.5746201966041107,
+     "z": -0.837358078321145,
+     "pct": 8.695652173913043
+    },
+    "emdash_per_k": {
+     "value": 0.0,
+     "kirupa_median": 0.0,
+     "z": 0.0,
+     "pct": 100.0
+    },
+    "spaced_hyphen_per_k": {
+     "value": 0.0,
+     "kirupa_median": 0.0,
+     "z": 0.0,
+     "pct": 56.52173913043478
+    },
+    "hinge_per_k": {
+     "value": 7.845188284518828,
+     "kirupa_median": 10.061919504643964,
+     "z": -0.6711458805175886,
+     "pct": 17.391304347826086
+    },
+    "ai_vocab_per_k": {
+     "value": 0.0,
+     "kirupa_median": 0.0,
+     "z": 0.0,
+     "pct": 82.6086956521739
+    },
+    "ai_construct_pct": {
+     "value": 0.0,
+     "kirupa_median": 0.0,
+     "z": 0.0,
+     "pct": 86.95652173913044
+    },
+    "and_but_so_start_pct": {
+     "value": 0.0,
+     "kirupa_median": 1.3245033112582782,
+     "z": -0.54198233995585,
+     "pct": 26.08695652173913
+    },
+    "bold_per_k": {
+     "value": 8.368200836820083,
+     "kirupa_median": 8.327994875080078,
+     "z": 0.00795975071272469,
+     "pct": 52.17391304347826
+    },
+    "ellipsis_per_k": {
+     "value": 0.5230125523012552,
+     "kirupa_median": 0.7158196134574087,
+     "z": -0.32500941230729224,
+     "pct": 30.434782608695652
+    },
+    "caps_emphasis_per_k": {
+     "value": 0.0,
+     "kirupa_median": 0.0,
+     "z": 0.0,
+     "pct": 73.91304347826087
+    },
+    "sent_len_median": {
+     "value": 15,
+     "kirupa_median": 16,
+     "z": -0.6745,
+     "pct": 26.08695652173913
+    },
+    "sent_len_iqr": {
+     "value": 9,
+     "kirupa_median": 11,
+     "z": -1.349,
+     "pct": 8.695652173913043
+    },
+    "sent_len_sd_within_para": {
+     "value": 5.376367937336507,
+     "kirupa_median": 5.464395274441462,
+     "z": -0.14690514298352936,
+     "pct": 39.130434782608695
+    },
+    "short_sent_pct": {
+     "value": 4.201680672268908,
+     "kirupa_median": 5.825242718446602,
+     "z": -0.7804017302129572,
+     "pct": 21.73913043478261
+    },
+    "long_sent_pct": {
+     "value": 6.722689075630252,
+     "kirupa_median": 7.8125,
+     "z": -0.43560146280734513,
+     "pct": 30.434782608695652
+    },
+    "para_sents_mean": {
+     "value": 2.5869565217391304,
+     "kirupa_median": 2.5,
+     "z": 0.31431549609810466,
+     "pct": 65.21739130434783
+    },
+    "single_sent_para_pct": {
+     "value": 17.391304347826086,
+     "kirupa_median": 29.6875,
+     "z": -1.367275830924856,
+     "pct": 13.043478260869565
+    },
+    "para_words_median": {
+     "value": 42.0,
+     "kirupa_median": 36.5,
+     "z": 0.9892666666666666,
+     "pct": 78.26086956521739
+    },
+    "colon_para_pct": {
+     "value": 54.34782608695652,
+     "kirupa_median": 56.75675675675676,
+     "z": -0.49494630751152463,
+     "pct": 21.73913043478261
+    },
+    "title_case_heading_pct": {
+     "value": 100.0,
+     "kirupa_median": 100.0,
+     "z": 0.0,
+     "pct": 100.0
+    },
+    "visuals_per_k": {
+     "value": 9.414225941422593,
+     "kirupa_median": 9.838998211091234,
+     "z": -0.1853056855988008,
+     "pct": 39.130434782608695
+    },
+    "code_per_k": {
+     "value": 1.5690376569037656,
+     "kirupa_median": 1.549186676994578,
+     "z": 0.016878675210668014,
+     "pct": 52.17391304347826
+    },
+    "breaks_per_k": {
+     "value": 11.506276150627615,
+     "kirupa_median": 11.996904024767803,
+     "z": -0.2334531822065522,
+     "pct": 43.47826086956522
+    },
+    "run_words_median": {
+     "value": 72,
+     "kirupa_median": 64.50000000000003,
+     "z": 0.39153642488377965,
+     "pct": 65.21739130434783
+    },
+    "run_words_p90": {
+     "value": 144,
+     "kirupa_median": 183.00000000000006,
+     "z": -0.9445456133829415,
+     "pct": 13.043478260869565
+    },
+    "visual_intro_colon_pct": {
+     "value": 100.0,
+     "kirupa_median": 100.0,
+     "z": 0.0,
+     "pct": 100.0
+    },
+    "headings_per_k": {
+     "value": 4.184100418410042,
+     "kirupa_median": 4.818221638195357,
+     "z": -0.38126671718618266,
+     "pct": 34.78260869565217
+    },
+    "lists_per_k": {
+     "value": 1.5690376569037656,
+     "kirupa_median": 1.4847809948032664,
+     "z": 0.13660828890726048,
+     "pct": 52.17391304347826
+    },
+    "total_words": {
+     "value": 1912,
+     "kirupa_median": 1561.0000000000005,
+     "z": 0.5122947574158822,
+     "pct": 78.26086956521739
+    },
+    "intro_words": {
+     "value": 134,
+     "kirupa_median": 116.00000000000003,
+     "z": 0.39244556717483225,
+     "pct": 69.56521739130434
+    }
+   }
+  }
+ },
+ "likeness": 94.04105392156862,
+ "groups": {
+  "Tone & voice": 100.0,
+  "Sentence length": 100.0,
+  "Paragraph spacing": 54.25857843137254,
+  "Visual pacing": 100.0,
+  "Length": 100.0,
+  "Word choice": 57.781862745098024
+ },
+ "kirupa_same_topic": {
+  "data_structures_algorithms/linked_list.htm": 100.0,
+  "data_structures_algorithms/heap.htm": 100.0
+ },
+ "kirupa_self": {
+  "p75": 118.38235294117646,
+  "p25": 87.37745098039215,
+  "mean": 100.0
+ },
+ "norm": 77.12665406427222,
+ "reference": "dsa",
+ "n_ref": 23
+}

@@ -72,6 +72,7 @@ This repo is the skill. `SKILL.md` sits at the root, which means you can install
 
 - `SKILL.md`: the instructions your agent reads, which lay out a general-purpose technical explainer format built around concrete examples, step-by-step visuals, intuition-building, and clear human-sounding prose
 - `evals/`: evaluation suites, a lightweight runner, and browser-ready report artifacts
+- `evals/likeness/`: the likeness harness that scores generated articles against Kirupa's book-era Data Structures and Algorithms writing, plus `TUNING_REPORT.md` (the 20 situations where his writing sounds more human, and the results of each run) and `likeness_progress.png`
 
 The skill is named `konvo`, and it is meant to be general-purpose across technical domains: software, electronics, math, science, engineering, mechanical explainers. It is not built for softer subjects like history, philosophy, or literary analysis, where interpretation matters more than mechanism.
 
@@ -231,6 +232,10 @@ That creates both of these files by default:
 - `evals/reports/konvo-YYYY-MM-DD.html`
 
 The JSON file is the source of truth. The HTML file is the rendered report you can open directly in a browser.
+
+## 📈 Measuring Likeness
+
+`evals/likeness/` measures how closely KONVO's output matches Kirupa's own writing. It scores tone, spacing, sentence length, image density, and word choice against his book-era Data Structures and Algorithms tutorials. Tuning against it took the likeness of generated articles from 46.0% to 99.3%, and holdout topics that were never used in tuning went from 40.4% to 100%. `evals/likeness/README.md` covers how to run it, and `evals/likeness/TUNING_REPORT.md` covers what was learned along the way.
 
 ## 🧭 Direction
 

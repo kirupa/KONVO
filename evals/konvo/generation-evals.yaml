@@ -443,7 +443,7 @@ cases:
       - contractions throughout
       - specific named things and textured numbers instead of categories and round approximations
       - sentence lengths that vary, including at least one short sentence and one long one
-      - headings in sentence case
+      - headings in Title Case when written for Kirupa or kirupa.com, and in sentence case only when no author pattern exists
     should_avoid:
       - every claim immediately balanced by its counterpoint
       - a closing paragraph where both options are declared equally valid

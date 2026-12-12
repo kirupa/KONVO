@@ -200,3 +200,51 @@ Revision 6 nudged word choice up (52 → 58), but its future-tense push kept pro
 - **Humor depth.** The generated jokes are now real references (The Amazing Race, a pile of laundry called a heap), but none reach his fake-outs ("Oops! Wrong visual.") or his "nearly 105 years of working with JavaScript" absurdity. The metrics cannot see this. It shows up only in reading.
 - **Rough edges.** His typos and small slips ("All of this should probably a review") are part of why his prose reads as human. The skill deliberately does not imitate them.
 - **The metric is a proxy.** It measures rhythm, structure, and word habits. It cannot judge whether a joke lands or whether the teaching order is the one he would pick, so treat 100% as "statistically indistinguishable on these 40 features," not "Kirupa wrote this."
+
+## Published Articles, December 2026
+
+The tuning above measured drafts written in a clean test setup. This section measures what actually shipped. In December 2026, several KONVO-written kirupa.com articles were flagged as AI-written by readers and detectors, so we scored every AI Fundamentals article on the live site with `evaluate_pages.py` and compared their phrasing with Kirupa's tutorials using `phrase_rates.py`.
+
+**Likeness dropped once the skill left the test setup.**
+
+| Set | Articles | Likeness vs. book-era DSA | Likeness vs. 436-tutorial archive |
+| --- | ---: | ---: | ---: |
+| Test drafts, revision 5 (above) | 8 | 99.7% | |
+| Published before the fingerprint (to Nov 30) | 96 | 52.6% | |
+| Published after the fingerprint (Dec 1 to 11) | 19 | 47.6% | 93.0% |
+
+Against the broad archive, the published articles look like Kirupa's older writing. Against the book-era tutorials, which are the target, they miss on the same dimensions the tuning had fixed:
+
+| Feature | Published (Dec) | Kirupa (DSA median) |
+| --- | ---: | ---: |
+| Paragraphs ending in a colon | 38% | 57% |
+| Visual breaks per 1k words | 7.1 | 12.0 |
+| Longest prose stretches (p90 words) | 349 | 183 |
+| `we` / `our` / `us` per 1k words | 31 | 69 |
+| Spoken hinges per 1k words | 4.6 | 10.1 |
+| Median paragraph words | 45 | 37 |
+| Intro words | 187 | 116 |
+| Contractions per 1k words | 17 | 12 |
+| Prose words | 2,394 | 1,561 |
+
+All 19 December articles were out of range on at least seven fingerprint rows when run through `scripts/voice_check.py`. The likely cause is that the Count Before You Deliver step was done by eye or skipped. The skill is more than 40,000 tokens long, and its numeric targets sit deep in the file, competing with every other instruction in a long publishing session.
+
+**Series crutches.** Across all 115 articles, a handful of phrases appear in a third to a half of them and in none or almost none of Kirupa's 23 book-era tutorials: "each one" (55% vs. 0%), "comes from" (54% vs. 0%), "every one of" (41% vs. 0%), "none of," "a real," "at the time of writing," "the job," "kind of," "shows up," "on its own," "the whole," and "is called" (84% vs. 17%). His own signatures went missing in the other direction. "The following" or "as follows" appears in all 23 of his tutorials and in 33% of the AI articles, at a fourteenth of his rate. "Let's," "all of," "a bunch of," "go ahead," and his goofy words (kinda, sorta, ginormous, rathole) fell to between a quarter and nearly none of his rate.
+
+**Word predictability does not explain the flags.** A common theory is that detectors catch AI text because the model always picks the most likely next word. We checked that with a local model (Qwen3-4B-Instruct, via MLX), scoring the first 1,400 words of each article:
+
+| Set | Articles | Median perplexity | Tokens that were the model's top guess |
+| --- | ---: | ---: | ---: |
+| Kirupa, book-era DSA | 23 | 8.6 | 51.3% |
+| Kirupa, archive sample | 40 | 11.4 | 48.5% |
+| Published before the fingerprint | 30 | 19.3 | 43.3% |
+| Published after the fingerprint | 19 | 23.6 | 40.2% |
+| Test drafts (runs 5 and holdout) | 6 | 7.6 to 7.9 | 52% to 54% |
+
+The published articles are less predictable word to word than Kirupa's own tutorials, probably because their topics (agents, tokens, a fictional bakery) are newer and more specific than arrays and heaps, which the model has seen many times. Commercial detectors are trained classifiers, not perplexity thresholds, and their training data includes model writing that imitates a style. A draft the model writes from scratch can match every row here and still be flagged, and the flag is correct about where the words came from. Pushing perplexity around would be score-gaming, which the skill rules out.
+
+**Revisions.**
+
+- `scripts/voice_check.py`: a standard-library checker that measures a Markdown draft the same way `konvo_style.py` does (`test_voice_check.py` keeps the two in agreement), prints each fingerprint row with Kirupa's 10th to 90th percentile band, and lists crutch phrases with line numbers and missing signature phrases.
+- `SKILL.md`: Count Before You Deliver now runs the checker and records the published-article gap; a new Crutches and Signatures (Measured) section carries the two tables; a new Why a Matching Fingerprint Still Gets Flagged section separates voice from provenance; and Start From the Author's Own Words makes the author's voice memo, notes, or stories the spine of a draft when they supply them.
+- `evals/konvo/regression-checks.yaml`: `konvo_reg_076` (measured crutch phrases).

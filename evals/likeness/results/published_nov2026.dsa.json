@@ -1,0 +1,1063 @@
+{
+ "name": "published_nov2026",
+ "reference": "dsa",
+ "likeness": 52.57523148148148,
+ "pages": {
+  "ai_fundamentals/tokens_and_your_bill.htm": {
+   "likeness": 44.15849673202614,
+   "groups": {
+    "Tone & voice": 100.0,
+    "Sentence length": 17.391304347826086,
+    "Paragraph spacing": 0.0,
+    "Visual pacing": 8.695652173913043,
+    "Length": 78.26086956521739,
+    "Word choice": 0.0
+   }
+  },
+  "ai_fundamentals/ab_testing.htm": {
+   "likeness": 66.70751633986927,
+   "groups": {
+    "Tone & voice": 100.0,
+    "Sentence length": 100.0,
+    "Paragraph spacing": 0.0,
+    "Visual pacing": 0.0,
+    "Length": 100.0,
+    "Word choice": 8.695652173913043
+   }
+  },
+  "ai_fundamentals/agent_step_limits.htm": {
+   "likeness": 80.80065359477125,
+   "groups": {
+    "Tone & voice": 95.65217391304348,
+    "Sentence length": 17.391304347826086,
+    "Paragraph spacing": 60.86956521739131,
+    "Visual pacing": 100.0,
+    "Length": 100.0,
+    "Word choice": 0.0
+   }
+  },
+  "ai_fundamentals/ai_agents.htm": {
+   "likeness": 53.55392156862744,
+   "groups": {
+    "Tone & voice": 43.47826086956522,
+    "Sentence length": 86.95652173913044,
+    "Paragraph spacing": 0.0,
+    "Visual pacing": 17.391304347826086,
+    "Length": 100.0,
+    "Word choice": 0.0
+   }
+  },
+  "ai_fundamentals/anatomy_of_a_chat_request.htm": {
+   "likeness": 61.07026143790849,
+   "groups": {
+    "Tone & voice": 78.26086956521739,
+    "Sentence length": 95.65217391304348,
+    "Paragraph spacing": 8.695652173913043,
+    "Visual pacing": 0.0,
+    "Length": 100.0,
+    "Word choice": 0.0
+   }
+  },
+  "ai_fundamentals/async_processing_with_queues.htm": {
+   "likeness": 72.34477124183006,
+   "groups": {
+    "Tone & voice": 52.17391304347826,
+    "Sentence length": 86.95652173913044,
+    "Paragraph spacing": 8.695652173913043,
+    "Visual pacing": 100.0,
+    "Length": 86.95652173913044,
+    "Word choice": 0.0
+   }
+  },
+  "ai_fundamentals/audit_logs.htm": {
+   "likeness": 36.6421568627451,
+   "groups": {
+    "Tone & voice": 52.17391304347826,
+    "Sentence length": 17.391304347826086,
+    "Paragraph spacing": 0.0,
+    "Visual pacing": 0.0,
+    "Length": 100.0,
+    "Word choice": 0.0
+   }
+  },
+  "ai_fundamentals/backpressure_and_load_shedding.htm": {
+   "likeness": 73.2843137254902,
+   "groups": {
+    "Tone & voice": 34.78260869565217,
+    "Sentence length": 100.0,
+    "Paragraph spacing": 8.695652173913043,
+    "Visual pacing": 95.65217391304348,
+    "Length": 100.0,
+    "Word choice": 0.0
+   }
+  },
+  "ai_fundamentals/batch_vs_realtime_inference.htm": {
+   "likeness": 81.74019607843137,
+   "groups": {
+    "Tone & voice": 100.0,
+    "Sentence length": 86.95652173913044,
+    "Paragraph spacing": 8.695652173913043,
+    "Visual pacing": 95.65217391304348,
+    "Length": 86.95652173913044,
+    "Word choice": 0.0
+   }
+  },
+  "ai_fundamentals/chunk_size_and_overlap.htm": {
+   "likeness": 76.1029411764706,
+   "groups": {
+    "Tone & voice": 100.0,
+    "Sentence length": 100.0,
+    "Paragraph spacing": 8.695652173913043,
+    "Visual pacing": 0.0,
+    "Length": 100.0,
+    "Word choice": 43.47826086956522
+   }
+  },
+  "ai_fundamentals/citation_grounding.htm": {
+   "likeness": 57.31209150326797,
+   "groups": {
+    "Tone & voice": 100.0,
+    "Sentence length": 26.08695652173913,
+    "Paragraph spacing": 0.0,
+    "Visual pacing": 0.0,
+    "Length": 86.95652173913044,
+    "Word choice": 52.17391304347826
+   }
+  },
+  "ai_fundamentals/context_window_limits.htm": {
+   "likeness": 64.82843137254902,
+   "groups": {
+    "Tone & voice": 100.0,
+    "Sentence length": 100.0,
+    "Paragraph spacing": 0.0,
+    "Visual pacing": 0.0,
+    "Length": 100.0,
+    "Word choice": 0.0
+   }
+  },
+  "ai_fundamentals/cost_per_query_and_user.htm": {
+   "likeness": 76.1029411764706,
+   "groups": {
+    "Tone & voice": 100.0,
+    "Sentence length": 100.0,
+    "Paragraph spacing": 17.391304347826086,
+    "Visual pacing": 34.78260869565217,
+    "Length": 100.0,
+    "Word choice": 0.0
+   }
+  },
+  "ai_fundamentals/data_centers_and_training.htm": {
+   "likeness": 28.186274509803923,
+   "groups": {
+    "Tone & voice": 26.08695652173913,
+    "Sentence length": 69.56521739130434,
+    "Paragraph spacing": 0.0,
+    "Visual pacing": 0.0,
+    "Length": 26.08695652173913,
+    "Word choice": 8.695652173913043
+   }
+  },
+  "ai_fundamentals/embeddings.htm": {
+   "likeness": 54.493464052287585,
+   "groups": {
+    "Tone & voice": 43.47826086956522,
+    "Sentence length": 100.0,
+    "Paragraph spacing": 0.0,
+    "Visual pacing": 0.0,
+    "Length": 100.0,
+    "Word choice": 8.695652173913043
+   }
+  },
+  "ai_fundamentals/error_analysis_on_traces.htm": {
+   "likeness": 54.493464052287585,
+   "groups": {
+    "Tone & voice": 100.0,
+    "Sentence length": 52.17391304347826,
+    "Paragraph spacing": 0.0,
+    "Visual pacing": 0.0,
+    "Length": 100.0,
+    "Word choice": 0.0
+   }
+  },
+  "ai_fundamentals/faithfulness_and_groundedness.htm": {
+   "likeness": 55.43300653594771,
+   "groups": {
+    "Tone & voice": 95.65217391304348,
+    "Sentence length": 60.86956521739131,
+    "Paragraph spacing": 0.0,
+    "Visual pacing": 0.0,
+    "Length": 100.0,
+    "Word choice": 0.0
+   }
+  },
+  "ai_fundamentals/fallback_models.htm": {
+   "likeness": 77.98202614379085,
+   "groups": {
+    "Tone & voice": 78.26086956521739,
+    "Sentence length": 78.26086956521739,
+    "Paragraph spacing": 8.695652173913043,
+    "Visual pacing": 95.65217391304348,
+    "Length": 100.0,
+    "Word choice": 0.0
+   }
+  },
+  "ai_fundamentals/golden_datasets.htm": {
+   "likeness": 64.82843137254902,
+   "groups": {
+    "Tone & voice": 100.0,
+    "Sentence length": 100.0,
+    "Paragraph spacing": 0.0,
+    "Visual pacing": 0.0,
+    "Length": 100.0,
+    "Word choice": 0.0
+   }
+  },
+  "ai_fundamentals/graceful_degradation.htm": {
+   "likeness": 78.92156862745097,
+   "groups": {
+    "Tone & voice": 100.0,
+    "Sentence length": 78.26086956521739,
+    "Paragraph spacing": 8.695652173913043,
+    "Visual pacing": 0.0,
+    "Length": 100.0,
+    "Word choice": 78.26086956521739
+   }
+  },
+  "ai_fundamentals/how_ai_generates_images_and_video.htm": {
+   "likeness": 16.91176470588235,
+   "groups": {
+    "Tone & voice": 26.08695652173913,
+    "Sentence length": 26.08695652173913,
+    "Paragraph spacing": 0.0,
+    "Visual pacing": 0.0,
+    "Length": 26.08695652173913,
+    "Word choice": 0.0
+   }
+  },
+  "ai_fundamentals/how_an_agent_works.htm": {
+   "likeness": 49.795751633986924,
+   "groups": {
+    "Tone & voice": 8.695652173913043,
+    "Sentence length": 100.0,
+    "Paragraph spacing": 8.695652173913043,
+    "Visual pacing": 0.0,
+    "Length": 86.95652173913044,
+    "Word choice": 26.08695652173913
+   }
+  },
+  "ai_fundamentals/human_approval_for_risky_actions.htm": {
+   "likeness": 58.25163398692809,
+   "groups": {
+    "Tone & voice": 100.0,
+    "Sentence length": 26.08695652173913,
+    "Paragraph spacing": 8.695652173913043,
+    "Visual pacing": 34.78260869565217,
+    "Length": 100.0,
+    "Word choice": 0.0
+   }
+  },
+  "ai_fundamentals/hybrid_search.htm": {
+   "likeness": 35.70261437908497,
+   "groups": {
+    "Tone & voice": 43.47826086956522,
+    "Sentence length": 60.86956521739131,
+    "Paragraph spacing": 8.695652173913043,
+    "Visual pacing": 0.0,
+    "Length": 52.17391304347826,
+    "Word choice": 0.0
+   }
+  },
+  "ai_fundamentals/least_privilege_tools.htm": {
+   "likeness": 40.40032679738562,
+   "groups": {
+    "Tone & voice": 26.08695652173913,
+    "Sentence length": 26.08695652173913,
+    "Paragraph spacing": 8.695652173913043,
+    "Visual pacing": 0.0,
+    "Length": 100.0,
+    "Word choice": 26.08695652173913
+   }
+  },
+  "ai_fundamentals/lethal_trifecta.htm": {
+   "likeness": 40.40032679738562,
+   "groups": {
+    "Tone & voice": 26.08695652173913,
+    "Sentence length": 52.17391304347826,
+    "Paragraph spacing": 8.695652173913043,
+    "Visual pacing": 0.0,
+    "Length": 100.0,
+    "Word choice": 0.0
+   }
+  },
+  "ai_fundamentals/llm_as_judge.htm": {
+   "likeness": 51.674836601307184,
+   "groups": {
+    "Tone & voice": 52.17391304347826,
+    "Sentence length": 60.86956521739131,
+    "Paragraph spacing": 0.0,
+    "Visual pacing": 0.0,
+    "Length": 100.0,
+    "Word choice": 26.08695652173913
+   }
+  },
+  "ai_fundamentals/metadata_filtering.htm": {
+   "likeness": 65.76797385620915,
+   "groups": {
+    "Tone & voice": 100.0,
+    "Sentence length": 100.0,
+    "Paragraph spacing": 0.0,
+    "Visual pacing": 0.0,
+    "Length": 95.65217391304348,
+    "Word choice": 8.695652173913043
+   }
+  },
+  "ai_fundamentals/model_context_protocol.htm": {
+   "likeness": 46.97712418300653,
+   "groups": {
+    "Tone & voice": 26.08695652173913,
+    "Sentence length": 95.65217391304348,
+    "Paragraph spacing": 8.695652173913043,
+    "Visual pacing": 0.0,
+    "Length": 86.95652173913044,
+    "Word choice": 0.0
+   }
+  },
+  "ai_fundamentals/model_gateway.htm": {
+   "likeness": 71.40522875816994,
+   "groups": {
+    "Tone & voice": 100.0,
+    "Sentence length": 100.0,
+    "Paragraph spacing": 8.695652173913043,
+    "Visual pacing": 34.78260869565217,
+    "Length": 86.95652173913044,
+    "Word choice": 0.0
+   }
+  },
+  "ai_fundamentals/offline_vs_online_evals.htm": {
+   "likeness": 41.33986928104574,
+   "groups": {
+    "Tone & voice": 95.65217391304348,
+    "Sentence length": 17.391304347826086,
+    "Paragraph spacing": 8.695652173913043,
+    "Visual pacing": 0.0,
+    "Length": 69.56521739130434,
+    "Word choice": 0.0
+   }
+  },
+  "ai_fundamentals/permission_aware_retrieval.htm": {
+   "likeness": 64.82843137254902,
+   "groups": {
+    "Tone & voice": 100.0,
+    "Sentence length": 100.0,
+    "Paragraph spacing": 0.0,
+    "Visual pacing": 0.0,
+    "Length": 100.0,
+    "Word choice": 0.0
+   }
+  },
+  "ai_fundamentals/pii_redaction.htm": {
+   "likeness": 58.25163398692809,
+   "groups": {
+    "Tone & voice": 43.47826086956522,
+    "Sentence length": 100.0,
+    "Paragraph spacing": 0.0,
+    "Visual pacing": 0.0,
+    "Length": 100.0,
+    "Word choice": 26.08695652173913
+   }
+  },
+  "ai_fundamentals/prompt_caching.htm": {
+   "likeness": 80.80065359477125,
+   "groups": {
+    "Tone & voice": 95.65217391304348,
+    "Sentence length": 100.0,
+    "Paragraph spacing": 43.47826086956522,
+    "Visual pacing": 34.78260869565217,
+    "Length": 100.0,
+    "Word choice": 0.0
+   }
+  },
+  "ai_fundamentals/prompt_injection_defense.htm": {
+   "likeness": 51.674836601307184,
+   "groups": {
+    "Tone & voice": 34.78260869565217,
+    "Sentence length": 100.0,
+    "Paragraph spacing": 0.0,
+    "Visual pacing": 0.0,
+    "Length": 78.26086956521739,
+    "Word choice": 26.08695652173913
+   }
+  },
+  "ai_fundamentals/prompt_regression_tests.htm": {
+   "likeness": 60.130718954248366,
+   "groups": {
+    "Tone & voice": 52.17391304347826,
+    "Sentence length": 100.0,
+    "Paragraph spacing": 0.0,
+    "Visual pacing": 0.0,
+    "Length": 100.0,
+    "Word choice": 26.08695652173913
+   }
+  },
+  "ai_fundamentals/prompting_vs_fine_tuning.htm": {
+   "likeness": 80.80065359477125,
+   "groups": {
+    "Tone & voice": 95.65217391304348,
+    "Sentence length": 100.0,
+    "Paragraph spacing": 0.0,
+    "Visual pacing": 0.0,
+    "Length": 100.0,
+    "Word choice": 78.26086956521739
+   }
+  },
+  "ai_fundamentals/quantization.htm": {
+   "likeness": 63.888888888888886,
+   "groups": {
+    "Tone & voice": 43.47826086956522,
+    "Sentence length": 100.0,
+    "Paragraph spacing": 8.695652173913043,
+    "Visual pacing": 43.47826086956522,
+    "Length": 100.0,
+    "Word choice": 0.0
+   }
+  },
+  "ai_fundamentals/query_rewriting.htm": {
+   "likeness": 62.94934640522875,
+   "groups": {
+    "Tone & voice": 100.0,
+    "Sentence length": 95.65217391304348,
+    "Paragraph spacing": 8.695652173913043,
+    "Visual pacing": 0.0,
+    "Length": 86.95652173913044,
+    "Word choice": 0.0
+   }
+  },
+  "ai_fundamentals/recall_vs_precision.htm": {
+   "likeness": 54.493464052287585,
+   "groups": {
+    "Tone & voice": 43.47826086956522,
+    "Sentence length": 100.0,
+    "Paragraph spacing": 8.695652173913043,
+    "Visual pacing": 0.0,
+    "Length": 100.0,
+    "Word choice": 0.0
+   }
+  },
+  "ai_fundamentals/request_batching.htm": {
+   "likeness": 71.40522875816994,
+   "groups": {
+    "Tone & voice": 43.47826086956522,
+    "Sentence length": 100.0,
+    "Paragraph spacing": 8.695652173913043,
+    "Visual pacing": 78.26086956521739,
+    "Length": 100.0,
+    "Word choice": 0.0
+   }
+  },
+  "ai_fundamentals/reranking.htm": {
+   "likeness": 49.795751633986924,
+   "groups": {
+    "Tone & voice": 100.0,
+    "Sentence length": 52.17391304347826,
+    "Paragraph spacing": 0.0,
+    "Visual pacing": 0.0,
+    "Length": 78.26086956521739,
+    "Word choice": 0.0
+   }
+  },
+  "ai_fundamentals/routing_to_cheaper_models.htm": {
+   "likeness": 78.92156862745097,
+   "groups": {
+    "Tone & voice": 95.65217391304348,
+    "Sentence length": 100.0,
+    "Paragraph spacing": 8.695652173913043,
+    "Visual pacing": 34.78260869565217,
+    "Length": 100.0,
+    "Word choice": 26.08695652173913
+   }
+  },
+  "ai_fundamentals/semantic_caching.htm": {
+   "likeness": 80.80065359477123,
+   "groups": {
+    "Tone & voice": 78.26086956521739,
+    "Sentence length": 100.0,
+    "Paragraph spacing": 26.08695652173913,
+    "Visual pacing": 26.08695652173913,
+    "Length": 100.0,
+    "Word choice": 43.47826086956522
+   }
+  },
+  "ai_fundamentals/slack_chatbot.htm": {
+   "likeness": 63.888888888888886,
+   "groups": {
+    "Tone & voice": 26.08695652173913,
+    "Sentence length": 100.0,
+    "Paragraph spacing": 8.695652173913043,
+    "Visual pacing": 0.0,
+    "Length": 100.0,
+    "Word choice": 60.86956521739131
+   }
+  },
+  "ai_fundamentals/small_vs_large_models.htm": {
+   "likeness": 50.73529411764706,
+   "groups": {
+    "Tone & voice": 100.0,
+    "Sentence length": 26.08695652173913,
+    "Paragraph spacing": 0.0,
+    "Visual pacing": 0.0,
+    "Length": 100.0,
+    "Word choice": 8.695652173913043
+   }
+  },
+  "ai_fundamentals/streaming_responses.htm": {
+   "likeness": 93.95424836601306,
+   "groups": {
+    "Tone & voice": 60.86956521739131,
+    "Sentence length": 100.0,
+    "Paragraph spacing": 86.95652173913044,
+    "Visual pacing": 100.0,
+    "Length": 86.95652173913044,
+    "Word choice": 0.0
+   }
+  },
+  "ai_fundamentals/structured_outputs_json_schema.htm": {
+   "likeness": 70.46568627450979,
+   "groups": {
+    "Tone & voice": 100.0,
+    "Sentence length": 100.0,
+    "Paragraph spacing": 17.391304347826086,
+    "Visual pacing": 8.695652173913043,
+    "Length": 100.0,
+    "Word choice": 0.0
+   }
+  },
+  "ai_fundamentals/system_prompts_vs_user_prompts.htm": {
+   "likeness": 72.34477124183006,
+   "groups": {
+    "Tone & voice": 100.0,
+    "Sentence length": 100.0,
+    "Paragraph spacing": 0.0,
+    "Visual pacing": 8.695652173913043,
+    "Length": 100.0,
+    "Word choice": 26.08695652173913
+   }
+  },
+  "ai_fundamentals/temperature_predictable_output.htm": {
+   "likeness": 64.82843137254902,
+   "groups": {
+    "Tone & voice": 100.0,
+    "Sentence length": 100.0,
+    "Paragraph spacing": 0.0,
+    "Visual pacing": 0.0,
+    "Length": 100.0,
+    "Word choice": 0.0
+   }
+  },
+  "ai_fundamentals/time_to_first_token.htm": {
+   "likeness": 51.674836601307184,
+   "groups": {
+    "Tone & voice": 17.391304347826086,
+    "Sentence length": 69.56521739130434,
+    "Paragraph spacing": 8.695652173913043,
+    "Visual pacing": 43.47826086956522,
+    "Length": 100.0,
+    "Word choice": 0.0
+   }
+  },
+  "ai_fundamentals/timeouts_retries_circuit_breakers.htm": {
+   "likeness": 62.009803921568626,
+   "groups": {
+    "Tone & voice": 100.0,
+    "Sentence length": 100.0,
+    "Paragraph spacing": 0.0,
+    "Visual pacing": 0.0,
+    "Length": 86.95652173913044,
+    "Word choice": 0.0
+   }
+  },
+  "ai_fundamentals/token_and_cost_metrics.htm": {
+   "likeness": 54.493464052287585,
+   "groups": {
+    "Tone & voice": 52.17391304347826,
+    "Sentence length": 100.0,
+    "Paragraph spacing": 0.0,
+    "Visual pacing": 0.0,
+    "Length": 100.0,
+    "Word choice": 0.0
+   }
+  },
+  "ai_fundamentals/token_budget_per_request.htm": {
+   "likeness": 93.01470588235294,
+   "groups": {
+    "Tone & voice": 100.0,
+    "Sentence length": 100.0,
+    "Paragraph spacing": 8.695652173913043,
+    "Visual pacing": 95.65217391304348,
+    "Length": 100.0,
+    "Word choice": 26.08695652173913
+   }
+  },
+  "ai_fundamentals/tool_calling.htm": {
+   "likeness": 66.70751633986927,
+   "groups": {
+    "Tone & voice": 100.0,
+    "Sentence length": 100.0,
+    "Paragraph spacing": 0.0,
+    "Visual pacing": 0.0,
+    "Length": 100.0,
+    "Word choice": 8.695652173913043
+   }
+  },
+  "ai_fundamentals/tracing_and_prompt_logs.htm": {
+   "likeness": 57.31209150326797,
+   "groups": {
+    "Tone & voice": 52.17391304347826,
+    "Sentence length": 100.0,
+    "Paragraph spacing": 0.0,
+    "Visual pacing": 0.0,
+    "Length": 86.95652173913044,
+    "Word choice": 26.08695652173913
+   }
+  },
+  "ai_fundamentals/types_of_ai_models.htm": {
+   "likeness": 40.400326797385624,
+   "groups": {
+    "Tone & voice": 60.86956521739131,
+    "Sentence length": 100.0,
+    "Paragraph spacing": 0.0,
+    "Visual pacing": 0.0,
+    "Length": 26.08695652173913,
+    "Word choice": 0.0
+   }
+  },
+  "ai_fundamentals/user_feedback_loops.htm": {
+   "likeness": 63.888888888888886,
+   "groups": {
+    "Tone & voice": 100.0,
+    "Sentence length": 100.0,
+    "Paragraph spacing": 8.695652173913043,
+    "Visual pacing": 0.0,
+    "Length": 86.95652173913044,
+    "Word choice": 0.0
+   }
+  },
+  "ai_fundamentals/what_ai_reasoning_means.htm": {
+   "likeness": 28.186274509803923,
+   "groups": {
+    "Tone & voice": 86.95652173913044,
+    "Sentence length": 17.391304347826086,
+    "Paragraph spacing": 0.0,
+    "Visual pacing": 0.0,
+    "Length": 26.08695652173913,
+    "Word choice": 0.0
+   }
+  },
+  "ai_fundamentals/what_is_a_tensor.htm": {
+   "likeness": 41.33986928104574,
+   "groups": {
+    "Tone & voice": 52.17391304347826,
+    "Sentence length": 86.95652173913044,
+    "Paragraph spacing": 0.0,
+    "Visual pacing": 0.0,
+    "Length": 26.08695652173913,
+    "Word choice": 26.08695652173913
+   }
+  },
+  "ai_fundamentals/what_is_ai_slop.htm": {
+   "likeness": 22.549019607843135,
+   "groups": {
+    "Tone & voice": 26.08695652173913,
+    "Sentence length": 17.391304347826086,
+    "Paragraph spacing": 8.695652173913043,
+    "Visual pacing": 0.0,
+    "Length": 26.08695652173913,
+    "Word choice": 26.08695652173913
+   }
+  },
+  "ai_fundamentals/what_is_an_llm.htm": {
+   "likeness": 54.493464052287585,
+   "groups": {
+    "Tone & voice": 26.08695652173913,
+    "Sentence length": 100.0,
+    "Paragraph spacing": 0.0,
+    "Visual pacing": 0.0,
+    "Length": 100.0,
+    "Word choice": 26.08695652173913
+   }
+  },
+  "ai_fundamentals/what_open_means_in_ai_models.htm": {
+   "likeness": 31.944444444444443,
+   "groups": {
+    "Tone & voice": 26.08695652173913,
+    "Sentence length": 26.08695652173913,
+    "Paragraph spacing": 0.0,
+    "Visual pacing": 0.0,
+    "Length": 69.56521739130434,
+    "Word choice": 26.08695652173913
+   }
+  },
+  "ai_fundamentals/why_ai_makes_things_up.htm": {
+   "likeness": 35.70261437908496,
+   "groups": {
+    "Tone & voice": 26.08695652173913,
+    "Sentence length": 69.56521739130434,
+    "Paragraph spacing": 0.0,
+    "Visual pacing": 0.0,
+    "Length": 69.56521739130434,
+    "Word choice": 0.0
+   }
+  },
+  "ai_fundamentals/workflows_vs_agents.htm": {
+   "likeness": 85.4983660130719,
+   "groups": {
+    "Tone & voice": 34.78260869565217,
+    "Sentence length": 100.0,
+    "Paragraph spacing": 60.86956521739131,
+    "Visual pacing": 100.0,
+    "Length": 100.0,
+    "Word choice": 0.0
+   }
+  },
+  "ai_fundamentals/agent_frameworks.htm": {
+   "likeness": 39.46078431372548,
+   "groups": {
+    "Tone & voice": 8.695652173913043,
+    "Sentence length": 17.391304347826086,
+    "Paragraph spacing": 0.0,
+    "Visual pacing": 26.08695652173913,
+    "Length": 78.26086956521739,
+    "Word choice": 52.17391304347826
+   }
+  },
+  "ai_fundamentals/ai_gateways.htm": {
+   "likeness": 46.97712418300653,
+   "groups": {
+    "Tone & voice": 8.695652173913043,
+    "Sentence length": 100.0,
+    "Paragraph spacing": 8.695652173913043,
+    "Visual pacing": 0.0,
+    "Length": 100.0,
+    "Word choice": 0.0
+   }
+  },
+  "ai_fundamentals/teaching_your_agent_new_skills.htm": {
+   "likeness": 31.944444444444443,
+   "groups": {
+    "Tone & voice": 8.695652173913043,
+    "Sentence length": 69.56521739130434,
+    "Paragraph spacing": 0.0,
+    "Visual pacing": 0.0,
+    "Length": 69.56521739130434,
+    "Word choice": 0.0
+   }
+  },
+  "ai_fundamentals/ai_software_factories.htm": {
+   "likeness": 22.549019607843135,
+   "groups": {
+    "Tone & voice": 78.26086956521739,
+    "Sentence length": 17.391304347826086,
+    "Paragraph spacing": 0.0,
+    "Visual pacing": 0.0,
+    "Length": 0.0,
+    "Word choice": 8.695652173913043
+   }
+  },
+  "ai_fundamentals/nightowl.htm": {
+   "likeness": 7.516339869281046,
+   "groups": {
+    "Tone & voice": 8.695652173913043,
+    "Sentence length": 17.391304347826086,
+    "Paragraph spacing": 0.0,
+    "Visual pacing": 0.0,
+    "Length": 8.695652173913043,
+    "Word choice": 0.0
+   }
+  },
+  "ai_fundamentals/spec_driven_development.htm": {
+   "likeness": 47.91666666666667,
+   "groups": {
+    "Tone & voice": 26.08695652173913,
+    "Sentence length": 100.0,
+    "Paragraph spacing": 0.0,
+    "Visual pacing": 26.08695652173913,
+    "Length": 69.56521739130434,
+    "Word choice": 0.0
+   }
+  },
+  "ai_fundamentals/agent_harnesses.htm": {
+   "likeness": 54.493464052287585,
+   "groups": {
+    "Tone & voice": 8.695652173913043,
+    "Sentence length": 100.0,
+    "Paragraph spacing": 0.0,
+    "Visual pacing": 0.0,
+    "Length": 100.0,
+    "Word choice": 43.47826086956522
+   }
+  },
+  "ai_fundamentals/a2a_protocol.htm": {
+   "likeness": 31.944444444444443,
+   "groups": {
+    "Tone & voice": 8.695652173913043,
+    "Sentence length": 69.56521739130434,
+    "Paragraph spacing": 8.695652173913043,
+    "Visual pacing": 0.0,
+    "Length": 34.78260869565217,
+    "Word choice": 26.08695652173913
+   }
+  },
+  "ai_fundamentals/agent_memory.htm": {
+   "likeness": 56.372549019607845,
+   "groups": {
+    "Tone & voice": 26.08695652173913,
+    "Sentence length": 100.0,
+    "Paragraph spacing": 8.695652173913043,
+    "Visual pacing": 26.08695652173913,
+    "Length": 100.0,
+    "Word choice": 0.0
+   }
+  },
+  "ai_fundamentals/agentic_rag.htm": {
+   "likeness": 40.40032679738562,
+   "groups": {
+    "Tone & voice": 52.17391304347826,
+    "Sentence length": 26.08695652173913,
+    "Paragraph spacing": 8.695652173913043,
+    "Visual pacing": 0.0,
+    "Length": 100.0,
+    "Word choice": 0.0
+   }
+  },
+  "ai_fundamentals/context_engineering.htm": {
+   "likeness": 57.31209150326797,
+   "groups": {
+    "Tone & voice": 100.0,
+    "Sentence length": 86.95652173913044,
+    "Paragraph spacing": 0.0,
+    "Visual pacing": 0.0,
+    "Length": 78.26086956521739,
+    "Word choice": 0.0
+   }
+  },
+  "ai_fundamentals/deploying_an_agent.htm": {
+   "likeness": 28.186274509803923,
+   "groups": {
+    "Tone & voice": 17.391304347826086,
+    "Sentence length": 60.86956521739131,
+    "Paragraph spacing": 0.0,
+    "Visual pacing": 0.0,
+    "Length": 26.08695652173913,
+    "Word choice": 26.08695652173913
+   }
+  },
+  "ai_fundamentals/designing_good_tools.htm": {
+   "likeness": 63.888888888888886,
+   "groups": {
+    "Tone & voice": 43.47826086956522,
+    "Sentence length": 100.0,
+    "Paragraph spacing": 8.695652173913043,
+    "Visual pacing": 34.78260869565217,
+    "Length": 100.0,
+    "Word choice": 8.695652173913043
+   }
+  },
+  "ai_fundamentals/guardrails.htm": {
+   "likeness": 52.61437908496732,
+   "groups": {
+    "Tone & voice": 26.08695652173913,
+    "Sentence length": 100.0,
+    "Paragraph spacing": 8.695652173913043,
+    "Visual pacing": 0.0,
+    "Length": 100.0,
+    "Word choice": 8.695652173913043
+   }
+  },
+  "ai_fundamentals/how_transformers_work.htm": {
+   "likeness": 29.125816993464046,
+   "groups": {
+    "Tone & voice": 8.695652173913043,
+    "Sentence length": 100.0,
+    "Paragraph spacing": 0.0,
+    "Visual pacing": 0.0,
+    "Length": 26.08695652173913,
+    "Word choice": 0.0
+   }
+  },
+  "ai_fundamentals/multi_agent_systems.htm": {
+   "likeness": 55.43300653594771,
+   "groups": {
+    "Tone & voice": 60.86956521739131,
+    "Sentence length": 100.0,
+    "Paragraph spacing": 0.0,
+    "Visual pacing": 8.695652173913043,
+    "Length": 86.95652173913044,
+    "Word choice": 0.0
+   }
+  },
+  "ai_fundamentals/running_models_locally.htm": {
+   "likeness": 56.372549019607845,
+   "groups": {
+    "Tone & voice": 26.08695652173913,
+    "Sentence length": 100.0,
+    "Paragraph spacing": 8.695652173913043,
+    "Visual pacing": 0.0,
+    "Length": 100.0,
+    "Word choice": 26.08695652173913
+   }
+  },
+  "ai_fundamentals/vector_databases.htm": {
+   "likeness": 57.31209150326797,
+   "groups": {
+    "Tone & voice": 52.17391304347826,
+    "Sentence length": 26.08695652173913,
+    "Paragraph spacing": 8.695652173913043,
+    "Visual pacing": 0.0,
+    "Length": 100.0,
+    "Word choice": 78.26086956521739
+   }
+  },
+  "ai_fundamentals/what_is_rag.htm": {
+   "likeness": 36.6421568627451,
+   "groups": {
+    "Tone & voice": 43.47826086956522,
+    "Sentence length": 17.391304347826086,
+    "Paragraph spacing": 8.695652173913043,
+    "Visual pacing": 0.0,
+    "Length": 100.0,
+    "Word choice": 0.0
+   }
+  },
+  "ai_fundamentals/compacting_a_conversation.htm": {
+   "likeness": 40.40032679738562,
+   "groups": {
+    "Tone & voice": 8.695652173913043,
+    "Sentence length": 100.0,
+    "Paragraph spacing": 8.695652173913043,
+    "Visual pacing": 0.0,
+    "Length": 69.56521739130434,
+    "Word choice": 0.0
+   }
+  },
+  "ai_fundamentals/what_is_hugging_face.htm": {
+   "likeness": 22.549019607843135,
+   "groups": {
+    "Tone & voice": 26.08695652173913,
+    "Sentence length": 8.695652173913043,
+    "Paragraph spacing": 0.0,
+    "Visual pacing": 0.0,
+    "Length": 43.47826086956522,
+    "Word choice": 26.08695652173913
+   }
+  },
+  "ai_fundamentals/ai_factories.htm": {
+   "likeness": 7.516339869281046,
+   "groups": {
+    "Tone & voice": 8.695652173913043,
+    "Sentence length": 0.0,
+    "Paragraph spacing": 0.0,
+    "Visual pacing": 0.0,
+    "Length": 26.08695652173913,
+    "Word choice": 0.0
+   }
+  },
+  "ai_fundamentals/building_your_own_context_system.htm": {
+   "likeness": 18.79084967320261,
+   "groups": {
+    "Tone & voice": 8.695652173913043,
+    "Sentence length": 69.56521739130434,
+    "Paragraph spacing": 8.695652173913043,
+    "Visual pacing": 0.0,
+    "Length": 0.0,
+    "Word choice": 0.0
+   }
+  },
+  "ai_fundamentals/context_systems.htm": {
+   "likeness": 11.274509803921568,
+   "groups": {
+    "Tone & voice": 26.08695652173913,
+    "Sentence length": 17.391304347826086,
+    "Paragraph spacing": 0.0,
+    "Visual pacing": 0.0,
+    "Length": 8.695652173913043,
+    "Word choice": 0.0
+   }
+  },
+  "ai_fundamentals/design_systems_for_ai_factories.htm": {
+   "likeness": 3.758169934640523,
+   "groups": {
+    "Tone & voice": 8.695652173913043,
+    "Sentence length": 8.695652173913043,
+    "Paragraph spacing": 0.0,
+    "Visual pacing": 0.0,
+    "Length": 0.0,
+    "Word choice": 0.0
+   }
+  },
+  "ai_fundamentals/top_k_top_p_min_p.htm": {
+   "likeness": 35.70261437908497,
+   "groups": {
+    "Tone & voice": 95.65217391304348,
+    "Sentence length": 26.08695652173913,
+    "Paragraph spacing": 0.0,
+    "Visual pacing": 0.0,
+    "Length": 43.47826086956522,
+    "Word choice": 0.0
+   }
+  },
+  "ai_fundamentals/what_are_llm_evals.htm": {
+   "likeness": 64.82843137254902,
+   "groups": {
+    "Tone & voice": 100.0,
+    "Sentence length": 100.0,
+    "Paragraph spacing": 0.0,
+    "Visual pacing": 0.0,
+    "Length": 100.0,
+    "Word choice": 0.0
+   }
+  },
+  "ai_fundamentals/what_is_tokenization.htm": {
+   "likeness": 67.6470588235294,
+   "groups": {
+    "Tone & voice": 78.26086956521739,
+    "Sentence length": 100.0,
+    "Paragraph spacing": 8.695652173913043,
+    "Visual pacing": 0.0,
+    "Length": 100.0,
+    "Word choice": 26.08695652173913
+   }
+  },
+  "ai_fundamentals/riemann_hypothesis.htm": {
+   "likeness": 32.88398692810458,
+   "groups": {
+    "Tone & voice": 26.08695652173913,
+    "Sentence length": 100.0,
+    "Paragraph spacing": 0.0,
+    "Visual pacing": 0.0,
+    "Length": 0.0,
+    "Word choice": 26.08695652173913
+   }
+  },
+  "ai_fundamentals/github_copilot_cli.htm": {
+   "likeness": 47.91666666666667,
+   "groups": {
+    "Tone & voice": 26.08695652173913,
+    "Sentence length": 100.0,
+    "Paragraph spacing": 8.695652173913043,
+    "Visual pacing": 34.78260869565217,
+    "Length": 26.08695652173913,
+    "Word choice": 26.08695652173913
+   }
+  },
+  "ai_fundamentals/how_ai_understands_images.htm": {
+   "likeness": 35.70261437908496,
+   "groups": {
+    "Tone & voice": 26.08695652173913,
+    "Sentence length": 69.56521739130434,
+    "Paragraph spacing": 0.0,
+    "Visual pacing": 0.0,
+    "Length": 26.08695652173913,
+    "Word choice": 43.47826086956522
+   }
+  }
+ }
+}

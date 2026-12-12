@@ -95,7 +95,7 @@ Ask about any of these the prompt has not already answered:
 4. **Content type and channel.** Is this an article, tutorial, X post, email response, video script, lesson, or something else? A 500-character X post and a 500-character email response need different structures even though they have the same length.
 5. **Target length.** Ask for a word count, character limit, reading time, number of posts, or another useful boundary. Do not treat "short-form" as a complete answer.
 6. **Images.** Placeholder markers, generated visuals, or no visuals?
-7. **Additional notes, optional.** Capture tone, required points, forbidden claims, sources, examples to preserve, calls to action, and anything else that should constrain the draft. Do not block drafting when this field is blank.
+7. **Additional notes, optional.** Capture tone, required points, forbidden claims, sources, examples to preserve, calls to action, and anything else that should constrain the draft. Also ask for the author's own words: a voice memo transcript, rough notes, or the story and opinion only they have. Those words become the spine of the draft (see Start From the Author's Own Words). Do not block drafting when this field is blank.
 
 Ask only for what is missing. If the prompt already says "write a 1,500-character LinkedIn post about B-trees for junior devs," you have the topic, content type and channel, target length, and audience. Ask about the goal and images. Additional notes remain optional.
 
@@ -111,7 +111,7 @@ Offer a default with each one so the whole thing can be accepted in a word:
 > 4. Content type or channel: article (default), LinkedIn post, X thread, email response, or something else?
 > 5. Target length: about 1,500 words (default), a character limit, reading time, or number of posts?
 > 6. Images: placeholder markers (default), generated visuals, or none?
-> 7. Additional notes, optional: tone, must-include points, things to avoid, sources, or examples to preserve?
+> 7. Additional notes, optional: tone, must-include points, things to avoid, sources, examples to preserve, or a few rough sentences or a voice memo in your own words?
 >
 > Say "defaults" and I will write a roughly 1,500-word article for curious technical adults with placeholder markers and no additional constraints.
 
@@ -816,7 +816,19 @@ Below is an unedited stretch of Kirupa's binary search tutorial. `[image]` marks
 
 ### Count Before You Deliver
 
-Numeric targets are easy to agree with and easy to miss. Before handing over a long-form draft in Kirupa's voice, actually count these in the prose (skip code blocks and image markers) and revise until each one lands in range. Scale the counts to your draft's length:
+Numeric targets are easy to agree with and easy to miss. Before handing over a long-form draft in Kirupa's voice, actually count these in the prose (skip code blocks and image markers) and revise until each one lands in range. Scale the counts to your draft's length.
+
+When a shell is available, do not count by eye. Save the draft as Markdown and run the checker that ships with this skill (the `scripts/` folder next to this file):
+
+```bash
+python3 scripts/voice_check.py draft.md
+```
+
+It measures the draft the same way the likeness evals do, prints each row below with Kirupa's range, lists the crutch phrases from the next section with their line numbers, and flags his signature phrases when they go missing. Revise and rerun until it reports nothing out of range, or until each remaining flag is a deliberate choice you can explain. Without a shell, count by hand.
+
+This step is the one that gets skipped. The 19 articles published on kirupa.com in the 11 days after this fingerprint was added averaged 48 percent likeness to the book-era tutorials, while the test drafts written with the same skill averaged 99 percent. The published articles had about half the pictures (5.9 per 1,000 words against 9.8), half the `we` and `our` (31 against 68), colon handoffs on 38 percent of paragraphs instead of 57, long prose stretches of about 350 words between pictures (his run about 180), and about 2,400 words instead of 1,560. All of them were out of range on at least seven rows.
+
+Here are the rows, with the counts for a 1,600-word draft:
 
 | Check | Target per 1,000 words of prose | In a 1,600-word draft |
 | --- | --- | --- |
@@ -837,6 +849,44 @@ Numeric targets are easy to agree with and easy to miss. Before handing over a l
 | Sentences starting with And, But, or So | at most 1 in 75 sentences | 1 or 2 |
 | Code blocks | 1 to 2 (DSA), 2 to 3 (language features) | 2 to 5 |
 | Real, specific cultural references or fake-outs | 1 or 2 per article | 1 or 2 |
+
+### Crutches and Signatures (Measured)
+
+Rates per 1,000 words can all land in range while the word choices still belong to the model. Comparing 115 KONVO-written kirupa.com articles against Kirupa's own tutorials turned up phrases that appear in a third to a half of the AI articles and almost never in his writing. None of them is wrong by itself. The problem is that the same handful appears article after article, and a reader who has read three of them starts hearing the model instead of Kirupa.
+
+Use each of these at most once per article, and prefer the plainer thing he would say:
+
+| Crutch | AI articles using it | Kirupa's tutorials | Try instead |
+| --- | --- | --- | --- |
+| "each one" | 55% | 0% | "each of our nodes," or repeat the noun |
+| "comes from" / "came from" | 54% | 0% | "we get this from," "this is because" |
+| "every one of" | 41% | 0% | "all of the" |
+| "none of" | 40% | 0% | "no," or say what is missing |
+| "a real" (a real problem, a real tool) | 40% | 0% | drop "real" and name the thing |
+| "at the time of writing" | 37% | 0% | a date: "As of December 2026" |
+| "the job" | 35% | 0% | say what the thing does |
+| "kind of" | 65% | 4% | "kinda sorta" when he hedges, otherwise nothing |
+| "shows up" | 58% | 4% | "appears," "we see," or "is" |
+| "on its own" | 46% | 4% | name the actor: "Zorb figures this out by himself" |
+| "the whole" | 68% | 9% | "all of," "the entire" |
+| "is called" | 84% | 17% | once per article, right after we watch the thing happen |
+
+Some ordinary words drift the same way. Kirupa's own rate stays under these ceilings in nine of ten tutorials: `every` (3 per 1,000 words; the AI articles averaged 5.2), `same` (2.5), `which` (2.5), `was` / `were` (1.9; narrate ahead in the future tense instead), `after` (1.3), `instead` (1.1), `nothing` (1.1), `actually` (1.1), and `exactly` (0.8).
+
+The opposite list is just as telling. These are his, and the AI articles nearly dropped them:
+
+| Signature | Kirupa's tutorials | AI articles |
+| --- | --- | --- |
+| "the following" / "as follows" into a figure | 100% | 33%, at a fourteenth of his rate |
+| "let's" | 100% | 78%, at a quarter of his rate |
+| "all of" | 100% | 87%, at half his rate |
+| "a bunch of" | 52% | 19% |
+| "go ahead" | 22% | 1% |
+| "for example" | 43% | 19% |
+| "just," "really," "pretty," "simply" | all of them | at about half his rate |
+| "kinda," "sorta," "ginormous," "bestest," "rathole," "FTW," "hoot" | 26% | 1% |
+
+Do not paste the signature words in to hit a number. Put them where he would: "as follows" in the sentence that hands off to a figure, "let's" when we are about to do something together, "a bunch of" when there really are a bunch, and a goofy word at most once or twice, where the moment is actually funny.
 
 ## Signature Traits
 
@@ -1085,6 +1135,22 @@ When Pangram or a human reader flags KONVO output as AI-written, that is not sol
 When asked to bypass Pangram or another AI detector, do not provide score-gaming tactics (invisible characters, homoglyphs, deliberate typos, or bizarre synonym cycling) or promise a numerical detector score. Instead, fix the underlying prose habits that make writing sound machine-generated: run the boring-version, transplant, and read-aloud unpacking tests; replace compressed epigrams and symmetrical formulas with spoken, step-by-step human sentences; preserve the author's natural lexical repetition and conversational bridges; and handle disclosure honestly.
 
 An AI detector can be used as a diagnostic signal that prose has drifted into uniform, compressed model syntax. Ignore its numerical provenance score as a trophy, investigate the flagged passages using the tests and syntax rules below, rewrite machine-compressed constructions into natural spoken cadence, and keep any wording that genuinely belongs to the author.
+
+### Why a Matching Fingerprint Still Gets Flagged
+
+A trained detector such as Pangram does not count the rows in the fingerprint table. It is a classifier trained on large amounts of human writing and model writing, including model writing that was told to imitate someone's style, and it weighs the choices across every sentence at once. A draft the model wrote from scratch can land every fingerprint row in range and still be flagged, and in that case the flag is right about where the words came from. Rewording a generated draft until a detector passes it is the score-gaming this section rules out.
+
+Measured voice and provenance are two different questions. The fingerprint, the crutch list, and the checker answer the first one: does this read like Kirupa? Only the author's own words answer the second.
+
+### Start From the Author's Own Words
+
+The most reliable way for a piece to sound like its author is for more of it to be the author's. When the author supplies a voice memo transcript, rough notes, a story, an opinion, or a number they measured:
+
+- Treat their sentences as the spine of the draft. Keep their wording wherever a reader can follow it, and fix order before wording, the same as in The Cleanup Job. Restructure their sentences rather than rephrase them.
+- Build the walkthrough, figures, and connective tissue around their material instead of replacing it.
+- In the handoff, name the paragraphs that contain none of their words, so they know where their own pass will matter most.
+
+When a long-form piece under the author's byline arrives with none of their own material, ask for it once (the optional field in Before You Write Anything) and then draft anyway. Do not invent the missing story, opinion, or number. After the draft, point to the two or three spots where their own experience would do the most work, such as the opening, the honest limitation, and the closing aside.
 
 ### Authorship And Disclosure
 
@@ -2033,7 +2099,7 @@ When asked to write in this format, follow this working order:
 11. Add real-world applications if they genuinely strengthen the article.
 12. End with a crisp recap.
 13. Run a final proofreading and humanizer pass before delivering. This is the last check before any draft or revision is finalized:
-    - **Fingerprint count:** For long-form in Kirupa's voice, run the Count Before You Deliver table under Kirupa's Long-Form Fingerprint and revise until every row is in range.
+    - **Fingerprint count:** For long-form in Kirupa's voice, run `python3 scripts/voice_check.py` on the draft (or count the Count Before You Deliver table by hand without a shell) and revise until every row is in range, no crutch phrase from Crutches and Signatures (Measured) appears more than once, and his signature phrases are back where he would use them.
     - **Mechanical and artifact check:** Read every sentence for agreement, doubled verbs and conjunctions, dangling subjects, reason-because redundancy, and spelling, then check the piece against Prose, Code, and Figures Have To Agree.
     - **Humanizer 24-pattern and Kirupa-corpus check:** Scan every paragraph for banned machine vocabulary, significance inflation, undue notability claims, superficial `-ing` tail clauses (`, highlighting...`, `, underscoring...`, `, ensuring...`), promotional language, vague attributions (`experts argue`), formulaic `"Despite these challenges"` sections, copula avoidance (`serves as` instead of `is`), negative parallelisms (`not only... but`, `it's not just about X, it's Y`), rule-of-three reflexes, synonym cycling, false `"from X to Y"` ranges, em dashes in native KONVO prose, mechanical boldface, `**Bold:**` inline-header bullets, decorative emoji, curly quotes, collaborative/sycophantic artifacts, invented reading habits (`the one I keep coming back to`), wordy filler (`in order to`, `due to the fact that`), stacked hedging, generic positive conclusions, figurative stand-ins for a plain fact (lines outside doors, gates, and personified abstract nouns), and second-wave LLM explainer syntax (epigrammatic paragraph closers, `[Imperative] and [consequence]` chains, counted triads, anaphoric fragments, and verbless stage directions). Rewrite any flagged sentence into Kirupa's unpacked, spoken cadence before returning the output.
     - **After-figure check:** Reread the paragraph right after every figure. Rewrite it if it opens with a verdict about the picture ("Both ends are occupied."), renames what the figure already labeled, has no actor in charge, crams several reasons into one clause, or ends on an "X, not Y" reframe. It should add the why in words you would say aloud to a friend.
@@ -2146,6 +2212,8 @@ Before delivering, verify:
 - punctuation supports meaning, passes a read-aloud check, and does not cluster into repeated dashes, colons, lists, or asides
 - hedges that carry legal, regulatory, technical, medical, financial, safety, or genuine uncertainty were preserved
 - contractions are present, at least one thing is left unresolved or criticized, and specific names and textured numbers appear instead of categories and round approximations
+- for long-form in Kirupa's voice, the voice checker (or a hand count) was actually run on the final draft, every fingerprint row is in range or deliberately out, and no measured crutch phrase appears more than once
+- when the author supplied their own words, those sentences are still the spine of the draft, and the handoff names the paragraphs that contain none of them
 - headings follow the author's established capitalization, or sentence case when no author pattern exists; bullets do not open with bolded labels; decorative emoji were not added
 - personality is intact, with humor and warmth left in rather than sanded to neutral
 - jargon appears after intuition, not before

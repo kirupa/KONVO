@@ -1,0 +1,216 @@
+{
+ "name": "published_dec2026",
+ "reference": "dsa",
+ "likeness": 47.57051943584451,
+ "pages": {
+  "ai_fundamentals/blast_radius.htm": {
+   "likeness": 55.43300653594771,
+   "groups": {
+    "Tone & voice": 26.08695652173913,
+    "Sentence length": 100.0,
+    "Paragraph spacing": 8.695652173913043,
+    "Visual pacing": 34.78260869565217,
+    "Length": 86.95652173913044,
+    "Word choice": 0.0
+   }
+  },
+  "ai_fundamentals/chestertons_fence.htm": {
+   "likeness": 35.70261437908496,
+   "groups": {
+    "Tone & voice": 26.08695652173913,
+    "Sentence length": 17.391304347826086,
+    "Paragraph spacing": 8.695652173913043,
+    "Visual pacing": 34.78260869565217,
+    "Length": 78.26086956521739,
+    "Word choice": 0.0
+   }
+  },
+  "ai_fundamentals/giving_agents_open_ended_problems.htm": {
+   "likeness": 25.36764705882353,
+   "groups": {
+    "Tone & voice": 8.695652173913043,
+    "Sentence length": 100.0,
+    "Paragraph spacing": 8.695652173913043,
+    "Visual pacing": 0.0,
+    "Length": 0.0,
+    "Word choice": 0.0
+   }
+  },
+  "ai_fundamentals/history_of_ai.htm": {
+   "likeness": 26.307189542483655,
+   "groups": {
+    "Tone & voice": 26.08695652173913,
+    "Sentence length": 69.56521739130434,
+    "Paragraph spacing": 0.0,
+    "Visual pacing": 26.08695652173913,
+    "Length": 0.0,
+    "Word choice": 0.0
+   }
+  },
+  "ai_fundamentals/normal_accidents.htm": {
+   "likeness": 57.31209150326797,
+   "groups": {
+    "Tone & voice": 78.26086956521739,
+    "Sentence length": 100.0,
+    "Paragraph spacing": 0.0,
+    "Visual pacing": 0.0,
+    "Length": 86.95652173913044,
+    "Word choice": 0.0
+   }
+  },
+  "ai_fundamentals/reading_unfamiliar_code.htm": {
+   "likeness": 84.55882352941177,
+   "groups": {
+    "Tone & voice": 17.391304347826086,
+    "Sentence length": 100.0,
+    "Paragraph spacing": 52.17391304347826,
+    "Visual pacing": 100.0,
+    "Length": 95.65217391304348,
+    "Word choice": 26.08695652173913
+   }
+  },
+  "ai_fundamentals/red_teaming_humans.htm": {
+   "likeness": 58.25163398692809,
+   "groups": {
+    "Tone & voice": 26.08695652173913,
+    "Sentence length": 100.0,
+    "Paragraph spacing": 8.695652173913043,
+    "Visual pacing": 34.78260869565217,
+    "Length": 100.0,
+    "Word choice": 0.0
+   }
+  },
+  "ai_fundamentals/rules_vs_reasoning.htm": {
+   "likeness": 62.94934640522875,
+   "groups": {
+    "Tone & voice": 26.08695652173913,
+    "Sentence length": 69.56521739130434,
+    "Paragraph spacing": 8.695652173913043,
+    "Visual pacing": 100.0,
+    "Length": 86.95652173913044,
+    "Word choice": 0.0
+   }
+  },
+  "ai_fundamentals/silent_failures.htm": {
+   "likeness": 53.55392156862744,
+   "groups": {
+    "Tone & voice": 34.78260869565217,
+    "Sentence length": 69.56521739130434,
+    "Paragraph spacing": 8.695652173913043,
+    "Visual pacing": 34.78260869565217,
+    "Length": 100.0,
+    "Word choice": 0.0
+   }
+  },
+  "ai_fundamentals/strangler_fig_migrations.htm": {
+   "likeness": 67.64705882352942,
+   "groups": {
+    "Tone & voice": 43.47826086956522,
+    "Sentence length": 78.26086956521739,
+    "Paragraph spacing": 8.695652173913043,
+    "Visual pacing": 95.65217391304348,
+    "Length": 86.95652173913044,
+    "Word choice": 0.0
+   }
+  },
+  "ai_fundamentals/tests_for_agent_code.htm": {
+   "likeness": 45.09803921568627,
+   "groups": {
+    "Tone & voice": 26.08695652173913,
+    "Sentence length": 8.695652173913043,
+    "Paragraph spacing": 17.391304347826086,
+    "Visual pacing": 60.86956521739131,
+    "Length": 95.65217391304348,
+    "Word choice": 0.0
+   }
+  },
+  "ai_fundamentals/three_kinds_of_debt.htm": {
+   "likeness": 59.19117647058823,
+   "groups": {
+    "Tone & voice": 43.47826086956522,
+    "Sentence length": 100.0,
+    "Paragraph spacing": 8.695652173913043,
+    "Visual pacing": 34.78260869565217,
+    "Length": 86.95652173913044,
+    "Word choice": 0.0
+   }
+  },
+  "ai_fundamentals/trained_my_ai_to_write_like_me.htm": {
+   "likeness": 41.33986928104574,
+   "groups": {
+    "Tone & voice": 8.695652173913043,
+    "Sentence length": 86.95652173913044,
+    "Paragraph spacing": 8.695652173913043,
+    "Visual pacing": 0.0,
+    "Length": 86.95652173913044,
+    "Word choice": 0.0
+   }
+  },
+  "ai_fundamentals/training_your_ai_to_sound_like_you.htm": {
+   "likeness": 24.428104575163395,
+   "groups": {
+    "Tone & voice": 8.695652173913043,
+    "Sentence length": 26.08695652173913,
+    "Paragraph spacing": 8.695652173913043,
+    "Visual pacing": 34.78260869565217,
+    "Length": 34.78260869565217,
+    "Word choice": 0.0
+   }
+  },
+  "ai_fundamentals/tribal_knowledge.htm": {
+   "likeness": 55.43300653594771,
+   "groups": {
+    "Tone & voice": 26.08695652173913,
+    "Sentence length": 100.0,
+    "Paragraph spacing": 8.695652173913043,
+    "Visual pacing": 34.78260869565217,
+    "Length": 86.95652173913044,
+    "Word choice": 0.0
+   }
+  },
+  "ai_fundamentals/what_is_ai.htm": {
+   "likeness": 39.46078431372548,
+   "groups": {
+    "Tone & voice": 43.47826086956522,
+    "Sentence length": 43.47826086956522,
+    "Paragraph spacing": 0.0,
+    "Visual pacing": 17.391304347826086,
+    "Length": 26.08695652173913,
+    "Word choice": 52.17391304347826
+   }
+  },
+  "ai_fundamentals/building_your_own_design_system.htm": {
+   "likeness": 7.516339869281046,
+   "groups": {
+    "Tone & voice": 8.695652173913043,
+    "Sentence length": 0.0,
+    "Paragraph spacing": 8.695652173913043,
+    "Visual pacing": 8.695652173913043,
+    "Length": 8.695652173913043,
+    "Word choice": 0.0
+   }
+  },
+  "ai_fundamentals/training_your_own_model_to_sound_like_you.htm": {
+   "likeness": 34.76307189542484,
+   "groups": {
+    "Tone & voice": 8.695652173913043,
+    "Sentence length": 8.695652173913043,
+    "Paragraph spacing": 100.0,
+    "Visual pacing": 8.695652173913043,
+    "Length": 34.78260869565217,
+    "Word choice": 0.0
+   }
+  },
+  "ai_fundamentals/what_is_mlops.htm": {
+   "likeness": 69.52614379084967,
+   "groups": {
+    "Tone & voice": 78.26086956521739,
+    "Sentence length": 100.0,
+    "Paragraph spacing": 8.695652173913043,
+    "Visual pacing": 34.78260869565217,
+    "Length": 100.0,
+    "Word choice": 0.0
+   }
+  }
+ }
+}

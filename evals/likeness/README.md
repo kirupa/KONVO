@@ -38,7 +38,12 @@ export KIRUPAWWW_SNAPSHOT=$PWD/www_init
 .venv/bin/python evaluate.py <name> all
 .venv/bin/python fw_diag.py <name>        # function words over- and under-used vs Kirupa
 .venv/bin/python plot.py out.png          # likeness per run (runs named run0, run1, ...)
+.venv/bin/python evaluate_pages.py <name> dsa ai_fundamentals/foo.htm ...   # score published kirupaWWW pages
+.venv/bin/python phrase_rates.py ai_fundamentals/foo.htm ...                # crutch and signature phrase rates
+.venv/bin/python test_voice_check.py      # keep scripts/voice_check.py in agreement with konvo_style.py
 ```
+
+`scripts/voice_check.py` at the top of the repository is the writer-facing version of these measurements: it needs only the standard library and checks one Markdown draft against Kirupa's fingerprint, the measured crutch phrases, and his signature phrases.
 
 The `evaluate.py` table lists every feature with the AI mean, Kirupa's median, and a z-score. Features flagged `<<` are the ones worth turning into a skill revision.
 

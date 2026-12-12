@@ -1104,3 +1104,24 @@ checks:
     preferred_fix:
       - delete the in-image title or caption and trim the empty band it leaves at the top
       - keep legends, axis labels, and data labels that tell the reader how to read the figure
+
+  - id: konvo_reg_076
+    name: measured_crutch_phrases
+    priority: high
+    description: >-
+      Long-form pieces in Kirupa's voice must not lean on the phrases that
+      measured as common in KONVO-written kirupa.com articles and nearly absent
+      from his tutorials (see Crutches and Signatures (Measured) in SKILL.md),
+      and must keep his signature small words. Run scripts/voice_check.py on
+      the draft when a shell is available.
+    failure_signals:
+      - a crutch phrase such as each one, comes from, every one of, none of, a real, at the time of writing, the job, kind of, shows up, on its own, the whole, or is called used more than once
+      - every, same, which, was, after, instead, nothing, actually, or exactly above Kirupa's measured ceiling
+      - no "as follows" or "the following" handing off into any figure
+      - let's, all of, and plain intensifiers like just or really far below his rate
+      - a draft delivered without running the voice checker or a hand count
+    preferred_fix:
+      - repeat the concrete noun or name the actor instead of each one, on its own, or the whole
+      - hand off into figures with looks as follows or the following
+      - narrate ahead in the future tense instead of was and after
+      - rerun scripts/voice_check.py until every remaining flag is a deliberate choice

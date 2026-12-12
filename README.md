@@ -72,6 +72,7 @@ This repo is the skill. `SKILL.md` sits at the root, which means you can install
 
 - `SKILL.md`: the instructions your agent reads, which lay out a general-purpose technical explainer format built around concrete examples, step-by-step visuals, intuition-building, and clear human-sounding prose
 - `evals/`: evaluation suites, a lightweight runner, and browser-ready report artifacts
+- `scripts/voice_check.py`: a standard-library checker for a Markdown draft against Kirupa's measured fingerprint, crutch phrases, and signature phrases
 - `evals/likeness/`: the likeness harness that scores generated articles against Kirupa's book-era Data Structures and Algorithms writing, plus `TUNING_REPORT.md` (the 20 situations where his writing sounds more human, and the results of each run) and `likeness_progress.png`
 
 The skill is named `konvo`, and it is meant to be general-purpose across technical domains: software, electronics, math, science, engineering, mechanical explainers. It is not built for softer subjects like history, philosophy, or literary analysis, where interpretation matters more than mechanism.
@@ -236,6 +237,14 @@ The JSON file is the source of truth. The HTML file is the rendered report you c
 ## 📈 Measuring Likeness
 
 `evals/likeness/` measures how closely KONVO's output matches Kirupa's own writing. It scores tone, spacing, sentence length, image density, and word choice against his book-era Data Structures and Algorithms tutorials. Tuning against it took the likeness of generated articles from 46.0% to 99.3%, and holdout topics that were never used in tuning went from 40.4% to 100%. `evals/likeness/README.md` covers how to run it, and `evals/likeness/TUNING_REPORT.md` covers what was learned along the way.
+
+Articles that actually shipped on kirupa.com drifted back to about 48% likeness, mostly because nobody ran the counts before publishing. `scripts/voice_check.py` fixes that. It checks a Markdown draft against the same measurements, lists the crutch phrases that keep appearing in KONVO-written articles, and flags Kirupa's signature phrases when they go missing:
+
+```bash
+python3 scripts/voice_check.py draft.md
+```
+
+A clean report means the draft reads like Kirupa on paper. It doesn't make a generated draft human-written, so it says nothing about what an AI detector will decide. The skill's Start From the Author's Own Words section covers the part only the author can supply.
 
 ## 🧭 Direction
 

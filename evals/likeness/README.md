@@ -49,4 +49,4 @@ The `evaluate.py` table lists every feature with the AI mean, Kirupa's median, a
 
 ## The Tuning Log
 
-`results/` holds the scores from the tuning pass that produced the "Kirupa's Long-Form Fingerprint (Measured)" section of `SKILL.md`. `TUNING_REPORT.md` describes each revision and the situations where Kirupa's writing read as more human than the generated drafts.
+`results/` holds the scores from the tuning pass that produced the measured fingerprint, which now lives in `references/voice.md`. `TUNING_REPORT.md` describes each revision and the situations where Kirupa's writing read as more human than the generated drafts.

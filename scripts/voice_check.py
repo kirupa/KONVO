@@ -14,8 +14,10 @@ evals/likeness/konvo_style.py so this report and the likeness score agree. The c
 on 115 KONVO-written kirupa.com articles: each shows up in 35 to 55 percent of them and in almost none of
 Kirupa's own tutorials. Standard library only, so it runs wherever the skill is installed.
 
-A clean report means the draft is inside Kirupa's measured range. It does not mean a person wrote it, and it
-says nothing about what an AI detector will decide.
+Read the report as a warning light. Run it once on a finished draft, and look at the rows that are far outside
+their band. Don't rewrite sentences to move a number: Kirupa's own quicksort and Bloom filter tutorials are out
+of range on a few rows each, and drafts tuned to these numbers taught worse in a blind test. A clean report
+doesn't mean the draft teaches well, that a person wrote it, or that an AI detector will pass it.
 """
 import argparse
 import re
@@ -60,7 +62,7 @@ BANDS = {
     "parens": ("Parenthetical asides per 1k words", 2.2, 5.7, "(aka head), (and swapping, if needed!)"),
     "bold": ("Bold terms or values per 1k words", 3.9, 15.7, "bold the new term and the values in play"),
     "sent_median": ("Median sentence words", 15, 18, "let longer sentences carry a whole condition"),
-    "short": ("Sentences of 5 words or fewer (%)", 3.1, 8.1, "spoken beats: Nope. We are done!"),
+    "short": ("Sentences of 5 words or fewer (%)", 3.1, 8.1, "short reactions: We are done!"),
     "long": ("Sentences of 30+ words (%)", 3.3, 12.1, "a few long sentences with a condition and consequence"),
     "abs_start": ("Sentences starting And/But/So (%)", 0.0, 4.2, "keep contrast inside the sentence"),
     "lists": ("Bulleted lists per 1k words", 0.9, 5.0, "short plain lists for rules and properties"),
@@ -291,10 +293,10 @@ def report(md, name="draft"):
         problems += flag != "ok  "
         band = f"{fmt(low)} to {fmt(high)}" if low != high else fmt(low)
         line = f"  {flag} {label:40s} {fmt(v):>7s}   {band}"
-        out.append(line + (f"   -> {hint}" if flag != "ok  " else ""))
+        out.append(line + (f"   (his habit: {hint})" if flag != "ok  " else ""))
 
     lines = prose_lines(md)
-    out += ["", "Crutch phrases (common in KONVO drafts, almost absent from Kirupa's tutorials; at most once each)"]
+    out += ["", "Crutch phrases (common in KONVO drafts, almost absent from Kirupa's tutorials)"]
     crutch_hits = 0
     for label, pattern, measured in CRUTCHES:
         rx = re.compile(pattern, re.I)
@@ -323,7 +325,8 @@ def report(md, name="draft"):
         out.append("  all present")
 
     out += ["", f"Summary: {problems} fingerprint checks out of range, {crutch_hits} crutch phrases over the limit, "
-                f"{missing} signature phrases underused."]
+                f"{missing} signature phrases underused.",
+            "This is a warning light. Kirupa's own articles are out on a few rows, so look only at what is far off."]
     return "\n".join(out), problems + crutch_hits + missing
 
 

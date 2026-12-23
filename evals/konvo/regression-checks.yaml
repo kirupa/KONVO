@@ -1059,10 +1059,11 @@ checks:
     name: kirupa_fingerprint_drift
     priority: high
     description: >-
-      Long-form pieces written for Kirupa or kirupa.com must match his measured
-      book-era fingerprint (see Kirupa's Long-Form Fingerprint (Measured) in
-      SKILL.md and evals/likeness/TUNING_REPORT.md) rather than drifting into
-      model habits he doesn't have or parroting the guide's own examples.
+      Long-form pieces written for Kirupa or kirupa.com should read like his two
+      reference articles (references/gold-quicksort.md and
+      references/gold-bloom-filter.md) rather than drifting into model habits he
+      doesn't have or parroting the guide's own examples. The measured ranges
+      are in references/voice.md and evals/likeness/TUNING_REPORT.md.
     failure_signals:
       - invented named characters for a data-structure or language topic, where no simulation or game calls for them
       - staged failed approaches labeled Attempt 1, Attempt 2, Attempt 3
@@ -1111,17 +1112,52 @@ checks:
     description: >-
       Long-form pieces in Kirupa's voice must not lean on the phrases that
       measured as common in KONVO-written kirupa.com articles and nearly absent
-      from his tutorials (see Crutches and Signatures (Measured) in SKILL.md),
-      and must keep his signature small words. Run scripts/voice_check.py on
-      the draft when a shell is available.
+      from his tutorials (see references/voice.md), and should keep his
+      signature small words. scripts/voice_check.py is a warning light to run
+      once on a finished draft, and its numbers are never a goal to revise toward.
     failure_signals:
       - a crutch phrase such as each one, comes from, every one of, none of, a real, at the time of writing, the job, kind of, shows up, on its own, the whole, or is called used more than once
       - every, same, which, was, after, instead, nothing, actually, or exactly above Kirupa's measured ceiling
       - no "as follows" or "the following" handing off into any figure
       - let's, all of, and plain intensifiers like just or really far below his rate
-      - a draft delivered without running the voice checker or a hand count
+      - sentences rewritten only to move a voice_check.py number, which makes the teaching worse
     preferred_fix:
       - repeat the concrete noun or name the actor instead of each one, on its own, or the whole
       - hand off into figures with looks as follows or the following
       - narrate ahead in the future tense instead of was and after
-      - rerun scripts/voice_check.py until every remaining flag is a deliberate choice
+      - look at the rows that are far out of range once, fix the ones a reader would notice, and stop
+
+  - id: konvo_reg_077
+    name: pictures_planned_before_prose
+    priority: high
+    description: >-
+      A new long-form piece teaches one mechanism with one small example, and
+      each picture changes one thing. The writer lists the pictures before
+      writing any prose, and writes the whole body before the TL;DR, FAQ, quiz,
+      deck, or search titles. The two reference articles are the standard, and
+      they win whenever a rule disagrees with them.
+    failure_signals:
+      - a picture that changes two or more things, or repeats what the last one taught
+      - a second example that ends the same way as the first one
+      - a walkthrough interrupted by code, caveats, or performance before the mechanism is clear
+      - the answer given away in the first two sentences of a walkthrough section
+      - questions used as headings in a walkthrough only because search engines like them
+    preferred_fix:
+      - go back to the list of pictures and give each one a single change and a single lesson
+      - replace the repeated example with one that has a new outcome, an edge case, or a surprise
+      - move code, caveats, and performance after the walkthrough
+      - add the TL;DR and FAQ after the body is finished, and leave the body alone
+
+  - id: konvo_reg_078
+    name: reference_files_opened_when_needed
+    priority: medium
+    description: >-
+      SKILL.md stays short, and each other job has its own file in references/.
+      The agent opens the file that matches the request and skips the rest.
+    failure_signals:
+      - a critique delivered without the severity, category, location, quote, and consequence that references/critique.md asks for
+      - a two-sentence cleanup that triggers the long-form questions or the picture plan
+      - every reference file loaded for a new article that only needs the two reference articles
+    preferred_fix:
+      - route the request with the table in Pick the Job
+      - open one reference file for the job and keep the reply to the scale of the request

@@ -251,7 +251,7 @@ The published articles are less predictable word to word than Kirupa's own tutor
 
 ## Splitting the Skill, December 2026
 
-By this point `SKILL.md` had grown to about 34,000 words, and it held the rules for articles, critiques, social posts, email, and figures in one file. Writers using it told us that some phrases were recommended in one section and banned in another, that ranges disagreed, and that they merged and split paragraphs only to hit the checker's percentages.
+By this point `SKILL.md` had grown to about 34,000 words, and it held the rules for articles, critiques, social posts, email, and figures in one file. The AI writers we tested it with reported that some phrases were recommended in one section and banned in another, that ranges disagreed, and that they merged and split paragraphs only to hit the checker's percentages.
 
 We split it. `SKILL.md` is now a drafting guide of about 1,500 words. It asks the writer to read Kirupa's quicksort and Bloom filter articles first, plan the pictures, and only then write. The critique, revision, short-form, figure, and voice rules moved to `references/`, and each file is opened only when the job needs it.
 
@@ -268,6 +268,6 @@ We split it. `SKILL.md` is now a drafting guide of about 1,500 words. It asks th
 
 The first version of the new guide taught better and sounded less like Kirupa than the old skill did, so we revised it for voice and wrote three new drafts. Different readers scored round 2, and they gave the same old-skill drafts lower voice scores than the round 1 readers did. Compare sets within a round, not across rounds.
 
-**What is still missing.** Both round 2 readers picked out Kirupa's article right away and gave the new drafts between an 11% and 17% chance of being his. The drafts share habits that his two reference articles don't have: a promise in the intro that the reader could do this with pencil and paper, a tidy paragraph of limitations in every conclusion, a "known as" label after most demonstrations, data that has feelings, and endings that call back to the opening joke. We did not turn these into rules, because adding a rule for every disliked phrase is how the skill got to 34,000 words.
+**What is still missing.** Both round 2 readers picked out Kirupa's article right away and gave the new drafts between an 11% and 17% chance of being his. The drafts share habits that his two reference articles don't have: a promise in the intro that the reader could do this with pencil and paper, a tidy paragraph of limitations in every conclusion, data that has feelings, and endings that call back to the opening joke. We did not turn these into rules, because adding a rule for every disliked phrase is how the skill got to 34,000 words.
 
-**Limits.** There is one draft per topic and method, the same people wrote the guide and the scoring criteria, and all three topics are algorithms. The new drafts also run 1,890 to 1,950 words, which is at the top of Kirupa's range or just over it.
+**Limits.** There is one draft per topic and method, the model that wrote the new guide also wrote the scoring criteria, and all three topics are algorithms. The new drafts also run 1,890 to 1,950 words, which is at the top of Kirupa's range or just over it.

@@ -248,3 +248,26 @@ The published articles are less predictable word to word than Kirupa's own tutor
 - `scripts/voice_check.py`: a standard-library checker that measures a Markdown draft the same way `konvo_style.py` does (`test_voice_check.py` keeps the two in agreement), prints each fingerprint row with Kirupa's 10th to 90th percentile band, and lists crutch phrases with line numbers and missing signature phrases.
 - `SKILL.md`: Count Before You Deliver now runs the checker and records the published-article gap; a new Crutches and Signatures (Measured) section carries the two tables; a new Why a Matching Fingerprint Still Gets Flagged section separates voice from provenance; and Start From the Author's Own Words makes the author's voice memo, notes, or stories the spine of a draft when they supply them.
 - `evals/konvo/regression-checks.yaml`: `konvo_reg_076` (measured crutch phrases).
+
+## Splitting the Skill, December 2026
+
+By this point `SKILL.md` had grown to about 34,000 words, and it held the rules for articles, critiques, social posts, email, and figures in one file. Writers using it told us that some phrases were recommended in one section and banned in another, that ranges disagreed, and that they merged and split paragraphs only to hit the checker's percentages.
+
+We split it. `SKILL.md` is now a drafting guide of about 1,500 words. It asks the writer to read Kirupa's quicksort and Bloom filter articles first, plan the pictures, and only then write. The critique, revision, short-form, figure, and voice rules moved to `references/`, and each file is opened only when the job needs it.
+
+**The test.** We wrote three articles Kirupa has never published (Huffman coding, union-find, and topological sort) with the old skill and with the new one. Kirupa's trie article went into the pile as a control. Two readers per round scored the seven articles without knowing where any of them came from. The readers were AI models. Seven criteria covered teaching (35 points) and one covered voice (5 points).
+
+| Round | Set | Total (of 40) | Teaching (of 35) | Voice (of 5) |
+| --- | --- | ---: | ---: | ---: |
+| 1 | New guide, first version | 35.3 | 32.0 | 3.3 |
+| 1 | Old skill | 33.3 | 29.5 | 3.8 |
+| 1 | Kirupa's trie article | 31.3 | 26.3 | 5.0 |
+| 2 | New guide, revised | 35.3 | 32.1 | 3.2 |
+| 2 | Old skill | 30.7 | 28.2 | 2.5 |
+| 2 | Kirupa's trie article | 31.0 | 26.0 | 5.0 |
+
+The first version of the new guide taught better and sounded less like Kirupa than the old skill did, so we revised it for voice and wrote three new drafts. Different readers scored round 2, and they gave the same old-skill drafts lower voice scores than the round 1 readers did. Compare sets within a round, not across rounds.
+
+**What is still missing.** Both round 2 readers picked out Kirupa's article right away and gave the new drafts between an 11% and 17% chance of being his. The drafts share habits that his two reference articles don't have: a promise in the intro that the reader could do this with pencil and paper, a tidy paragraph of limitations in every conclusion, a "known as" label after most demonstrations, data that has feelings, and endings that call back to the opening joke. We did not turn these into rules, because adding a rule for every disliked phrase is how the skill got to 34,000 words.
+
+**Limits.** There is one draft per topic and method, the same people wrote the guide and the scoring criteria, and all three topics are algorithms. The new drafts also run 1,890 to 1,950 words, which is at the top of Kirupa's range or just over it.

@@ -3,8 +3,8 @@
     KIRUPAWWW=/path/to/kirupaWWW .venv/bin/python phrase_rates.py ai_fundamentals/foo.htm ...
 
 For each phrase: the share of pages that use it and its rate per 1,000 prose words, for the pages given, the 23
-book-era DSA tutorials, and the 436-tutorial archive. This produced the crutch and signature tables in SKILL.md
-(Crutches and Signatures (Measured)) and the lists in scripts/voice_check.py.
+book-era DSA tutorials, and the 436-tutorial archive. This produced the crutch and signature tables in
+references/voice.md and the lists in scripts/voice_check.py.
 """
 import os, re, sys
 from score import load_reference

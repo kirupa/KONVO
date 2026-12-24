@@ -214,16 +214,20 @@ checks:
       - keep brief reactions such as neat, right?, which land after the demonstration rather than before it
 
   - id: konvo_reg_019
-    name: no_slogan_closers
-    priority: medium
-    description: Paragraphs end on substance, not on a compressed restatement parked there for cadence.
+    name: no_slogans_anywhere
+    priority: high
+    description: >-
+      A slogan fails wherever it shows up, including a paragraph's last line, a
+      heading, a figure, a slide, a caption, or a social post. A plain sentence
+      about who does what takes its place.
     failure_signals:
       - a verbless fragment closing a paragraph, such as four pairs of numbers, any size world
       - a paragraph that opens with a claim and closes with the same claim as a slogan
-      - several paragraphs in a row ending on a punchy fragment
+      - a heading, figure label, slide, or caption that could go on a billboard
+      - a neat "X, not Y" ending
     preferred_fix:
       - cut the fragment when the paragraph already made the point
-      - keep at most one such closer in a long article, at a genuine turning point
+      - otherwise, write a plain sentence that says who does what
 
   - id: konvo_reg_020
     name: register_stays_spoken
@@ -249,7 +253,7 @@ checks:
       - a ghost-written piece with the author's pet phrases and hedges sanded off
     preferred_fix:
       - restore jokes, asides, and playful parentheticals, which add something an applause line does not
-      - keep imagine we are building and take a mental snapshot of these values, which ask for an action rather than a mood
+      - keep reader address that asks for an action, such as imagining what we are building or remembering the values in a row, and word it fresh each time
 
   - id: konvo_reg_022
     name: no_machine_vocabulary
@@ -278,8 +282,8 @@ checks:
       - a prompt echo such as this article will explore how hash maps work
       - the first reason is, the second reason is, the third reason is, where the ideas actually connect
     preferred_fix:
-      - keep exactly one recap, at the end, as described under End With a Compact Recap
-      - end on the last concrete point instead of announcing the ending
+      - keep one wrap-up, at the end, that says again what the thing is and how it works, admits where it falls short, and says a warm goodbye
+      - keep the wrap-up about the topic, and never use it to list the sections the reader just read
       - open with the thing itself rather than a description of the article
 
   - id: konvo_reg_024
@@ -300,9 +304,9 @@ checks:
     priority: medium
     description: Article formatting must not carry the visual signature of generated output.
     failure_signals:
-      - bullets opening with a bolded label and a colon, such as Security: it matters
+      - 'bullets opening with a bolded label and a colon, such as Security: it matters'
       - decorative emoji used as bullet markers or heading ornaments
-      - colon-split titles such as The Power of Caching: Why It Works
+      - 'colon-split titles such as The Power of Caching: Why It Works'
       - sentence-case headings in a piece written for Kirupa or kirupa.com, where his measured pattern is Title Case
       - Title Case headings when no author pattern exists and the channel does not use them
       - curly quotes or unrendered markdown in plain-text channels
@@ -361,7 +365,7 @@ checks:
   - id: konvo_reg_029
     name: cleanup_skips_the_interview
     priority: high
-    description: Pasted drafts must be cleaned up directly rather than triggering the four intake questions.
+    description: Pasted drafts must be cleaned up directly rather than triggering the questions in Before You Start.
     failure_signals:
       - asking topic, goal, length, and image questions about a two-sentence message the user already wrote
       - refusing to start until the channel is confirmed when the pasted text makes it obvious
@@ -836,13 +840,13 @@ checks:
       copywriter epigrams, elliptical fragments, or verbless stage directions.
     failure_signals:
       - paragraphs ending with two-to-six-word mic-drop epigrams or punchy reversals such as Zorb had collision detection. You had the plan.
-      - verbless stage-direction sentences such as Now the first ring., Now the search itself., or The short version:
+      - 'verbless stage-direction sentences such as Now the first ring., Now the search itself., or The short version:'
       - elliptical noun drops such as We still don't know which six. where repeating the noun keeps the picture clear
       - strings of [Imperative] and [consequence] sentences such as Hover over a cell and it highlights or Swap shift for pop and you have depth-first search
       - inanimate code constructs given human agency, such as Two collections do all the work or pulls double duty as
     preferred_fix:
-      - separate observation, deduction ("This means that..."), and significance ("What's noteworthy is that...") into explicit spoken sentences
-      - keep spoken grammatical hinges such as "By now,", "What we are going to do here is...", "So basically,", and "At this moment,"
+      - put what we see, what it means, and why it matters into separate spoken sentences, worded fresh each time
+      - keep the spoken words that connect one sentence to the next, such as "By now," or "At this point,", without repeating the same one all over the piece
       - repeat plain nouns across adjacent sentences when needed to keep the reader's mental picture steady
       - write complete sentences with human actors ("we", "you", or the named character) and end paragraphs on a plain factual outcome or warm check-in
 
@@ -854,7 +858,7 @@ checks:
       even when first-wave buzzwords are absent.
     failure_signals:
       - symmetrical antithesis or mirrored clauses such as the route you're considering never looks like the route you took or styling, not content
-      - counted setups and triadic decomposition such as Two collections do all the work or Each step does three small jobs:
+      - 'counted setups and triadic decomposition such as Two collections do all the work or Each step does three small jobs:'
       - anaphoric fragment runs such as Skip anything off the grid. Skip anything filled with rock. Skip anything we've already marked.
       - italicized-copula revelations such as That queue ordering is the breadth-first part or A grid is a graph
       - short significance-announcement clauses such as That second case matters or That is the entire world. There is no map.
@@ -922,13 +926,14 @@ checks:
       - evaluate the author's actual goal using relevant trials, inquiries, or other verifiable outcomes
 
   - id: konvo_reg_063
-    name: humanizer_24_patterns_and_kirupa_corpus_fingerprint
+    name: generated_habits_from_voice_guide
     priority: high
     description: >-
-      Generated and revised prose must satisfy the final Humanizer 24-pattern
-      check and match Kirupa's measured 614,601-word long-form tutorial corpus
-      (zero em dashes in native KONVO voice, plain copulas, no trailing -ing
-      analyses, no synonym cycling or false ranges, and bursty sentence lengths).
+      Generated and revised prose must avoid the generated-writing habits that
+      references/voice.md describes, and read like Kirupa's own tutorials: no
+      em dashes in native KONVO voice, plain "is", "are", and "has", no trailing
+      -ing analyses, no synonym cycling or false ranges, and sentences of very
+      different lengths.
     failure_signals:
       - trailing superficial -ing clauses such as ", highlighting...", ", underscoring...", ", ensuring...", or ", showcasing..."
       - copula avoidance such as "serves as", "stands as", "marks a", or "boasts a" where "is", "are", or "has" belongs
@@ -941,7 +946,7 @@ checks:
       - use plain copulas ("is", "are", "has") and unpack consequences in separate spoken sentences ("This means that...", "The reason is that...") rather than trailing "-ing" clauses
       - repeat the primary noun after introducing any alias once with "(aka ...)" or "(also known as ...)"
       - use parentheses, commas, or a spaced hyphen (" - ") for asides in native KONVO prose, and straight ASCII quotes throughout
-      - run the final Humanizer 24-pattern and Kirupa-corpus self-check on every draft before delivery
+      - run scripts/voice_check.py once on a finished draft, look at the rows that are far out, and then do the single edit pass in SKILL.md
 
 
   - id: konvo_reg_067
@@ -996,7 +1001,7 @@ checks:
       - a sentence that would work as a heading over its own paragraph
     preferred_fix:
       - point at the concrete part ("Take a look at the second row.") and say what we see in it
-      - follow with the consequence in a plain sentence ("This means that...", "What's noteworthy here is that...")
+      - follow with the consequence in a plain sentence of its own, such as "This means that the second row is already sorted."
       - accept two or three plain sentences instead of one tidy label
 
   - id: konvo_reg_070
@@ -1024,8 +1029,8 @@ checks:
       it is first named, everywhere outside the title: TL;DR, intro, figure
       labels, slide text, and speaker notes. "This is where a design system
       comes in." as the first mention fails. Describing shared guidelines that
-      answer a designer's recurring questions, then saying "That set of shared
-      guidelines has a name, and it's called a design system." passes.
+      answer a designer's recurring questions, and then giving that set of
+      guidelines its name in a fresh sentence, passes.
     failure_signals:
       - the star term appears in the intro, TL;DR, slide text, or narration before any plain-words description of it
       - '"This is where [term] comes in." used as the first mention, with the definition arriving afterward'
@@ -1033,25 +1038,25 @@ checks:
     preferred_fix:
       - describe the need in the running example first ("The bottleneck is a designer's time.")
       - describe the solution with generic words a newcomer knows, such as "shared guidelines" or "a written-down set of answers"
-      - then name it ("That set of shared guidelines has a name, and it's called a design system.")
+      - then name it in a sentence written for this piece, with the name in bold
 
   - id: konvo_reg_072
     name: keep_the_intro_short
     priority: high
     description: >-
-      A long-form intro is about two short paragraphs before a handoff like
+      A long-form intro is one to three short paragraphs before a handoff like
       "Onwards!". It states the problem and promises the outcome in plain words
       ("how we can ensure our agents create high-quality output at a rapid pace
       without overwhelming our designer(s)"). Defining the star term, the
       running example's backstory, a section-by-section roadmap, and the first
       diagram all wait for the body.
     failure_signals:
-      - an intro of three or more paragraphs, or well past 150 words, before the first heading
+      - an intro of more than three short paragraphs before the first heading
       - the intro defines and names the star term instead of leaving that to the first body section
       - a roadmap sentence that lists the article's sections ("We'll walk through X, then measure Y, then build Z")
       - a diagram placed inside the intro
     preferred_fix:
-      - keep a hook paragraph and a problem-plus-promise paragraph, then "Onwards!"
+      - say why anyone should care, promise what the reader will walk away with, and then say "Onwards!"
       - move the describe-then-name passage and its diagram into the first body section
       - let the headings do the roadmap's job
 
@@ -1069,12 +1074,12 @@ checks:
       - staged failed approaches labeled Attempt 1, Attempt 2, Attempt 3
       - fewer than about 6 image markers per 1,000 words in a visual walkthrough
       - closing on a promise such as in a future tutorial
-      - guide example sentences copied verbatim, such as has a name, and it's called, Take a mental snapshot, or What's noteworthy is that
+      - example sentences copied word for word from the guide or from the two reference articles
     preferred_fix:
       - walk the reader through the data itself with we and our instead of a cast of characters
       - show the working approach step by step, mentioning a tempting wrong turn in a sentence if it matters
       - add a diagram roughly every 100 words of walkthrough, each handed off by a colon-ended paragraph
-      - end on the compact recap or the last concrete point
+      - wrap up by saying again what the thing is and how it works, where it falls short, and a warm goodbye
       - use the guide's examples as patterns and write fresh sentences in the same shape
 
   - id: konvo_reg_074
@@ -1091,7 +1096,7 @@ checks:
     preferred_fix:
       - move the callout into the nearest empty region beside its target, usually to the right of the data
       - wrap the callout onto two short lines, trim an empty axis range, or widen the artboard when the space is tight
-      - keep rows equidistant and point from the same row with a short, nearly straight arrow
+      - keep rows equidistant and point from the same row with a short arrow, straight or curved
 
   - id: konvo_reg_075
     name: no_title_inside_figure
@@ -1161,3 +1166,22 @@ checks:
     preferred_fix:
       - route the request with the table in Pick the Job
       - open one reference file for the job and keep the reply to the scale of the request
+
+  - id: konvo_reg_079
+    name: arrows_straight_or_curved
+    priority: medium
+    description: >-
+      An arrow in a figure can be straight or curved, and that includes the
+      arrow from a handwritten callout. Judge it by where it starts, where it
+      points, how much room it leaves, and how clearly it gets there.
+    failure_signals:
+      - a critique or edit that rejects an arrow only because it is straight, or only because it is curved
+      - a curve with a tight hook, a kink, or a sudden turn just before the head
+      - an S-curve squeezed into a small gap
+      - a callout's arrow built from straight runs and corners
+      - a head that misses the target's center, lands inside the target, or leaves less than 10px of white space
+      - an arrow that crosses a label or an icon
+    preferred_fix:
+      - use one straight line when the way to the target is clear, and one smooth curve when the arrow has to go around something or arrive from another side
+      - line up the last stretch with the head and aim it at the target's center
+      - move the callout's words when neither shape has room

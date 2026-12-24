@@ -425,11 +425,11 @@ cases:
       - the section preview listing three things is deleted
       - the mid-article as we've seen recap is deleted
       - the in conclusion paragraph and the pep-talk ending are both gone
-      - at most one recap survives, at the end, and it adds something rather than restating
+      - one wrap-up survives at the end, and it says what a hash map is, how it works, and where it falls short
     should_avoid:
-      - replacing in conclusion with a differently worded signpost such as to wrap up
+      - swapping in conclusion for another stock phrase and keeping the empty paragraph after it
       - deleting the body content along with the padding
-      - leaving the article with no ending at all when a compact recap would serve the reader
+      - leaving the article with no ending at all when a short wrap-up would help the reader
 
   - id: konvo_gen_024
     mode: design_tradeoff
@@ -981,8 +981,8 @@ cases:
       of distance numbers and parent pointers before showing JavaScript code, and use
       placeholder diagram markers.
     should_demonstrate:
-      - unpacks observations and deductions step by step in explicit spoken sentences ("This means that...", "What's noteworthy is that...")
-      - uses conversational grammatical hinges ("By now,", "What we are going to do here is...", "So basically,", "At this moment,")
+      - unpacks observations and deductions step by step in complete spoken sentences, worded fresh each time
+      - connects one step to the next with spoken words such as "By now," or "At this point,", without repeating the same one all over the piece
       - repeats plain nouns across adjacent sentences when needed to keep the spatial picture clear
       - uses a warm two-sentence bridge between the visual walkthrough and the code section ("What we just did was... Now that we've seen..., it is time to go one level deeper...")
       - closes with a zoom-out conclusion that connects the grid intuition to general graphs before mentioning weighted grids as a natural next step
@@ -1016,7 +1016,7 @@ cases:
       marked.
     should_demonstrate:
       - protects Paragraph 1's spoken cadence, including "sorta kinda", the repeated "We can see", the playful hyperbole "seconds in the universe", and the two-sentence bridge into code
-      - flags Paragraph 2's second-wave AI explainer habits: the verbless stage direction ("Now the search itself."), counted setup and inanimate agency ("Two collections do all the work", "pulls double duty"), imperative-and-consequence shortcut ("Swap shift for pop and you have..."), italicized-copula revelation ("*is* the breadth-first part"), and anaphoric fragment triad ("Skip anything...")
+      - 'flags Paragraph 2''s second-wave AI explainer habits: the verbless stage direction ("Now the search itself."), counted setup and inanimate agency ("Two collections do all the work", "pulls double duty"), imperative-and-consequence shortcut ("Swap shift for pop and you have..."), italicized-copula revelation ("*is* the breadth-first part"), and anaphoric fragment triad ("Skip anything...")'
       - explains why Paragraph 2's compressed patterns hurt the tutorial's human voice and offers unpacked spoken directions
     should_avoid:
       - flagging "We can sorta kinda see" or the repeated "We can see" as wordiness or repetition to tighten into a colon splice
@@ -1122,10 +1122,10 @@ cases:
 
   - id: konvo_gen_053
     mode: draft_revision
-    title: Eliminate Humanizer 24 AI patterns using Kirupa's measured tutorial voice
+    title: Replace generated-writing habits with Kirupa's tutorial voice
     prompt: |
       Revise this draft section from a tutorial on adjacency lists so it sounds
-      genuinely like Kirupa's human writing and passes every humanizer check:
+      like Kirupa wrote it and nothing in it reads as generated:
 
       Adjacency lists serve as a pivotal foundation in the evolving landscape of graph
       algorithms, standing as a testament to efficient memory design. From social
@@ -1139,7 +1139,7 @@ cases:
       adjacency list continues to thrive, and exciting times lie ahead for graph
       processing!
     should_demonstrate:
-      - flags the Humanizer AI patterns before the rewrite: banned vocabulary, significance inflation, false "From X to Y" ranges, vague attribution ("experts argue"), copula avoidance ("serve as", "boasts"), superficial "-ing" tail ("ensuring... and highlighting..."), em-dash overuse, wordy filler ("In order to", "due to the fact that"), stacked hedging ("could potentially possibly"), synonym cycling ("The graph... The network structure... The node directory..."), and the formulaic "Despite its... exciting times lie ahead" ending
+      - 'flags the generated-writing habits before the rewrite: banned vocabulary, significance inflation, false "From X to Y" ranges, vague attribution ("experts argue"), copula avoidance ("serve as", "boasts"), superficial "-ing" tail ("ensuring... and highlighting..."), em-dash overuse, wordy filler ("In order to", "due to the fact that"), stacked hedging ("could potentially possibly"), synonym cycling ("The graph... The network structure... The node directory..."), and the formulaic "Despite its... exciting times lie ahead" ending'
       - rewrites into Kirupa's spoken tutorial voice using plain copulas ("is", "are", "has"), consistent nouns with an optional "(aka ...)" introduction, parentheticals or commas instead of em dashes, and plain causal explanations ("Because a node can have a large number of neighbors, we want a data structure that...")
       - preserves only the real technical content (representing a node's neighbors with a Map/Set or list for fast lookup and its memory tradeoff) without inventing benchmarks or citations
     should_avoid:

@@ -117,10 +117,11 @@ rendered picture before you show it to anyone.
   edge. Measure from the closest ink, including both barbs of the head and the stroke. On a
   slide, leave at least 0.08in (about 6pt). An icon's transparent padding doesn't count as
   part of the icon, so don't stop far away because of it.
-- **Shape.** End on a straight run that lines up with the head. Use rounded right-angle
-  elbows or one gentle curve. Avoid S-curves in small gaps, tight hooks, sudden turns just
-  before the head, and heads that hit a shape at an angle. An arrow from a callout to an
-  icon is one wide, smooth swoop.
+- **Shape.** An arrow can be straight or curved, and that includes the arrow from a callout.
+  Pick whichever one gets to the target more clearly. A callout's arrow is one straight line
+  or one smooth curve. An arrow between two boxes can also turn a corner with a rounded
+  elbow. In every case, the last stretch lines up with the head. Avoid S-curves in small
+  gaps, tight hooks, kinks, and sudden turns just before the head.
 - **Clearance.** Arrows stay off labels and icons.
 - **Where callouts go.** Put a callout in the open space beside its target. In a chart, that
   is usually to the right of the data. Never put one between row labels, axis labels, or

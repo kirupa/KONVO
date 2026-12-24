@@ -64,7 +64,7 @@ Alongside the 809 measured forum replies (27,000 words), the long-form sentence 
 - Plain copulas (`is`, `are`, `has`, `have`, `was`, `were`) appear **25,641 times** (41.7 per 1,000 words) against 4 instances of copula avoidance (`serves as a`, `stands as a`), and trailing superficial `-ing` analyses (`, highlighting...`, `, underscoring...`, `, showcasing...`) appear only **6 times in 614,601 words**.
 - The median paragraph is 2 sentences (with 44 percent of paragraphs ending in a colon that hands off to a diagram, code block, or list), and sentence lengths vary widely inside each paragraph (median 16 words, within-paragraph standard deviation 6.2 words).
 
-Combined with the author-rewrite diffs, that data exposes the gap between how language models write "casual" explainers (compressed copywriter epigrams, symmetrical `X, not Y` contrasts, `[Imperative] and [consequence]` chains, counted triads like `"Two collections do all the work"`, anaphoric fragment runs like `"Skip X. Skip Y. Skip Z."`, and verbless stage directions like `"Now the search itself."`) and how Kirupa actually writes: unpacking deductions step by step (`"This means that..."`, `"What's noteworthy is that..."`), keeping spoken grammatical hinges (`"By now,"`, `"What we are going to do here is..."`, `"So basically,"`), asking and immediately answering inline questions (`"The answer is Nope."`, `"a ginormous YES"`), repeating plain nouns across sentences (with `(aka ...)` on first mention) instead of cycling synonyms, using warm `we`/`our` ownership, and bridging major transitions (like moving from the visual walkthrough to code) with a two-sentence human handoff (`"What we just did was... Now that we've seen..., it is time to go one level deeper..."`).
+Combined with the author-rewrite diffs, that data exposes the gap between how language models write "casual" explainers (compressed copywriter epigrams, symmetrical `X, not Y` contrasts, `[Imperative] and [consequence]` chains, counted triads like `"Two collections do all the work"`, anaphoric fragment runs like `"Skip X. Skip Y. Skip Z."`, and verbless stage directions like `"Now the search itself."`) and how Kirupa actually writes: unpacking deductions step by step (`"This means that..."`), connecting his sentences the way he talks (`"By now,"`, `"At this point,"`), asking and immediately answering inline questions (`"The answer is Nope."`, `"a ginormous YES"`), repeating plain nouns across sentences (with `(aka ...)` on first mention) instead of cycling synonyms, using warm `we`/`our` ownership, and bridging major transitions (like moving from the visual walkthrough to code) with a two-sentence human handoff (`"What we just did was... Now that we've seen..., it is time to go one level deeper..."`).
 
 The point is to capture the moves that make technical explanations and edits sound unmistakably human because they think at a human pace, then write them down so they can serve yours.
 
@@ -260,8 +260,8 @@ KONVO will not use cheap detector-evasion gimmicks (homoglyphs, planted typos, o
 
 That means drafts and edits come back with:
 
-- step-by-step spoken unpacking (`"This means that..."`, `"What's noteworthy is that..."`) instead of compressed copywriter epigrams
-- warm conversational transitions (`"By now,"`, `"What we are going to do here is..."`, `"So basically,"`, `"What we just did was..."`) instead of verbless stage directions
+- step-by-step spoken unpacking (`"This means that..."`) instead of compressed copywriter epigrams
+- warm conversational transitions (`"By now,"`, `"At this point,"`, `"What we just did was..."`) instead of verbless stage directions
 - natural noun repetition and complete actor-driven sentences instead of elliptical fragments and `[Imperative] and [consequence]` chains
 - clearer technical explanation grounded in `we`/`our` ownership and concrete state changes
 - your spoken voice, humor, and judgment intact—never "tightened" into machine-shaped syntax

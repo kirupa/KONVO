@@ -1,5 +1,7 @@
 # ✍️ KONVO
 
+KONVO is an agent skill that helps you write technical articles and tutorials in your own voice. You bring the topic, the reader, and your opinions. Your agent helps with the draft, the worked example, and the diagrams. It works with GitHub Copilot, Claude Code, Cursor, and Codex.
+
 **K**ill
 **O**bscurity with
 **N**arrative,

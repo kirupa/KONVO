@@ -152,11 +152,15 @@ Platform limits move. If a specific number is load-bearing for what you are abou
 
 **X post.** One idea. Front-load it, because the timeline truncates and people read the first line at speed. Links eat into the character budget, and see below for why the link usually should not be in the post at all.
 
+**X post for one of Kirupa's videos.** One post and one reply. The post is the hook, a blank line, and a casual line or two that leads into the video, such as "Why did it do that? Let's dig into the internals and find out! 🙂" Each paragraph can end with one emoji. The reply has only the links, one per line with a blank line between. Never add a middle reply with more facts, because he folds it into the post anyway.
+
 **X thread.** Number the posts `1/`, `2/`, and so on, or `1/9` when you know the length up front. The numbering counts against the 280. Post 1 has to work completely alone, because for most readers it is the only post they will see. One idea each. Never split a sentence across a post boundary. Close on a recap rather than trailing off.
 
 **LinkedIn post.** Only the first couple of lines show before the fold, so the hook goes there and has to earn the expand. Short paragraphs, one to three sentences, blank line between them. Markdown does not render on LinkedIn: no `#` headings, no `**bold**`, no backticks. Use line breaks and plain capitalized labels for structure instead. Past roughly 3,000 characters it wants to be a LinkedIn article or a real one.
 
 **Forum and comment replies.** Someone reading the twelfth reply in a thread is scanning for the one that solves their problem, so the first sentence has to be the answer or the question that unblocks it. Address people by handle rather than quoting them: the corpus quotes the asker in 1 percent of replies and @mentions them in 15. Quote a line only when you are correcting one specific claim in a long thread. Code goes in a code block, always. See the measured rules above for how the sentences themselves should behave.
+
+**Forum announcement of something we made.** Open with the author, not with a hook about the subject: what he has said about it before, why he likes it, and what he is working on ("I've been slowly turning those into articles and eventually videos. Starting with...Marcus:"). The link preview already describes the piece. Use only things he has really said or done, and ask him for a line when there are none.
 
 **Code formatting is a publishing requirement.** In Markdown and Discourse, put standalone code examples in fenced code blocks with a language label such as `html`, `javascript`, or `css`. Put the opening fence, code, and closing fence on separate lines, with blank lines around the block. Use inline backticks for identifiers and short expressions inside prose; never use inline backticks for multiline code. HTML examples, including `<script>` tags, belong inside a fence so the forum displays the source instead of rendering or stripping it. Do not substitute bare `<code>` tags for a multiline fence.
 

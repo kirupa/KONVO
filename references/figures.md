@@ -123,6 +123,12 @@ rendered picture before you show it to anyone.
   elbow. In every case, the last stretch lines up with the head. Avoid S-curves in small
   gaps, tight hooks, kinks, and sudden turns just before the head.
 - **Clearance.** Arrows stay off labels and icons.
+- **Over pictures.** When an arrow crosses a photo, a picture frame, or colored art, put a
+  white outline under it (the same line and head in white, about 13px wide under a 4px
+  arrow). The head lands on a calm patch, never on the frame, its edge, or busy detail.
+  Keep the caption about 50px away from a frame, and let a longer arrow cover the distance.
+- **Main body.** Point at the main part of the thing, away from small parts beside it, such
+  as a lamp's bowl instead of its flame. If a curve would crowd one, use a straight arrow.
 - **Where callouts go.** Put a callout in the open space beside its target. In a chart, that
   is usually to the right of the data. Never put one between row labels, axis labels, or
   legend entries, because it reads as one more label. If the space is tight, wrap the
